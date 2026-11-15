@@ -134,6 +134,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "manifest", href: "/site.webmanifest" },
     ],
     scripts: [
+      {
+        src: "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5861544609590289",
+        async: true,
+        crossOrigin: "anonymous",
+      },
       // Google Analytics (G-DVZPWB48B2) is delivered through the Tag Manager
       // container injected in src/server.ts — loading gtag.js here as well
       // double-counted visits and shipped the same 173 KB script twice.
