@@ -5,6 +5,14 @@ import { SiteFooter } from "@/components/site-footer";
 const entries = [
   {
     date: "12 December 2026",
+    title: "Video to GIF converter",
+    items: [
+      "New Video to GIF and MP4 to GIF tools: MP4, WebM and MOV convert in your browser with trim, fps, width and quality controls — no upload, no watermark.",
+      "HSTS security header enabled now that SSL and the CDN are verified.",
+    ],
+  },
+  {
+    date: "12 December 2026",
     title: "Exact-size and platform pages, tools hub",
     items: [
       "New pages: compress GIF to 1MB, 512KB, 256KB and 100KB, plus Slack, Twitch and email presets — each with the tool preset to its target.",

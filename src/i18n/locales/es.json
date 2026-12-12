@@ -32,6 +32,8 @@
   "tool.pngToGif.blurb": "Cree una animación a partir de imágenes fijas",
   "tool.gifToPng.label": "GIF a PNG",
   "tool.gifToPng.blurb": "Extraiga fotogramas como PNG",
+  "tool.videoToGif.label": "Video a GIF",
+  "tool.videoToGif.blurb": "MP4, WebM o MOV a GIF",
   "footer.tools": "Herramientas",
   "footer.moreTools": "Más herramientas",
   "footer.company": "Compañía",

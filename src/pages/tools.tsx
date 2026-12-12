@@ -23,6 +23,8 @@ const ITEMS = [
   "/gif-trimmer",
   "/gif-speed-changer",
   "/gif-splitter",
+  "/video-to-gif",
+  "/mp4-to-gif",
   "/png-to-gif",
   "/gif-to-png",
   "/research/gif-compression-test",

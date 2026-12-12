@@ -238,8 +238,17 @@ function HowToMakeAGifFromVideo() {
 
           <H2 id="direct">Route 1: a direct video-to-GIF converter</H2>
           <P>
-            A direct converter is the right choice when you want a GIF quickly and the footage is
-            not private. You upload the video, trim it to the moment, and download the result.
+            A direct converter is the right choice when you want a GIF quickly. ZipGIF's own{" "}
+            <a href="/video-to-gif" className="text-primary underline underline-offset-4">
+              video to GIF converter
+            </a>{" "}
+            (and the{" "}
+            <a href="/mp4-to-gif" className="text-primary underline underline-offset-4">
+              MP4 to GIF page
+            </a>
+            ) runs in your browser with trim, fps and width controls, so the footage is never
+            uploaded at all. Upload-based converters also exist: you upload the video, trim it to
+            the moment, and download the result.
             Two well-known free options, with facts verified from their own pages on October 26,
             2026:
           </P>

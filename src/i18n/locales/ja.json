@@ -32,6 +32,8 @@
   "tool.pngToGif.blurb": "静止画からアニメーションを作成",
   "tool.gifToPng.label": "GIFからPNG",
   "tool.gifToPng.blurb": "フレームをPNGとして抽出",
+  "tool.videoToGif.label": "動画からGIF",
+  "tool.videoToGif.blurb": "MP4・WebM・MOVからGIF",
   "footer.tools": "ツール",
   "footer.moreTools": "その他のツール",
   "footer.company": "会社情報",

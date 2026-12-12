@@ -1,6 +1,7 @@
 # Hostinger / LiteSpeed / Apache rules for the prerendered static site.
-# NOTE: no HSTS here yet — enable only after TLS auto-renewal is verified
-# in hPanel (SEO audit 2026-12-12 flagged a possibly expired certificate).
+# HSTS enabled 2026-12-12 after SSL + CDN + www redirect were verified
+# active in hPanel. Apex only (no includeSubDomains/preload): subdomains
+# are separate sites whose HTTPS is not all verified yet.
 
 # Correct MIME type for the web app manifest (was served as text/plain).
 <IfModule mod_mime.c>
@@ -10,6 +11,7 @@
 <IfModule mod_headers.c>
   # Security headers (no strict CSP: AdSense/GTM need their origins; the
   # host already sends Content-Security-Policy: upgrade-insecure-requests).
+  Header set Strict-Transport-Security "max-age=31536000"
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set X-Frame-Options "SAMEORIGIN"

@@ -32,6 +32,8 @@
   "tool.pngToGif.blurb": "Build an animation from stills",
   "tool.gifToPng.label": "GIF to PNG",
   "tool.gifToPng.blurb": "Pull frames out as PNGs",
+  "tool.videoToGif.label": "Video to GIF",
+  "tool.videoToGif.blurb": "MP4, WebM or MOV to GIF",
   "footer.tools": "Tools",
   "footer.moreTools": "More tools",
   "footer.company": "Company",
