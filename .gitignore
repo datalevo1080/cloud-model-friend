@@ -35,3 +35,15 @@ dist-ssr
 .env
 .env.*
 !.env.example
+public/og-best-free-gif-maker.jpg
+public/og-discord-emoji-size-limit.jpg
+public/og-how-many-fps-are-gifs.jpg
+public/og-how-to-animate-a-png.jpg
+public/og-how-to-compress-a-gif-to-256kb.jpg
+public/og-how-to-crop-a-gif.jpg
+public/og-how-to-make-a-gif-from-images.jpg
+public/og-how-to-make-a-gif-from-video.jpg
+public/og-how-to-make-a-gif-into-a-sticker.jpg
+public/og-how-to-make-a-gif-size-smaller.jpg
+public/og-how-to-resize-a-gif.jpg
+public/og-how-to-slow-down-a-gif.jpg
