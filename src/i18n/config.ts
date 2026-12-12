@@ -8,6 +8,20 @@ export const DEFAULT_LOCALE: Locale = "en";
 /** Locales that get a URL prefix (English stays at the root — never move it). */
 export const PREFIXED_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
 
+/**
+ * Localisation pause (SEO audit, 2026-12-12): these locales stay live and
+ * usable, but are noindex and excluded from sitemaps/hreflang while Google
+ * indexation is concentrated on English + pt-BR. Re-enable a locale by
+ * removing it from this list and regenerating sitemaps.
+ */
+export const PAUSED_INDEXATION_LOCALES = ["id", "fr", "ja", "es"] as const;
+export const INDEXABLE_LOCALES = LOCALES.filter(
+  (l) => !(PAUSED_INDEXATION_LOCALES as readonly string[]).includes(l),
+);
+export function isIndexableLocale(locale: Locale): boolean {
+  return (INDEXABLE_LOCALES as readonly string[]).includes(locale);
+}
+
 /** hreflang code emitted for each locale. */
 export const HREFLANG: Record<Locale, string> = {
   en: "en",
@@ -85,7 +99,12 @@ export function localePath(locale: Locale, path: string): string {
  * localized /fr/blog or /fr/research URLs, so any locale-aware link to
  * them must fall back to the English URL instead of prefixing. */
 export function isEnglishOnlyPath(path: string): boolean {
-  return path === "/blog" || path.startsWith("/blog/") || path === "/research" || path.startsWith("/research/");
+  return (
+    path === "/blog" ||
+    path.startsWith("/blog/") ||
+    path === "/research" ||
+    path.startsWith("/research/")
+  );
 }
 
 /** Strip a locale prefix from a pathname, returning the English path. */

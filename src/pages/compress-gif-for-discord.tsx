@@ -9,7 +9,7 @@ const PATH = "/compress-gif-for-discord";
 const TITLE = "Compress GIF for Discord — Under 20MB, 256KB or 512KB";
 const DESCRIPTION =
   "Free Discord GIF compressor with presets for 20 MB uploads, 256 KB emoji and 512 KB stickers. Runs in your browser: no upload, no signup, no watermark.";
-const MODIFIED = "2026-09-15";
+const MODIFIED = "2026-12-12";
 
 export const options = makeRouteOptions("/compress-gif-for-discord", {
   head: () => ({

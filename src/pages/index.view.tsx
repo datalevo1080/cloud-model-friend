@@ -18,6 +18,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Reveal } from "@/components/home/reveal";
 import { CompressionDemo } from "@/components/home/compression-demo";
+import { CompressorModes } from "@/components/tool/compressor-modes";
 import { ScrollFilm } from "@/components/home/scroll-film";
 import { DrawLine } from "@/components/home/draw-line";
 
@@ -26,7 +27,7 @@ const TITLE = "ZipGIF — Free Online GIF Tools That Never Upload Your Files";
 const DESCRIPTION =
   "Compress, crop, resize, speed up, split, trim and convert GIFs online for free. Every ZipGIF tool runs in your browser, with no uploads, no watermark and no signup.";
 const OG_IMAGE = `${SITE}/og-image.jpg`;
-const LAST_UPDATED = "August 16, 2026";
+const LAST_UPDATED = "December 12, 2026";
 
 const tools = [
   {
@@ -166,20 +167,24 @@ function Home() {
           aria-labelledby="hero-heading"
           className="relative isolate scroll-mt-20 border-t border-hero-border bg-hero text-hero-foreground"
         >
-          <h1 id="hero-heading" className="sr-only">
-            Free online GIF compressor and GIF tools that never upload your files
-          </h1>
-          <div className="mx-auto flex max-w-6xl justify-center px-4 py-10 sm:px-6 sm:py-12">
-            <L
-              to="/gif-compressor"
-              className="group inline-flex w-full max-w-sm items-center justify-center gap-2.5 rounded-2xl bg-primary px-8 py-4 text-lg font-semibold text-primary-foreground shadow-xl shadow-primary/30 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-2xl hover:shadow-primary/40 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary sm:w-auto"
+          <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-12">
+            <h1
+              id="hero-heading"
+              className="text-center text-3xl font-bold tracking-tight sm:text-4xl"
             >
-              Compress a GIF free
-              <ArrowRight
-                className="size-5 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none"
-                aria-hidden="true"
-              />
-            </L>
+              Free online GIF compressor and GIF tools that never upload your files
+            </h1>
+            <p className="mx-auto mt-3 max-w-xl text-center text-hero-muted">
+              Drop a GIF below and compress it right here — up to 200 MB per file, 20 at a time,
+              no watermark and no signup. Prefer the full page?{" "}
+              <L to="/gif-compressor" className="font-semibold text-primary underline underline-offset-4">
+                Open the GIF compressor
+              </L>
+              .
+            </p>
+            <div className="mt-8 text-foreground">
+              <CompressorModes />
+            </div>
           </div>
         </section>
 
@@ -195,11 +200,11 @@ function Home() {
           <div className="relative mx-auto max-w-2xl px-4 pt-20 pb-16 sm:px-6">
             <Reveal className="text-center">
               <h2 id="demo-heading" className="text-3xl font-bold tracking-tight sm:text-4xl">
-                See it happen, before you commit
+                Example: what compression looks like
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-hero-muted">
-                Watch it happen. Same GIF, two weights, and nothing left your device to make it
-                happen.
+                An illustrative example, not a live result: the same GIF at two weights. Your
+                file above is processed for real, on your device.
               </p>
             </Reveal>
             <Reveal delay={140} className="mt-10 block">

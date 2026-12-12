@@ -15,7 +15,7 @@ function formatKb(kb: number) {
  * CSS drives the geometry; a rAF loop only animates the readout numbers.
  */
 export function CompressionDemo() {
-  const [kb, setKb] = useState(START_KB);
+  const [kb, setKb] = useState(END_KB);
   const raf = useRef<number | null>(null);
 
   useEffect(() => {

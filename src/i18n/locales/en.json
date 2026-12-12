@@ -148,7 +148,7 @@
   "privacy.accounts.h2": "Accounts and personal data",
   "privacy.accounts.p": "There is nothing to sign up for: ZipGIF has no login and no payment flow. Your display preferences (such as your light or dark theme preference) are stored in your browser's local storage and never transmitted. The only personal data the site itself collects is what you type into the Contact form, covered in the Contact messages section below.",
   "privacy.cookies.h2": "Cookies and tracking",
-  "privacy.cookies.p": "ZipGIF itself sets no cookies. Your theme and language preferences live in your browser's local storage and are not transmitted. Pages do load third-party resources: Google Fonts (the Inter typeface) and Google Tag Manager, which may in turn load analytics tags. Those third parties may receive ordinary request information such as your IP address, browser type, and the page you visited, and may set their own cookies. Your GIF files are never uploaded and never shared with any third party. When advertising is enabled in future: third-party vendors, including Google, use cookies to serve ads based on prior visits to this site or other websites. Google's advertising cookies enable it and its partners to serve ads based on visits to this site and other sites. You may opt out of personalised advertising via Google's Ads Settings and via www.aboutads.info. This page will be updated before any advertising is enabled to name the vendors in use.",
+  "privacy.cookies.p": "ZipGIF itself sets no cookies. Your theme and language preferences live in your browser's local storage and are not transmitted. Pages do load third-party resources: Google Fonts (the Inter typeface) and Google Tag Manager, which may in turn load analytics tags. Those third parties may receive ordinary request information such as your IP address, browser type, and the page you visited, and may set their own cookies. Your GIF files are never uploaded and never shared with any third party. Advertising: pages load Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on prior visits to this site or other websites. Google's advertising cookies enable it and its partners to serve ads based on visits to this site and other sites. You may opt out of personalised advertising via Google's Ads Settings (adssettings.google.com) and via www.aboutads.info. Authorised digital sellers for this site are listed in /ads.txt. Your GIF files are never shared with advertisers.",
   "privacy.messages.h2": "Contact messages",
   "privacy.messages.p": "If you use the Contact form, we collect the name, email address, and message you enter, so we can reply to you. The message is sent to the site's contact mailbox through the hosting provider's SMTP service. No retention period is stated here, because none is fixed in the site's code.",
   "privacy.logs.h2": "Server logs",
@@ -175,5 +175,7 @@
   "terms.operator.p": "ZipGIF is run by its creator. Questions about these terms can be sent through the Contact page.",
   "terms.changes.h2": "Changes",
   "terms.changes.p": "These terms may be updated as the product grows. The current version always lives on this page.",
-  "langBar.viewing": "You are reading the {language} version of this page."
+  "langBar.viewing": "You are reading the {language} version of this page.",
+  "tool.discord.label": "Compress for Discord",
+  "tool.discord.blurb": "Hit the 20 MB, 256 KB emoji and 512 KB sticker limits"
 }

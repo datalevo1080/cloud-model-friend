@@ -93,7 +93,7 @@ export function RelatedTools({
         <L to="/" className="text-primary underline underline-offset-4">
           ZipGIF homepage
         </L>{" "}
-        to see all eight tools in one place.
+        to see all nine tools in one place.
       </p>
     </section>
   );

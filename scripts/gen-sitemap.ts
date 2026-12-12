@@ -1,49 +1,94 @@
 /**
- * Regenerates the sitemap set: one sitemap per locale plus a sitemap index.
+ * Regenerates the sitemap set + robots.txt.
  *
  *   bun scripts/gen-sitemap.ts
  *
- * Every URL carries the full hreflang alternate set (all six languages +
- * x-default → English), which is what Google requires for multilingual
- * clustering. No <lastmod> is emitted: nothing in the project tracks a
- * per-page authoritative change date.
+ * Indexable locales only (English + pt-BR since the 2026-12-12 localisation
+ * pause — see PAUSED_INDEXATION_LOCALES in src/i18n/config.ts). Blog URLs
+ * live in exactly one sitemap (sitemap-blog.xml); the English sitemap holds
+ * home, tools, research and about. Every URL carries an accurate <lastmod>;
+ * no changefreq/priority noise.
  */
-import { writeFileSync } from "node:fs";
+import { rmSync, writeFileSync } from "node:fs";
 
 import { BLOG_POSTS } from "../src/lib/blog-posts";
-import { HREFLANG, LOCALES, PAGE_PATHS, SITE, absoluteUrl } from "../src/i18n/config";
+import {
+  HREFLANG,
+  INDEXABLE_LOCALES,
+  PAUSED_INDEXATION_LOCALES,
+  SITE,
+  absoluteUrl,
+} from "../src/i18n/config";
 
-/** Pages intentionally kept out of the sitemap (no search value). */
-const EXCLUDED = new Set(["/contact", "/privacy", "/terms"]);
-const ENGLISH_ONLY = new Set(["/research/gif-compression-test", "/blog", ...BLOG_POSTS.map((p) => p.path)]);
-const SITEMAP_PATHS = PAGE_PATHS.filter((p) => !EXCLUDED.has(p));
+/**
+ * Authoritative per-page change dates (ISO). Update a date only when the
+ * page content actually changes. Pages changed in the Phase 1 SEO pass
+ * (2026-12-12) carry that date; research keeps its publish date.
+ */
+const PAGE_LASTMOD: Record<string, string> = {
+  "/": "2026-12-12",
+  "/gif-compressor": "2026-12-12",
+  "/compress-gif-for-discord": "2026-12-12",
+  "/gif-cropper": "2026-12-12",
+  "/gif-resizer": "2026-12-12",
+  "/gif-speed-changer": "2026-12-12",
+  "/gif-splitter": "2026-12-12",
+  "/gif-trimmer": "2026-12-12",
+  "/png-to-gif": "2026-12-12",
+  "/gif-to-png": "2026-12-12",
+  "/research/gif-compression-test": "2026-09-26",
+  "/about": "2026-12-12",
+};
 
-const PRIORITY = (path: string) =>
-  path === "/" ? "1.0" : ["/about", "/contact", "/privacy", "/terms"].includes(path) ? "0.4" : "0.8";
-const CHANGEFREQ = (path: string) =>
-  ["/privacy", "/terms"].includes(path) ? "yearly" : path === "/" ? "weekly" : "monthly";
+/** Localised (en + pt) page paths, in sitemap order. */
+const LOCALISED_PATHS = [
+  "/",
+  "/gif-compressor",
+  "/compress-gif-for-discord",
+  "/gif-cropper",
+  "/gif-resizer",
+  "/gif-speed-changer",
+  "/gif-splitter",
+  "/gif-trimmer",
+  "/png-to-gif",
+  "/gif-to-png",
+  "/about",
+] as const;
 
-for (const locale of LOCALES) {
-  const localePaths = SITEMAP_PATHS.filter((path) => locale === "en" || !ENGLISH_ONLY.has(path));
-  const urls = localePaths.map((path) => {
-    const alternateLocales = ENGLISH_ONLY.has(path) ? (["en"] as const) : LOCALES;
-    const alternates = [
-      ...alternateLocales.map(
-        (l) =>
-          `    <xhtml:link rel="alternate" hreflang="${HREFLANG[l]}" href="${absoluteUrl(l, path)}" />`,
-      ),
-      `    <xhtml:link rel="alternate" hreflang="x-default" href="${absoluteUrl("en", path)}" />`,
-    ].join("\n");
-    return [
-      "  <url>",
-      `    <loc>${absoluteUrl(locale, path)}</loc>`,
-      alternates,
-      `    <changefreq>${CHANGEFREQ(path)}</changefreq>`,
-      `    <priority>${PRIORITY(path)}</priority>`,
-      "  </url>",
-    ].join("\n");
-  });
+function alternates(path: string): string {
+  return [
+    ...INDEXABLE_LOCALES.map(
+      (l) =>
+        `    <xhtml:link rel="alternate" hreflang="${HREFLANG[l]}" href="${absoluteUrl(l, path)}" />`,
+    ),
+    `    <xhtml:link rel="alternate" hreflang="x-default" href="${absoluteUrl("en", path)}" />`,
+  ].join("\n");
+}
 
+function urlEntry(loc: string, lastmod: string, path?: string): string {
+  return [
+    "  <url>",
+    `    <loc>${loc}</loc>`,
+    `    <lastmod>${lastmod}</lastmod>`,
+    ...(path ? [alternates(path)] : []),
+    "  </url>",
+  ].join("\n");
+}
+
+const childLastmod = new Map<string, string>();
+
+for (const locale of INDEXABLE_LOCALES) {
+  const ordered: string[] =
+    locale === "en"
+      ? [...LOCALISED_PATHS.slice(0, -1), "/research/gif-compression-test", "/about"]
+      : [...LOCALISED_PATHS];
+  const urls = ordered.map((path) =>
+    urlEntry(
+      absoluteUrl(locale, path),
+      PAGE_LASTMOD[path] ?? "2026-12-12",
+      path === "/research/gif-compression-test" ? undefined : path,
+    ),
+  );
   const xml = [
     `<?xml version="1.0" encoding="UTF-8"?>`,
     `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">`,
@@ -52,46 +97,72 @@ for (const locale of LOCALES) {
     "",
   ].join("\n");
   writeFileSync(`public/sitemap-${locale}.xml`, xml);
+  childLastmod.set(
+    `sitemap-${locale}.xml`,
+    ordered
+      .map((p) => PAGE_LASTMOD[p] ?? "2026-12-12")
+      .sort()
+      .at(-1)!,
+  );
 }
 
-// Dedicated blog sitemap with real publish dates as <lastmod>.
-const newest = BLOG_POSTS.map((p) => p.published).sort().at(-1)!;
+// Paused locales: remove stale sitemap files so they cannot be re-submitted
+// or discovered while those pages are noindex.
+for (const locale of PAUSED_INDEXATION_LOCALES) {
+  rmSync(`public/sitemap-${locale}.xml`, { force: true });
+}
+
+// Dedicated blog sitemap — the only sitemap containing blog URLs.
+const blogLastmod = (p: (typeof BLOG_POSTS)[number]) => p.updated ?? p.published;
+const newestBlog = BLOG_POSTS.map(blogLastmod).sort().at(-1)!;
 const blogEntries = [
-  { loc: `${SITE}/blog`, lastmod: newest },
-  ...BLOG_POSTS.map((p) => ({ loc: `${SITE}${p.path}`, lastmod: p.published })),
+  { loc: `${SITE}/blog`, lastmod: newestBlog },
+  ...BLOG_POSTS.map((p) => ({ loc: `${SITE}${p.path}`, lastmod: blogLastmod(p) })),
 ];
 writeFileSync(
   "public/sitemap-blog.xml",
   [
     `<?xml version="1.0" encoding="UTF-8"?>`,
     `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
-    ...blogEntries.map((e) => `  <url>\n    <loc>${e.loc}</loc>\n    <lastmod>${e.lastmod}</lastmod>\n  </url>`),
+    ...blogEntries.map((e) => urlEntry(e.loc, e.lastmod)),
     `</urlset>`,
     "",
   ].join("\n"),
 );
+childLastmod.set("sitemap-blog.xml", newestBlog);
 
+const children = [...INDEXABLE_LOCALES.map((l) => `sitemap-${l}.xml`), "sitemap-blog.xml"];
 const index = [
   `<?xml version="1.0" encoding="UTF-8"?>`,
   `<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
-  ...LOCALES.map((l) => `  <sitemap>\n    <loc>${SITE}/sitemap-${l}.xml</loc>\n  </sitemap>`),
-  `  <sitemap>\n    <loc>${SITE}/sitemap-blog.xml</loc>\n  </sitemap>`,
+  ...children.map(
+    (name) =>
+      `  <sitemap>\n    <loc>${SITE}/${name}</loc>\n    <lastmod>${childLastmod.get(name)}</lastmod>\n  </sitemap>`,
+  ),
   `</sitemapindex>`,
   "",
 ].join("\n");
 writeFileSync("public/sitemap.xml", index);
 
 const robots = [
-  ...["Googlebot", "Bingbot", "Twitterbot", "facebookexternalhit", "GPTBot", "*"].map(
-    (ua) => `User-agent: ${ua}\nAllow: /\n`,
-  ),
+  ...[
+    "Googlebot",
+    "Bingbot",
+    "Twitterbot",
+    "facebookexternalhit",
+    "GPTBot",
+    "ClaudeBot",
+    "PerplexityBot",
+    "CCBot",
+    "*",
+  ].map((ua) => `User-agent: ${ua}\nAllow: /`),
+  "",
   `Sitemap: ${SITE}/sitemap.xml`,
-  ...LOCALES.map((l) => `Sitemap: ${SITE}/sitemap-${l}.xml`),
-  `Sitemap: ${SITE}/sitemap-blog.xml`,
+  ...children.map((name) => `Sitemap: ${SITE}/${name}`),
   "",
 ].join("\n");
 writeFileSync("public/robots.txt", robots);
 
 console.log(
-  `wrote ${LOCALES.length} locale sitemaps, sitemap index and robots.txt`,
+  `wrote ${children.length} child sitemaps (${children.join(", ")}), sitemap index and robots.txt; removed paused-locale sitemaps`,
 );

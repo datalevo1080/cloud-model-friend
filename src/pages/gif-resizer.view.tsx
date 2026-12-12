@@ -1,4 +1,5 @@
 import { L } from "@/components/l";
+import { RelatedTools } from "@/components/related-tools";
 
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -579,6 +580,7 @@ function GifResizerPage() {
             </div>
           </div>
         </section>
+        <RelatedTools current="/gif-resizer" picks={["/gif-compressor", "/gif-cropper", "/compress-gif-for-discord"]} />
       </main>
 
       <SiteFooter />

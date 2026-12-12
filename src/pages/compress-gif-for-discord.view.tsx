@@ -8,14 +8,32 @@ import { SiteFooter } from "@/components/site-footer";
 import { discordFaqs } from "@/lib/discord-faqs";
 import { cn } from "@/lib/utils";
 
-const LAST_UPDATED = "September 2026";
+const LAST_UPDATED = "12 December 2026";
 
 const limits = [
   {
     thing: "Attachment, free",
     limit: "20 MB",
     target: "8 MB",
-    href: "https://discord.com/developers/docs/reference",
+    href: "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+  },
+  {
+    thing: "Attachment, Nitro Basic",
+    limit: "50 MB",
+    target: "50 MB",
+    href: "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+  },
+  {
+    thing: "Attachment, Nitro",
+    limit: "Up to 1 GB",
+    target: "—",
+    href: "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
+  },
+  {
+    thing: "Attachment, server Boost Level 2 / Level 3 (all members)",
+    limit: "50 MB / 100 MB",
+    target: "50 MB / 100 MB",
+    href: "https://support.discord.com/hc/en-us/articles/33694251638295-Discord-Account-Caps-Server-Caps-and-More",
   },
   {
     thing: "Custom emoji, static or animated",
@@ -87,8 +105,12 @@ function DiscordGuide() {
 
           <h2 className="mt-10 text-2xl font-bold tracking-tight">Which preset should I choose?</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">
-            Match the preset to where the GIF is going. These are the limits Discord publishes in
-            its own developer documentation.
+            Match the preset to where the GIF is going. Limits checked against Discord's own
+            support and developer documentation on 12 December 2026. Note that Discord raised
+            the free upload limit from 10 MB to 20 MB in August 2026 and now checks file size
+            before any compression, so older pages quoting 10 MB are out of date; some older
+            Discord tables still show the previous numbers. The 8 MB target on the free preset
+            stays safely under either limit.
           </p>
           <div className="mt-6 overflow-x-auto rounded-2xl border border-border">
             <table className="w-full min-w-[560px] border-collapse text-left text-sm">

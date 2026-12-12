@@ -9,6 +9,7 @@ import {
   Images,
   Maximize2,
   Menu,
+  MessageCircle,
   Moon,
   Scissors,
   Sparkles,
@@ -24,6 +25,7 @@ import { LocaleBar } from "@/components/locale-bar";
 
 const tools = [
   { icon: Zap, key: "tool.compressor", href: "/gif-compressor" },
+  { icon: MessageCircle, key: "tool.discord", href: "/compress-gif-for-discord" },
   { icon: Crop, key: "tool.cropper", href: "/gif-cropper" },
   { icon: Maximize2, key: "tool.resizer", href: "/gif-resizer" },
   { icon: Gauge, key: "tool.speed", href: "/gif-speed-changer" },
@@ -127,7 +129,9 @@ export function SiteHeader() {
                             <span className="block text-sm font-semibold text-foreground">
                               {t(`${tool.key}.label`)}
                             </span>
-                            <span className="block text-xs text-muted-foreground">{t(`${tool.key}.blurb`)}</span>
+                            <span className="block text-xs text-muted-foreground">
+                              {t(`${tool.key}.blurb`)}
+                            </span>
                           </span>
                         </L>
                       </li>
@@ -204,10 +208,7 @@ export function SiteHeader() {
 
       {/* Mobile nav */}
       {menuOpen ? (
-        <div
-          id="mobile-nav"
-          className="border-t border-border bg-background lg:hidden"
-        >
+        <div id="mobile-nav" className="border-t border-border bg-background lg:hidden">
           <nav aria-label="Tools" className="mx-auto max-w-6xl px-4 py-4 sm:px-6">
             <p className="px-1 pb-2 text-xs font-semibold tracking-[0.18em] text-muted-foreground uppercase">
               {t("nav.tools")}
@@ -226,7 +227,9 @@ export function SiteHeader() {
                     </span>
                     <span className="min-w-0">
                       <span className="block text-sm font-semibold">{t(`${tool.key}.label`)}</span>
-                      <span className="block text-xs text-muted-foreground">{t(`${tool.key}.blurb`)}</span>
+                      <span className="block text-xs text-muted-foreground">
+                        {t(`${tool.key}.blurb`)}
+                      </span>
                     </span>
                   </L>
                 </li>

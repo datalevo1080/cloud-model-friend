@@ -1,4 +1,5 @@
 import { L } from "@/components/l";
+import { RelatedTools } from "@/components/related-tools";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Cropper } from "@/components/tool/cropper";
@@ -68,7 +69,21 @@ function GifCropperPage() {
       <main id="main">
         {/* Section 1 — hero + tool */}
         <section className="mx-auto max-w-6xl px-4 pb-8 pt-10 sm:px-6 sm:pt-14">
-          <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
+<nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted-foreground">
+            <ol className="flex flex-wrap items-center gap-2">
+              <li>
+                <L to="/" className="hover:text-foreground">
+                  ZipGIF
+                </L>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li aria-current="page" className="text-foreground">
+                GIF Cropper
+              </li>
+            </ol>
+          </nav>
+
+                    <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">
             GIF Cropper — Crop GIFs Without Losing the Animation
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
@@ -523,6 +538,7 @@ function GifCropperPage() {
             Last updated: August 14, 2026&nbsp;- Built by Shafiullah Tareen.
           </p>
         </section>
+        <RelatedTools current="/gif-cropper" picks={["/gif-compressor", "/gif-resizer", "/compress-gif-for-discord"]} />
       </main>
 
       <SiteFooter />

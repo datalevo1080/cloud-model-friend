@@ -23,7 +23,7 @@ const TITLE = "ZipGIF — Free Online GIF Tools That Never Upload Your Files";
 const DESCRIPTION =
   "Compress, crop, resize, speed up, split, trim and convert GIFs online for free. Every ZipGIF tool runs in your browser, with no uploads, no watermark and no signup.";
 const OG_IMAGE = `${SITE}/og-image.jpg`;
-const LAST_UPDATED = "August 16, 2026";
+const LAST_UPDATED = "December 12, 2026";
 
 const tools = [
   {
@@ -178,8 +178,25 @@ export const options = makeRouteOptions("/", {
           "@type": "Organization",
           name: "ZipGIF",
           url: `${SITE}/`,
-          logo: OG_IMAGE,
-          founder: { "@type": "Person", name: "Shafiullah Tareen" },
+          logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` },
+          foundingDate: "2026",
+          sameAs: ["https://github.com/datalevo1080/cloud-model-friend"],
+          contactPoint: {
+            "@type": "ContactPoint",
+            contactType: "customer support",
+            email: "contact@zipgif.com",
+            url: `${SITE}/contact`,
+          },
+          founder: {
+            "@type": "Person",
+            name: "Shafiullah Tareen",
+            url: `${SITE}/about`,
+            image: `${SITE}/author/shafiullah-tareen.jpg`,
+            sameAs: [
+              "https://www.linkedin.com/in/shafiullah-tareen-507857268",
+              "https://www.facebook.com/shafi.sami.336",
+            ],
+          },
         }),
       },
       {
