@@ -6,6 +6,7 @@
 # Correct MIME type for the web app manifest (was served as text/plain).
 <IfModule mod_mime.c>
   AddType application/manifest+json .webmanifest
+  AddType text/markdown .md
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -16,6 +17,11 @@
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set X-Frame-Options "SAMEORIGIN"
   Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  # RFC 8288 Link headers: advertise the agent-readable catalogue,
+  # Markdown homepage and sitemap. (Hostinger CDN may strip custom
+  # headers; harmless if so, correct at origin.)
+  Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"'
+  Header merge Vary "Accept"
 
   # Long-lived caching for hashed build files.
   <FilesMatch "\.(js|css|woff2|wasm)$">
@@ -49,4 +55,9 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteRule ^\$lang(/.*)?$ / [R=301,L]
+  # Markdown for agents: homepage requests that explicitly accept
+  # text/markdown get the Markdown catalogue instead of HTML.
+  # Browsers never send this Accept value, so humans are unaffected.
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
 </IfModule>

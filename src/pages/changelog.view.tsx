@@ -5,6 +5,15 @@ import { SiteFooter } from "@/components/site-footer";
 const entries = [
   {
     date: "12 December 2026",
+    title: "Agent-ready improvements",
+    items: [
+      "WebMCP tools registered for in-browser AI agents (tool catalogue, platform limits, open-tool navigation); no effect in normal browsers.",
+      "robots.txt now declares Content-Signal preferences: search and AI citation welcome, AI training not consented.",
+      "Homepage available as Markdown for agents that request it; llms.txt advertised via Link headers.",
+    ],
+  },
+  {
+    date: "12 December 2026",
     title: "Video to GIF converter",
     items: [
       "New Video to GIF and MP4 to GIF tools: MP4, WebM and MOV convert in your browser with trim, fps, width and quality controls — no upload, no watermark.",

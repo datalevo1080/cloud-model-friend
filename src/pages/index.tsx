@@ -178,6 +178,9 @@ export const options = makeRouteOptions("/", {
           "@type": "Organization",
           name: "ZipGIF",
           url: `${SITE}/`,
+          email: "contact@zipgif.com",
+          description:
+            "Free browser-based GIF toolbox. All processing runs client-side; files are never uploaded. Online-only service; contact by email.",
           logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` },
           foundingDate: "2026",
           sameAs: ["https://github.com/datalevo1080/cloud-model-friend"],
