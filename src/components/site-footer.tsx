@@ -70,6 +70,20 @@ export function SiteFooter() {
                 </a>
               ))}
             </div>
+            <a
+              href="https://orisbuild.com/tools/zipgif?ref=badge"
+              target="_blank"
+              rel="noopener"
+              className="mt-6 inline-block"
+            >
+              <img
+                src="https://orisbuild.com/badges/featured-dark.svg"
+                alt="Featured on OrisBuild"
+                width={152}
+                height={46}
+                loading="lazy"
+              />
+            </a>
           </div>
 
           <FooterColumn title={t("footer.tools")} links={tools} />
