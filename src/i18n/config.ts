@@ -86,6 +86,28 @@ export const PAGE_PATHS = [
   "/blog/how-to-animate-a-png",
   "/blog/how-to-make-a-gif-size-smaller",
   "/blog/how-to-make-a-gif-from-images",
+  "/tools",
+  "/changelog",
+  "/compress-gif-to-1mb",
+  "/compress-gif-to-256kb",
+  "/compress-gif-to-512kb",
+  "/compress-gif-to-100kb",
+  "/compress-gif-for-slack",
+  "/compress-gif-for-twitch",
+  "/compress-gif-for-email",
+] as const;
+
+/** English-only paths (Phase 2 exact-intent pages, tools hub, changelog). */
+export const ENGLISH_ONLY_PATHS = [
+  "/tools",
+  "/changelog",
+  "/compress-gif-to-1mb",
+  "/compress-gif-to-256kb",
+  "/compress-gif-to-512kb",
+  "/compress-gif-to-100kb",
+  "/compress-gif-for-slack",
+  "/compress-gif-for-twitch",
+  "/compress-gif-for-email",
 ] as const;
 
 /** Prefix a root-relative English path with a locale. English is unchanged. */
@@ -95,15 +117,16 @@ export function localePath(locale: Locale, path: string): string {
   return clean === "/" ? `/${locale}` : `/${locale}${clean}`;
 }
 
-/** Blog and research pages are English-only by design: there are no
- * localized /fr/blog or /fr/research URLs, so any locale-aware link to
+/** Blog, research and Phase 2 exact-intent pages are English-only by
+ * design: there are no localized variants, so any locale-aware link to
  * them must fall back to the English URL instead of prefixing. */
 export function isEnglishOnlyPath(path: string): boolean {
   return (
     path === "/blog" ||
     path.startsWith("/blog/") ||
     path === "/research" ||
-    path.startsWith("/research/")
+    path.startsWith("/research/") ||
+    (ENGLISH_ONLY_PATHS as readonly string[]).includes(path)
   );
 }
 

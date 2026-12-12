@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 import { getPost } from "@/lib/blog-posts";
 
@@ -607,6 +608,7 @@ function HowToMakeAGifSizeSmaller() {
             harness measurement on one synthetic GIF, described in the test section — not from the
             site's tool pages, and not a promise for any other file.
           </p>
+          <RelatedArticles current="/blog/how-to-make-a-gif-size-smaller" />
         </article>
       </main>
       <SiteFooter />

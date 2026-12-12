@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 import { getPost } from "@/lib/blog-posts";
 
@@ -280,6 +281,7 @@ function WhyIsMyGifSoBig() {
           <p className="mt-6 text-sm text-muted-foreground">
             Platform rules change. The Discord limit was taken from the linked page on the publication date.
           </p>
+          <RelatedArticles current="/blog/why-is-my-gif-so-big" />
         </article>
       </main>
       <SiteFooter />

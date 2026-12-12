@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 
 const SRC = {
@@ -552,6 +553,7 @@ function HowManyFpsAreGifs() {
             playback. If your GIF's timing looks wrong, inspect its per-frame delays before assuming
             the file is broken.
           </p>
+          <RelatedArticles current="/blog/how-many-fps-are-gifs" />
         </article>
       </main>
       <SiteFooter />

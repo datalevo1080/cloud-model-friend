@@ -87,6 +87,12 @@ export function SiteFooter() {
             © {new Date().getFullYear()} {t("brand.name")}. {t("footer.builtBy")}.
           </p>
           <nav aria-label="Legal" className="flex flex-wrap gap-x-6 gap-y-2">
+            <L to="/tools" className="underline hover:text-foreground">
+              All tools
+            </L>
+            <L to="/changelog" className="underline hover:text-foreground">
+              Changelog
+            </L>
             <L to="/privacy" className="underline hover:text-foreground">
               {t("footer.privacy")}
             </L>

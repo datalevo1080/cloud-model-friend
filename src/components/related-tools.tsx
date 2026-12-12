@@ -9,7 +9,15 @@ type ToolPath =
   | "/gif-trimmer"
   | "/png-to-gif"
   | "/gif-to-png"
-  | "/compress-gif-for-discord";
+  | "/compress-gif-for-discord"
+  | "/compress-gif-to-1mb"
+  | "/compress-gif-to-256kb"
+  | "/compress-gif-to-512kb"
+  | "/compress-gif-to-100kb"
+  | "/compress-gif-for-slack"
+  | "/compress-gif-for-twitch"
+  | "/compress-gif-for-email"
+  | "/tools";
 
 const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
   "/gif-compressor": {
@@ -47,6 +55,38 @@ const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
   "/compress-gif-for-discord": {
     name: "Compress a GIF for Discord",
     blurb: "Hit the 20 MB attachment, 256 KB emoji and 512 KB sticker limits.",
+  },
+  "/compress-gif-to-1mb": {
+    name: "Compress GIF to 1MB",
+    blurb: "Exact under-1MB target for forms, forums and email.",
+  },
+  "/compress-gif-to-256kb": {
+    name: "Compress GIF to 256KB",
+    blurb: "Emoji-size target with measured results.",
+  },
+  "/compress-gif-to-512kb": {
+    name: "Compress GIF to 512KB",
+    blurb: "Sticker-size target, gentle-first compression.",
+  },
+  "/compress-gif-to-100kb": {
+    name: "Compress GIF to 100KB",
+    blurb: "Tiny-file target for avatars and signatures.",
+  },
+  "/compress-gif-for-slack": {
+    name: "Compress GIF for Slack",
+    blurb: "Custom emoji under 128 KB at 128×128.",
+  },
+  "/compress-gif-for-twitch": {
+    name: "Compress GIF for Twitch",
+    blurb: "Animated emotes at 112×112, exact target.",
+  },
+  "/compress-gif-for-email": {
+    name: "Compress GIF for email",
+    blurb: "Under 1 MB so messages load fast everywhere.",
+  },
+  "/tools": {
+    name: "All GIF tools",
+    blurb: "Every ZipGIF tool, size target and platform preset in one place.",
   },
 };
 
@@ -93,7 +133,7 @@ export function RelatedTools({
         <L to="/" className="text-primary underline underline-offset-4">
           ZipGIF homepage
         </L>{" "}
-        to see all nine tools in one place.
+        to see all tools in one place.
       </p>
     </section>
   );

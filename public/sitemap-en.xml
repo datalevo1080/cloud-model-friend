@@ -71,8 +71,44 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zipgif.com/gif-to-png" />
   </url>
   <url>
+    <loc>https://zipgif.com/tools</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/changelog</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-to-1mb</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-to-256kb</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-to-512kb</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-to-100kb</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-for-slack</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-for-twitch</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://zipgif.com/compress-gif-for-email</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
     <loc>https://zipgif.com/research/gif-compression-test</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://zipgif.com/about</loc>

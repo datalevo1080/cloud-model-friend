@@ -36,9 +36,31 @@ const PAGE_LASTMOD: Record<string, string> = {
   "/gif-trimmer": "2026-12-12",
   "/png-to-gif": "2026-12-12",
   "/gif-to-png": "2026-12-12",
-  "/research/gif-compression-test": "2026-09-26",
+  "/research/gif-compression-test": "2026-12-12",
   "/about": "2026-12-12",
+  "/tools": "2026-12-12",
+  "/changelog": "2026-12-12",
+  "/compress-gif-to-1mb": "2026-12-12",
+  "/compress-gif-to-256kb": "2026-12-12",
+  "/compress-gif-to-512kb": "2026-12-12",
+  "/compress-gif-to-100kb": "2026-12-12",
+  "/compress-gif-for-slack": "2026-12-12",
+  "/compress-gif-for-twitch": "2026-12-12",
+  "/compress-gif-for-email": "2026-12-12",
 };
+
+/** English-only Phase 2 pages: in sitemap-en only, no hreflang alternates. */
+const EN_ONLY_PATHS = [
+  "/tools",
+  "/changelog",
+  "/compress-gif-to-1mb",
+  "/compress-gif-to-256kb",
+  "/compress-gif-to-512kb",
+  "/compress-gif-to-100kb",
+  "/compress-gif-for-slack",
+  "/compress-gif-for-twitch",
+  "/compress-gif-for-email",
+] as const;
 
 /** Localised (en + pt) page paths, in sitemap order. */
 const LOCALISED_PATHS = [
@@ -80,13 +102,21 @@ const childLastmod = new Map<string, string>();
 for (const locale of INDEXABLE_LOCALES) {
   const ordered: string[] =
     locale === "en"
-      ? [...LOCALISED_PATHS.slice(0, -1), "/research/gif-compression-test", "/about"]
+      ? [
+          ...LOCALISED_PATHS.slice(0, -1),
+          ...EN_ONLY_PATHS,
+          "/research/gif-compression-test",
+          "/about",
+        ]
       : [...LOCALISED_PATHS];
   const urls = ordered.map((path) =>
     urlEntry(
       absoluteUrl(locale, path),
       PAGE_LASTMOD[path] ?? "2026-12-12",
-      path === "/research/gif-compression-test" ? undefined : path,
+      path === "/research/gif-compression-test" ||
+        (EN_ONLY_PATHS as readonly string[]).includes(path)
+        ? undefined
+        : path,
     ),
   );
   const xml = [

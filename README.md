@@ -11,8 +11,10 @@ ZipGIF compresses, crops, resizes, retimes, splits, trims and converts GIFs enti
 - [GIF Cropper](https://zipgif.com/gif-cropper) · [GIF Resizer](https://zipgif.com/gif-resizer) · [GIF Speed Changer](https://zipgif.com/gif-speed-changer)
 - [GIF Splitter](https://zipgif.com/gif-splitter) · [GIF Trimmer](https://zipgif.com/gif-trimmer)
 - [PNG to GIF](https://zipgif.com/png-to-gif) · [GIF to PNG](https://zipgif.com/gif-to-png)
+- Exact targets: [1MB](https://zipgif.com/compress-gif-to-1mb) · [512KB](https://zipgif.com/compress-gif-to-512kb) · [256KB](https://zipgif.com/compress-gif-to-256kb) · [100KB](https://zipgif.com/compress-gif-to-100kb)
+- Platforms: [Slack](https://zipgif.com/compress-gif-for-slack) · [Twitch](https://zipgif.com/compress-gif-for-twitch) · [Email](https://zipgif.com/compress-gif-for-email) · [All tools](https://zipgif.com/tools)
 
-Guides live at [zipgif.com/blog](https://zipgif.com/blog); the compression benchmark is at [zipgif.com/research/gif-compression-test](https://zipgif.com/research/gif-compression-test) (16 files, 37.0% average reduction, 69.4% best).
+Guides live at [zipgif.com/blog](https://zipgif.com/blog); the compression benchmark is at [zipgif.com/research/gif-compression-test](https://zipgif.com/research/gif-compression-test) (16 files, 37.0% overall batch reduction, 69.4% best).
 
 ## Privacy model
 

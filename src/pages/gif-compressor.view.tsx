@@ -776,7 +776,7 @@ function Index() {
             <p className="mt-5 text-lg leading-relaxed">
               Across 16 GIFs covering screen recordings, talking heads, flat animation, photographic
               pans and camera noise, our default settings cut the batch from 6.23 MB to 3.93 MB — a
-              37.0% reduction overall, 37.2% on average per file, with a median of 33.0%. The best
+              37.0% reduction overall, 37.2% on average per file, with a median of 32.1%. The best
               file dropped 69.4%. The worst dropped 3.6%.
             </p>
             <div className="mt-8 overflow-x-auto rounded-2xl border border-border bg-card">
@@ -929,6 +929,26 @@ function Index() {
           </div>
         </section>
 
+        <section aria-labelledby="exact-targets" className="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
+          <h2 id="exact-targets" className="text-2xl font-bold tracking-tight sm:text-3xl">
+            Compress to an exact size or platform limit
+          </h2>
+          <p className="mt-4 leading-relaxed text-muted-foreground">
+            Already know your ceiling? Use the page built for it — the tool opens preset to that
+            target:{" "}
+            <L to="/compress-gif-to-1mb" className="text-primary underline underline-offset-4">compress a GIF to 1MB</L>,{" "}
+            <L to="/compress-gif-to-512kb" className="text-primary underline underline-offset-4">compress a GIF to 512KB</L>,{" "}
+            <L to="/compress-gif-to-256kb" className="text-primary underline underline-offset-4">compress a GIF to 256KB</L> or{" "}
+            <L to="/compress-gif-to-100kb" className="text-primary underline underline-offset-4">compress a GIF to 100KB</L>.
+            For a platform, use{" "}
+            <L to="/compress-gif-for-discord" className="text-primary underline underline-offset-4">Discord</L>,{" "}
+            <L to="/compress-gif-for-slack" className="text-primary underline underline-offset-4">Slack</L>,{" "}
+            <L to="/compress-gif-for-twitch" className="text-primary underline underline-offset-4">Twitch</L> or{" "}
+            <L to="/compress-gif-for-email" className="text-primary underline underline-offset-4">email</L>{" "}
+            presets, or browse <L to="/tools" className="text-primary underline underline-offset-4">all tools</L>.
+          </p>
+        </section>
+
         <section aria-labelledby="cta" className="mx-auto max-w-3xl px-4 pb-20 text-center sm:px-6">
           <h2 id="cta" className="text-2xl font-bold tracking-tight sm:text-3xl">
             Go make that GIF smaller
@@ -942,7 +962,7 @@ function Index() {
             Last updated: December 12, 2026&nbsp;- Built by Shafiullah Tareen.
           </p>
         </section>
-        <RelatedTools current="/gif-compressor" picks={["/compress-gif-for-discord", "/gif-resizer", "/gif-cropper"]} />
+        <RelatedTools current="/gif-compressor" picks={["/compress-gif-to-1mb", "/compress-gif-for-discord", "/compress-gif-to-256kb", "/tools"]} />
       </main>
 
       <SiteFooter />

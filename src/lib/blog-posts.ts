@@ -18,6 +18,34 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    path: "/blog/discord-emoji-size-limit",
+    title: "Discord Emoji Size Limit 2026: 128×128 and Under 256 KB",
+    description:
+      "Discord custom emoji must be under 256 KB (256 KiB in the developer docs) and up to 128×128 pixels. The exact limits, formats, slots, and how to shrink an animated GIF emoji that is too big.",
+    excerpt:
+      "128×128 pixels, under 256 KB, shown at 32×32: Discord's custom emoji limits from its own support and developer docs, how they differ from sticker limits, and the fixes when an upload is rejected.",
+    published: "2026-12-12",
+    date: "December 12, 2026",
+    read: "8 min read",
+    tag: "Discord emoji",
+    image: "/og-discord-emoji-size-limit.jpg",
+    alt: "Discord emoji size limit 2026: a 128 by 128 custom emoji under 256 KB, shown at 32 by 32 in chat, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-compress-a-gif-to-256kb",
+    title: "How to Compress a GIF to 256KB (Without Wrecking It)",
+    description:
+      "Compress a GIF to under 256KB for a Discord emoji or any strict upload limit: resize first, then trim and drop frames, then reduce colours — and check the exact byte count before you upload.",
+    excerpt:
+      "256KB is Discord's emoji ceiling and a safe target for several other uploads. The order of operations that gets a GIF under it with the least visible damage, and where 256KB is not small enough.",
+    published: "2026-12-12",
+    date: "December 12, 2026",
+    read: "8 min read",
+    tag: "GIF size",
+    image: "/og-how-to-compress-a-gif-to-256kb.jpg",
+    alt: "How to compress a GIF to 256KB: a large animated GIF shrinking under a 256KB limit by resizing, dropping frames and reducing colours, explained by ZipGIF",
+  },
+  {
     path: "/blog/how-many-fps-are-gifs",
     title: "How Many FPS Are GIFs? Frame Delays Explained",
     description:
@@ -28,7 +56,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 24, 2026",
     read: "9 min read",
     tag: "GIF frame rate",
-    image: "/og-how-many-fps-are-gifs.svg",
+    image: "/og-how-many-fps-are-gifs.jpg",
     alt: "How many FPS are GIFs: GIF frame delays and nominal frame rate explained by ZipGIF",
   },
   {
@@ -43,7 +71,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 26, 2026",
     read: "9 min read",
     tag: "GIF size",
-    image: "/og-how-to-resize-a-gif.svg",
+    image: "/og-how-to-resize-a-gif.jpg",
     alt: "How to resize a GIF without stretching it: an 800 by 600 GIF becoming 400 by 300, a quarter of the pixel area",
   },
   {
@@ -71,7 +99,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 26, 2026",
     read: "10 min read",
     tag: "GIF cropping",
-    image: "/og-how-to-crop-a-gif.svg",
+    image: "/og-how-to-crop-a-gif.jpg",
     alt: "How to crop a GIF without losing the motion: crop vs resize vs trim, framing, and file size explained by ZipGIF",
   },
   {
@@ -86,7 +114,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 24, 2026",
     read: "12 min read",
     tag: "Stickers",
-    image: "/og-how-to-make-a-gif-into-a-sticker.svg",
+    image: "/og-how-to-make-a-gif-into-a-sticker.jpg",
     alt: "How to turn a GIF into a sticker: static, animated, and video sticker paths explained by ZipGIF",
   },
   {
@@ -101,7 +129,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 26, 2026",
     read: "11 min read",
     tag: "Video to GIF",
-    image: "/og-how-to-make-a-gif-from-video.svg",
+    image: "/og-how-to-make-a-gif-from-video.jpg",
     alt: "How to make a GIF from a video: a video clip becoming a looping GIF, explained by ZipGIF",
   },
   {
@@ -130,7 +158,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 26, 2026",
     read: "10 min read",
     tag: "GIF makers",
-    image: "/og-best-free-gif-maker.svg",
+    image: "/og-best-free-gif-maker.jpg",
     alt: "What is the best free GIF maker: comparing GIPHY, EZGIF, Canva, Imgflip and ZipGIF by price, watermark, privacy and features",
   },
   {
@@ -144,7 +172,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 24, 2026",
     read: "10 min read",
     tag: "GIF speed",
-    image: "/og-how-to-slow-down-a-gif.svg",
+    image: "/og-how-to-slow-down-a-gif.jpg",
     alt: "How to slow down a GIF without making it choppy: frame timing, methods, and trade-offs explained by ZipGIF",
   },
   {
@@ -159,7 +187,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 24, 2026",
     read: "13 min read",
     tag: "PNG animation",
-    image: "/og-how-to-animate-a-png.svg",
+    image: "/og-how-to-animate-a-png.jpg",
     alt: "How to animate a PNG image: one still PNG frame becoming a row of animation frames, explained by ZipGIF",
   },
   {
@@ -174,7 +202,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 24, 2026",
     read: "10 min read",
     tag: "GIF size",
-    image: "/og-how-to-make-a-gif-size-smaller.svg",
+    image: "/og-how-to-make-a-gif-size-smaller.jpg",
     alt: "How to make a GIF smaller without ruining quality: a large GIF file shrinking into a smaller one by trimming, resizing, dropping frames and compressing",
   },
   {
@@ -189,7 +217,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "October 26, 2026",
     read: "10 min read",
     tag: "GIF from images",
-    image: "/og-how-to-make-a-gif-from-images.svg",
+    image: "/og-how-to-make-a-gif-from-images.jpg",
     alt: "How to make a GIF from images: three still images becoming one animated GIF, explained by ZipGIF",
   },
 ];

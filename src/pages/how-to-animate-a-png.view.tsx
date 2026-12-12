@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 
 const SRC = {
@@ -564,6 +565,7 @@ function HowToAnimateAPng() {
             Platform rules change; check the destination's current documentation before relying on a
             limit.
           </p>
+          <RelatedArticles current="/blog/how-to-animate-a-png" />
         </article>
       </main>
       <SiteFooter />
