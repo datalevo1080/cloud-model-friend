@@ -1,24 +1,38 @@
-# Claude Model Explorer
+# ZipGIF
 
-Hi lovable, Can you please tells me which Claude latest models you support or have access on creating projects.
+**Free online GIF tools that never upload your files.** Live at [zipgif.com](https://zipgif.com).
 
-This project was built with [Lovable](https://lovable.dev).
+ZipGIF compresses, crops, resizes, retimes, splits, trims and converts GIFs entirely in your browser. The engine is [Gifsicle](https://www.lcdf.org/gifsicle/) compiled to WebAssembly and run in a Web Worker, so your GIF never leaves your device — no uploads, no watermark, no signup, no daily limit.
 
-## Build with Lovable
+## Tools
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c9ad4785-742a-4425-b4a4-419aca357656).
+- [GIF Compressor](https://zipgif.com/gif-compressor) — smart on-device analysis, manual controls, or an exact target size. 200 MB per GIF, 20 per batch.
+- [Compress GIF for Discord](https://zipgif.com/compress-gif-for-discord) — presets for the 20 MB attachment, 256 KB emoji and 512 KB sticker limits.
+- [GIF Cropper](https://zipgif.com/gif-cropper) · [GIF Resizer](https://zipgif.com/gif-resizer) · [GIF Speed Changer](https://zipgif.com/gif-speed-changer)
+- [GIF Splitter](https://zipgif.com/gif-splitter) · [GIF Trimmer](https://zipgif.com/gif-trimmer)
+- [PNG to GIF](https://zipgif.com/png-to-gif) · [GIF to PNG](https://zipgif.com/gif-to-png)
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Guides live at [zipgif.com/blog](https://zipgif.com/blog); the compression benchmark is at [zipgif.com/research/gif-compression-test](https://zipgif.com/research/gif-compression-test) (16 files, 37.0% average reduction, 69.4% best).
+
+## Privacy model
+
+There is no upload endpoint, no queue and no storage bucket. Files are read into browser memory, processed locally and handed back as downloads. The site loads Google Fonts, Tag Manager/Analytics and AdSense (see the [privacy policy](https://zipgif.com/privacy)); file contents are never shared with anyone.
+
+## Tech
+
+TanStack Start (React 19) with full prerendering of every public route, Tailwind CSS, Gifsicle WASM in a worker, English + Brazilian Portuguese indexed editions (more languages available on site). Built with [Lovable](https://lovable.dev) and deployed via Hostinger from this repository — pushes to `main` sync back into Lovable, so keep `main` in a working state and never rewrite published history (see `AGENTS.md`).
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev        # local dev server
+bun run build      # production build + prerender
+bun run test       # vitest
+bun run lint       # eslint
+bun run sitemap    # regenerate sitemaps + robots.txt
 ```
+
+## Maker
+
+Created and maintained by Shafiullah Tareen — [about](https://zipgif.com/about) · [contact](https://zipgif.com/contact) · contact@zipgif.com

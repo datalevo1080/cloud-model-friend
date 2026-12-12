@@ -1,10 +1,11 @@
 import {
   DEFAULT_LOCALE,
   HREFLANG,
-  LOCALES,
+  INDEXABLE_LOCALES,
   SITE,
   type Locale,
   absoluteUrl,
+  isIndexableLocale,
   localePath,
 } from "./config";
 import { translate } from "./index";
@@ -36,9 +37,9 @@ export type HeadResult = {
   scripts?: unknown[];
 };
 
-/** hreflang set for one page path: every language + x-default → English. */
+/** hreflang set for one page path: indexable languages + x-default → English. */
 export function alternateLinks(basePath: string): LinkEntry[] {
-  const links: LinkEntry[] = LOCALES.map((l) => ({
+  const links: LinkEntry[] = INDEXABLE_LOCALES.map((l) => ({
     rel: "alternate",
     hrefLang: HREFLANG[l],
     href: absoluteUrl(l, basePath),
@@ -82,6 +83,12 @@ export function makeRouteOptions<T extends { head?: () => HeadResult }>(
         return next;
       });
 
+      if (!isIndexableLocale(locale)) {
+        const robots = meta.find((entry) => entry["name"] === "robots");
+        if (robots) robots["content"] = "noindex, follow";
+        else meta.push({ name: "robots", content: "noindex, follow" });
+      }
+
       if (locale !== DEFAULT_LOCALE) {
         const titleKey = `meta.${basePath}.title`;
         const descKey = `meta.${basePath}.description`;
@@ -115,7 +122,9 @@ export function makeRouteOptions<T extends { head?: () => HeadResult }>(
       if (!links.some((l) => l["rel"] === "canonical")) {
         links.push({ rel: "canonical", href: absoluteUrl(locale, basePath) });
       }
-      links.push(...alternateLinks(basePath));
+      // Paused locales emit no hreflang set: alternates must be reciprocal
+      // and indexable (see PAUSED_INDEXATION_LOCALES in ./config).
+      if (isIndexableLocale(locale)) links.push(...alternateLinks(basePath));
 
       const scripts = (base.scripts ?? []).map((script) => {
         if (
@@ -129,7 +138,10 @@ export function makeRouteOptions<T extends { head?: () => HeadResult }>(
             .join(`${absoluteUrl(locale, basePath)}"`);
           if (locale !== DEFAULT_LOCALE) {
             try {
-              const parsed = localizeJsonLd(JSON.parse(children), locale) as Record<string, unknown>;
+              const parsed = localizeJsonLd(JSON.parse(children), locale) as Record<
+                string,
+                unknown
+              >;
               parsed["inLanguage"] = HREFLANG[locale];
               children = JSON.stringify(parsed);
             } catch {

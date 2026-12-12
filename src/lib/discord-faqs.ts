@@ -3,7 +3,7 @@
 export const discordFaqs = [
   {
     q: "How do I compress a GIF to under 20 MB for Discord?",
-    a: "Pick the Under 20 MB Upload preset and drop your GIF in. The tool tries optimization first, then gradually reduces colours, size and frames until the file fits. Everything runs in your browser, so nothing is uploaded anywhere.",
+    a: "Discord raised the free upload limit from 10 MB to 20 MB in August 2026 (Nitro Basic 50 MB, Nitro up to 1 GB; checked 12 December 2026 against Discord\u2019s File Attachments FAQ). Pick the Under 20 MB Upload preset and drop your GIF in. The tool tries optimization first, then gradually reduces colours, size and frames until the file fits. Everything runs in your browser, so nothing is uploaded anywhere.",
   },
   {
     q: "How do I make a GIF under 256 KB for a Discord emoji?",

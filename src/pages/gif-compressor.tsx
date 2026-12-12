@@ -20,8 +20,8 @@ const TITLE = "GIF Compressor — Compress GIFs Online Free (No Watermark)";
 const DESCRIPTION =
   "Free online GIF compressor. Reduce GIF file size without losing quality — for Discord, email and the web. No signup, no watermark, nothing uploaded.";
 const OG_IMAGE = `${SITE}/og-image.jpg`;
-const LAST_UPDATED = "August 14, 2026";
-const MODIFIED = "2026-08-12";
+const LAST_UPDATED = "December 12, 2026";
+const MODIFIED = "2026-12-12";
 
 const howToSteps = [
   {
@@ -81,7 +81,9 @@ const methods = [
 ];
 
 const discordLimits = [
-  { thing: "Attachment (free)", limit: "20 MB", note: "Higher with Nitro or server Boost" },
+  { thing: "Attachment (free)", limit: "20 MB", note: "Raised from 10 MB in August 2026; size checked before compression" },
+  { thing: "Attachment (Nitro Basic / Nitro)", limit: "50 MB / up to 1 GB", note: "Per Discord File Attachments FAQ" },
+  { thing: "Attachment (server Boost L2 / L3)", limit: "50 MB / 100 MB", note: "Applies to all members of the boosted server" },
   { thing: "Custom emoji (static or animated)", limit: "256 KiB", note: "128×128 renders best" },
   { thing: "Sticker (PNG, APNG, GIF, Lottie)", limit: "512 KiB", note: "320×320 canvas" },
 ];

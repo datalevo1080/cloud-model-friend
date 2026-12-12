@@ -260,7 +260,12 @@ function HowToMakeAGifIntoASticker() {
             therefore a legitimate Discord sticker file if it fits the cap, while the same GIF
             uploaded to Telegram is not a sticker at all, because Telegram&apos;s sticker uploads
             are PNG, WebP, and WebM files, plus vector animations through its sticker tools (
-            <Cite href={SRC.discord}>Discord sticker documentation</Cite>).
+            <Cite href={SRC.discord}>Discord sticker documentation</Cite>). To fit a GIF under
+            that cap, use the{" "}
+            <L to="/compress-gif-for-discord" className="text-primary underline-offset-4 hover:underline">
+              Compress GIF for Discord tool
+            </L>
+            , which has a 512 KB sticker preset.
           </P>
           <div className="mt-6 overflow-x-auto rounded-xl border border-border">
             <table className="w-full min-w-[640px] text-sm">

@@ -124,6 +124,36 @@ function localePathRedirect(request: Request): Response | undefined {
   return new Response(null, { status: 301, headers: { location: url.toString() } });
 }
 
+/**
+ * Clean-URL redirects for non-locale paths (locale paths are handled by
+ * localePathRedirect above):
+ *  - literal /$lang and /$lang/* — a route-template leak Google crawled and
+ *    reported as a 404 in Search Console — goes to the homepage;
+ *  - UPPERCASE page paths 301 to their lowercase canonical;
+ *  - trailing-slash page paths 301 to the slash-less canonical.
+ * File paths (anything with a dot in the last segment, e.g. /ads.txt,
+ * /assets/*) are never touched: hashed asset names are case-sensitive.
+ * During prerender, prerenderSlashRewrite has already stripped the slash,
+ * so these redirects cannot break the build's zero-redirect requests.
+ */
+function cleanPathRedirect(request: Request): Response | undefined {
+  const url = new URL(request.url);
+  const path = url.pathname;
+  if (path === "/$lang" || path.startsWith("/$lang/")) {
+    url.pathname = "/";
+    url.search = "";
+    return new Response(null, { status: 301, headers: { location: url.toString() } });
+  }
+  const lastSegment = path.split("/").at(-1) ?? "";
+  if (path.startsWith("/assets/") || lastSegment.includes(".")) return undefined;
+  let clean = path;
+  if (clean.length > 1 && clean.endsWith("/")) clean = clean.replace(/\/+$/, "");
+  clean = clean.toLowerCase();
+  if (clean === path) return undefined; // already clean — never self-redirect
+  url.pathname = clean;
+  return new Response(null, { status: 301, headers: { location: url.toString() } });
+}
+
 /** Hashed build files never change, so browsers may keep them for a year. */
 function withCacheHeaders(request: Request, response: Response): Response {
   const path = new URL(request.url).pathname;
@@ -156,7 +186,8 @@ function prerenderSlashRewrite(request: Request): Request {
 export async function fetch(incoming: Request, env: unknown, ctx: unknown) {
   const request = prerenderSlashRewrite(incoming);
   try {
-      const redirect = canonicalHostRedirect(request) ?? localePathRedirect(request);
+      const redirect =
+        canonicalHostRedirect(request) ?? localePathRedirect(request) ?? cleanPathRedirect(request);
       if (redirect) return redirect;
 
       const response = withCacheHeaders(request, await handleStartRequest(request));

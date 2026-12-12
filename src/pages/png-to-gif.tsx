@@ -132,6 +132,17 @@ export const options = makeRouteOptions("/png-to-gif", {
           })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "ZipGIF", item: `${SITE}/` },
+            { "@type": "ListItem", position: 2, name: "PNG to GIF", item: `${SITE}${PATH}` },
+          ],
+        }),
+      },
     ],
   }),
   component: Page,

@@ -1,12 +1,37 @@
-# Long-lived caching for hashed build files (Hostinger / LiteSpeed / Apache).
+# Hostinger / LiteSpeed / Apache rules for the prerendered static site.
+# NOTE: no HSTS here yet — enable only after TLS auto-renewal is verified
+# in hPanel (SEO audit 2026-12-12 flagged a possibly expired certificate).
+
+# Correct MIME type for the web app manifest (was served as text/plain).
+<IfModule mod_mime.c>
+  AddType application/manifest+json .webmanifest
+</IfModule>
+
 <IfModule mod_headers.c>
+  # Security headers (no strict CSP: AdSense/GTM need their origins; the
+  # host already sends Content-Security-Policy: upgrade-insecure-requests).
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+
+  # Long-lived caching for hashed build files.
   <FilesMatch "\.(js|css|woff2|wasm)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
   <FilesMatch "^sw\.js$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
   </FilesMatch>
+  # Prerendered HTML: short browser cache, stale-while-revalidate so
+  # deploys still land quickly.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=300, stale-while-revalidate=86400"
+  </FilesMatch>
+  <FilesMatch "^(robots\.txt|llms\.txt|ads\.txt|sitemap.*\.xml)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
 </IfModule>
+
 <IfModule mod_expires.c>
   ExpiresActive On
   ExpiresByType text/css "access plus 1 year"
@@ -14,4 +39,12 @@
   ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType image/png "access plus 1 week"
   ExpiresByType image/jpeg "access plus 1 week"
+</IfModule>
+
+# Literal route-template leak: /$lang/ (and /$lang/anything) was crawled and
+# 404'd in Search Console. Send it home permanently. The $ is escaped so
+# Apache does not treat it as a backreference.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^\$lang(/.*)?$ / [R=301,L]
 </IfModule>

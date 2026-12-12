@@ -120,6 +120,17 @@ export const options = makeRouteOptions("/gif-cropper", {
           })),
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "ZipGIF", item: `${SITE}/` },
+            { "@type": "ListItem", position: 2, name: "GIF Cropper", item: `${SITE}${PATH}` },
+          ],
+        }),
+      },
     ],
   }),
   component: Page,

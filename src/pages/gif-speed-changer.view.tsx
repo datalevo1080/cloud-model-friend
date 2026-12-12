@@ -1,4 +1,5 @@
 import { L } from "@/components/l";
+import { RelatedTools } from "@/components/related-tools";
 
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -417,6 +418,7 @@ function GifSpeedChangerPage() {
             </div>
           </div>
         </section>
+        <RelatedTools current="/gif-speed-changer" picks={["/gif-compressor", "/gif-trimmer", "/gif-resizer"]} />
       </main>
 
       <SiteFooter />
