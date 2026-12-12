@@ -1,6 +1,6 @@
 # ZipGIF
 
-> ZipGIF is a free, privacy-first online GIF toolbox created and maintained by Shafiullah Tareen, launched in August 2026. All processing runs client-side in the browser via a WebAssembly build of Gifsicle in a Web Worker — files are never uploaded to a server. No watermark, no signup, no daily limit. Compressor limits: 200 MB per GIF, up to 20 GIFs per batch. In ZipGIF's own 16-file test, average size reduction was 37.0% and the best file fell 69.4% (see Research).
+> ZipGIF is a free, privacy-first online GIF toolbox created and maintained by Shafiullah Tareen, launched in August 2026. All processing runs client-side in the browser via a WebAssembly build of Gifsicle in a Web Worker — files are never uploaded to a server. No watermark, no signup, no daily limit. Compressor limits: 200 MB per GIF, up to 20 GIFs per batch. In ZipGIF's own 16-file test, overall batch reduction was 37.0% (37.2% average per file) and the best file fell 69.4% (see Research).
 
 ## Tools
 
@@ -13,13 +13,29 @@
 - [GIF Trimmer](https://zipgif.com/gif-trimmer): Cut a GIF to a start/end range on a visual timeline (GIF cutter).
 - [PNG to GIF](https://zipgif.com/png-to-gif): Build an animated GIF from one or several PNG/JPG/WebP images with a chosen frame delay.
 - [GIF to PNG](https://zipgif.com/gif-to-png): Extract the first frame or every frame of a GIF as PNG files.
+- [All tools](https://zipgif.com/tools): Every tool, size target and platform preset in one place.
+
+## Exact size targets
+
+- [Compress GIF to 1MB](https://zipgif.com/compress-gif-to-1mb): Under-1MB preset for forms, forums and email.
+- [Compress GIF to 512KB](https://zipgif.com/compress-gif-to-512kb): Sticker-size target.
+- [Compress GIF to 256KB](https://zipgif.com/compress-gif-to-256kb): Emoji-size target.
+- [Compress GIF to 100KB](https://zipgif.com/compress-gif-to-100kb): Tiny-file target for avatars and signatures.
+
+## Platform presets
+
+- [Compress GIF for Slack](https://zipgif.com/compress-gif-for-slack): Custom emoji under 128 KB at 128x128.
+- [Compress GIF for Twitch](https://zipgif.com/compress-gif-for-twitch): Animated emotes at 112x112.
+- [Compress GIF for Email](https://zipgif.com/compress-gif-for-email): Under 1 MB for fast-loading email GIFs.
 
 ## Research
 
-- [GIF Compression Test](https://zipgif.com/research/gif-compression-test): 16-GIF benchmark of ZipGIF's default compression — 37.0% average reduction, 69.4% best file, method and per-category results.
+- [GIF Compression Test](https://zipgif.com/research/gif-compression-test): 16-GIF benchmark with full per-file table and downloadable CSV — 37.0% overall batch reduction, 37.2% average per file, 69.4% best file.
 
 ## Guides
 
+- [Discord Emoji Size Limit 2026](https://zipgif.com/blog/discord-emoji-size-limit)
+- [How to Compress a GIF to 256KB](https://zipgif.com/blog/how-to-compress-a-gif-to-256kb)
 - [How to Make a GIF Smaller](https://zipgif.com/blog/how-to-make-a-gif-size-smaller)
 - [Why Is My GIF So Big?](https://zipgif.com/blog/why-is-my-gif-so-big)
 - [How to Crop a GIF](https://zipgif.com/blog/how-to-crop-a-gif)
@@ -40,6 +56,7 @@
 - [Privacy](https://zipgif.com/privacy): No uploads, no file storage, no tracking of file contents; advertising and analytics disclosure.
 - [Contact](https://zipgif.com/contact): contact@zipgif.com
 - [Terms](https://zipgif.com/terms)
+- [Changelog](https://zipgif.com/changelog): Dated product updates.
 - Source code: https://github.com/datalevo1080/cloud-model-friend
 
 ## Languages

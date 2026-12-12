@@ -1,5 +1,13 @@
 import { useEffect, useRef, useState } from "react";
-import { AlertTriangle, CheckCircle2, Download, Loader2, Trash2, UploadCloud, X } from "lucide-react";
+import {
+  AlertTriangle,
+  CheckCircle2,
+  Download,
+  Loader2,
+  Trash2,
+  UploadCloud,
+  X,
+} from "lucide-react";
 import { cn } from "@/lib/utils";
 import { formatBytes, savingsPercent } from "@/lib/format";
 import { hasGifMagicBytes } from "@/lib/gif-validate";
@@ -17,13 +25,21 @@ const MAX_FILES = 10;
 
 type Unit = "KB" | "MB";
 
-type Preset = { id: string; label: string; bytes: number };
+export type TargetPreset = {
+  id: string;
+  label: string;
+  /** Byte budget aimed for — set a little under the named limit. */
+  bytes: number;
+  /** Optional dimension cap enforced alongside the size target. */
+  maxDim?: number;
+};
 
 /** Generic size targets for the compressor page. */
-export const SIZE_PRESETS: Preset[] = [
-  { id: "256kb", label: "256 KB", bytes: 256 * 1024 },
-  { id: "512kb", label: "512 KB", bytes: 512 * 1024 },
-  { id: "1mb", label: "1 MB", bytes: 1024 * 1024 },
+export const SIZE_PRESETS: TargetPreset[] = [
+  { id: "100kb", label: "100 KB", bytes: 98_000 },
+  { id: "256kb", label: "256 KB", bytes: 250_000 },
+  { id: "512kb", label: "512 KB", bytes: 500_000 },
+  { id: "1mb", label: "1 MB", bytes: 980_000 },
   { id: "5mb", label: "5 MB", bytes: 5 * 1024 * 1024 },
   { id: "20mb", label: "20 MB", bytes: 20 * 1024 * 1024 },
 ];
@@ -49,12 +65,25 @@ function outName(name: string): string {
  * Optional "Target file size" mode for /gif-compressor. Same tested ladder
  * engine as the Discord page, batch-capable, 100% in the browser.
  */
-export function TargetFit() {
+export function TargetFit({
+  presets = SIZE_PRESETS,
+  initialPresetId,
+}: {
+  presets?: TargetPreset[];
+  initialPresetId?: string;
+} = {}) {
+  const initialPreset =
+    presets.find((p) => p.id === initialPresetId) ??
+    presets.find((p) => p.id === "1mb") ??
+    presets[0];
   const [entries, setEntries] = useState<Entry[]>([]);
-  const [presetId, setPresetId] = useState<string>("1mb");
+  const [presetId, setPresetId] = useState<string>(initialPreset?.id ?? "custom");
   const [customValue, setCustomValue] = useState("2");
   const [customUnit, setCustomUnit] = useState<Unit>("MB");
-  const [limits, setLimits] = useState<FitLimits>(DEFAULT_LIMITS);
+  const [limits, setLimits] = useState<FitLimits>({
+    ...DEFAULT_LIMITS,
+    maxDim: initialPreset?.maxDim,
+  });
   const [busy, setBusy] = useState(false);
   const [step, setStep] = useState(0);
   const [activeName, setActiveName] = useState("");
@@ -74,7 +103,7 @@ export function TargetFit() {
     [],
   );
 
-  const preset = SIZE_PRESETS.find((p) => p.id === presetId);
+  const preset = presets.find((p) => p.id === presetId);
   const customBytes = Math.round(
     Math.max(0, Number(customValue) || 0) * (customUnit === "MB" ? 1024 * 1024 : 1024),
   );
@@ -186,13 +215,17 @@ export function TargetFit() {
       <fieldset>
         <legend className="text-sm font-semibold">Target file size</legend>
         <div className="mt-3 flex flex-wrap gap-2">
-          {[...SIZE_PRESETS, { id: "custom", label: "Custom", bytes: 0 }].map((p) => (
+          {[...presets, { id: "custom", label: "Custom", bytes: 0 }].map((p) => (
             <button
               key={p.id}
               type="button"
               aria-pressed={presetId === p.id}
               onClick={() => {
                 setPresetId(p.id);
+                setLimits((l) => ({
+                  ...l,
+                  maxDim: "maxDim" in p ? p.maxDim : undefined,
+                }));
                 clearResults();
               }}
               className={cn(
@@ -278,7 +311,9 @@ export function TargetFit() {
           className="flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border-2 border-dashed border-border bg-muted/30 px-4 py-6 text-sm font-semibold transition-colors hover:border-primary/60 hover:bg-primary/5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <UploadCloud className="size-5 text-primary" aria-hidden="true" />
-          {entries.length ? `Add more GIFs (${entries.length}/${MAX_FILES})` : "Choose or drop GIFs"}
+          {entries.length
+            ? `Add more GIFs (${entries.length}/${MAX_FILES})`
+            : "Choose or drop GIFs"}
         </button>
         <input
           ref={inputRef}

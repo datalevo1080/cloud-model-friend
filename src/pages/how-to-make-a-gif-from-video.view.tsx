@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 
 const SRC = {
@@ -515,6 +516,7 @@ function HowToMakeAGifFromVideo() {
             Tool behaviour described here follows ZipGIF's own PNG to GIF page. Platform rules
             change; check the destination's current documentation before relying on a limit.
           </p>
+          <RelatedArticles current="/blog/how-to-make-a-gif-from-video" />
         </article>
       </main>
       <SiteFooter />

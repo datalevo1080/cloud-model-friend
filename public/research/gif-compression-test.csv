@@ -1,0 +1,17 @@
+test_gif,before_size,before_unit,after_size,after_unit,reduction_percent,settings,engine
+"Screen recording, 800×450, 60 frames",100,KB,70,KB,30.4,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Screen recording, 1000×560, 90 frames",181,KB,125,KB,31.2,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Talking head, 480×480, 48 frames",30,KB,11,KB,62.4,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Talking head, 320×320, 30 frames",19,KB,8,KB,60.0,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Flat logo loop, 600×300, 30 frames",10,KB,8,KB,19.9,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Flat logo loop, 900×300, 40 frames",14,KB,11,KB,19.6,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Photographic pan, 640×360, 40 frames",1.68,MB,843,KB,50.9,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Photographic pan, 320×180, 25 frames",339,KB,161,KB,52.5,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Camera noise, 320×240, 30 frames",881,KB,584,KB,33.7,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Camera noise, 480×360, 40 frames",2.54,MB,1.70,MB,33.0,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"UI capture with cursor, 900×500",8,KB,6,KB,28.3,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"UI capture with cursor, 600×340",5,KB,4,KB,28.0,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Progress bar, 60 frames, many duplicates",6,KB,2,KB,69.4,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Progress bar, 800×450, 72 frames",7,KB,2,KB,67.5,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Confetti burst, 400×400, 45 frames",174,KB,167,KB,4.4,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96
+"Confetti burst, 640×640, 60 frames",285,KB,275,KB,3.6,"gifsicle -O3 --lossy=120 --colors=64",Gifsicle 1.96

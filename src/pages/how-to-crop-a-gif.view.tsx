@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 import { getPost } from "@/lib/blog-posts";
 
@@ -547,6 +548,7 @@ function HowToCropAGif() {
             arithmetic, not a measurement — the byte savings on any particular GIF can only be
             read from that GIF&apos;s own result.
           </p>
+          <RelatedArticles current="/blog/how-to-crop-a-gif" />
         </article>
       </main>
       <SiteFooter />

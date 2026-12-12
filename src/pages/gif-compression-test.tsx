@@ -8,7 +8,7 @@ const URL = `${SITE}${PATH}`;
 const IMAGE = `${SITE}/og-gif-compression-test.jpg`;
 const TITLE = "GIF Compression Test: 16-GIF Results — ZipGIF Research";
 const DESCRIPTION =
-  "A small ZipGIF test of 16 GIFs found a 37.0% average file-size reduction and a 69.4% best observed reduction using Gifsicle -O3, lossy 120 and 64 colors.";
+  "ZipGIF compressed 16 test GIFs with Gifsicle -O3, lossy 120 and 64 colors: 6.23 MB to 3.93 MB overall (37.0%), 37.2% average per file, best 69.4%. Full per-file table and CSV download.";
 const PUBLISHED = "2026-09-26";
 
 export const options = {
@@ -41,7 +41,7 @@ export const options = {
           headline: "GIF Compression Test: Results From 16 GIFs",
           description: DESCRIPTION,
           datePublished: PUBLISHED,
-          dateModified: PUBLISHED,
+          dateModified: "2026-12-12",
           mainEntityOfPage: URL,
           image: IMAGE,
           author: { "@type": "Person", name: "Shafiullah Tareen" },
@@ -53,16 +53,39 @@ export const options = {
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Dataset",
-          name: "ZipGIF 16-GIF Compression Test Aggregate Results",
+          name: "ZipGIF 16-GIF Compression Test Results",
           description: DESCRIPTION,
           url: URL,
           datePublished: PUBLISHED,
           creator: { "@type": "Person", name: "Shafiullah Tareen" },
           measurementTechnique: "Gifsicle -O3 --lossy=120 --colors=64",
+          distribution: [
+            {
+              "@type": "DataDownload",
+              encodingFormat: "text/csv",
+              contentUrl: `${SITE}/research/gif-compression-test.csv`,
+            },
+          ],
           variableMeasured: [
             { "@type": "PropertyValue", name: "GIFs tested", value: 16 },
-            { "@type": "PropertyValue", name: "Average file-size reduction", value: 37.0, unitText: "percent" },
-            { "@type": "PropertyValue", name: "Best observed file-size reduction", value: 69.4, unitText: "percent" },
+            {
+              "@type": "PropertyValue",
+              name: "Overall batch file-size reduction",
+              value: 37.0,
+              unitText: "percent",
+            },
+            {
+              "@type": "PropertyValue",
+              name: "Average per-file reduction",
+              value: 37.2,
+              unitText: "percent",
+            },
+            {
+              "@type": "PropertyValue",
+              name: "Best observed file-size reduction",
+              value: 69.4,
+              unitText: "percent",
+            },
           ],
         }),
       },

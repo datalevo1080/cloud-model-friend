@@ -1,0 +1,109 @@
+import { L } from "@/components/l";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+
+const entries = [
+  {
+    date: "12 December 2026",
+    title: "Exact-size and platform pages, tools hub",
+    items: [
+      "New pages: compress GIF to 1MB, 512KB, 256KB and 100KB, plus Slack, Twitch and email presets — each with the tool preset to its target.",
+      "New /tools hub grouping every tool, size target and platform preset.",
+      "This changelog, two new guides, and JPG social images for guides.",
+    ],
+  },
+  {
+    date: "12 December 2026",
+    title: "SEO/GEO Phase 1 fixes",
+    items: [
+      "Homepage now opens with a working compressor instead of a demo.",
+      "Discord limits re-checked against Discord's official FAQ (free uploads are 20 MB since August 2026).",
+      "Sitemaps rebuilt with accurate last-modified dates; llms.txt rewritten with every tool.",
+      "Localised pages in Indonesian, French, Japanese and Spanish remain live but are temporarily excluded from search indexing while English and Portuguese are prioritised.",
+      "ads.txt published and privacy policy updated to disclose advertising accurately.",
+    ],
+  },
+  {
+    date: "15 November 2026",
+    title: "Advertising",
+    items: ["Google AdSense script added sitewide."],
+  },
+  {
+    date: "26 October 2026",
+    title: "Guides and accuracy pass",
+    items: [
+      "Guide library expanded and claims checked against primary sources, including Discord's 20 MB free limit.",
+      "Privacy, terms, contact and About wording corrected; author photo added.",
+    ],
+  },
+  {
+    date: "26 September 2026",
+    title: "Compression research published",
+    items: [
+      "16-GIF compression test published with method and aggregate results (37.0% overall batch reduction, 69.4% best observed).",
+    ],
+  },
+  {
+    date: "August 2026",
+    title: "ZipGIF launched",
+    items: [
+      "Browser-based GIF toolbox launched: compressor, cropper, resizer, speed changer, splitter, trimmer, PNG to GIF and GIF to PNG, all running locally with Gifsicle WebAssembly — no uploads.",
+    ],
+  },
+];
+
+export function Changelog() {
+  return (
+    <div className="flex min-h-screen flex-col bg-background text-foreground">
+      <SiteHeader />
+      <main className="flex-1">
+        <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+          <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
+            <ol className="flex gap-2">
+              <li>
+                <L to="/" className="underline underline-offset-2 hover:text-foreground">
+                  Home
+                </L>
+              </li>
+              <li aria-hidden="true">/</li>
+              <li aria-current="page">Changelog</li>
+            </ol>
+          </nav>
+          <h1 className="mt-6 text-4xl font-bold tracking-tight sm:text-5xl">Changelog</h1>
+          <p className="mt-6 text-lg leading-relaxed">
+            What changed on ZipGIF, newest first. Tool behaviour, limits and guides are dated so you
+            can tell what was checked when.
+          </p>
+          {entries.map((entry) => (
+            <section key={`${entry.date}-${entry.title}`} className="mt-10">
+              <p className="text-sm font-medium text-primary">{entry.date}</p>
+              <h2 className="mt-1 text-2xl font-bold tracking-tight">{entry.title}</h2>
+              <ul className="mt-3 list-disc space-y-2 pl-5 text-muted-foreground">
+                {entry.items.map((item) => (
+                  <li key={item} className="leading-relaxed">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+          <p className="mt-12 text-muted-foreground">
+            See{" "}
+            <L to="/tools" className="text-primary underline underline-offset-4">
+              all tools
+            </L>{" "}
+            or read the{" "}
+            <L to="/blog" className="text-primary underline underline-offset-4">
+              guides
+            </L>
+            .
+          </p>
+        </article>
+      </main>
+      <SiteFooter />
+    </div>
+  );
+}
+
+export const Page = Changelog;
+export default Changelog;

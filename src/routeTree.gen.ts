@@ -11,7 +11,15 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as ChangelogRouteImport } from './routes/changelog'
 import { Route as CompressGifForDiscordRouteImport } from './routes/compress-gif-for-discord'
+import { Route as CompressGifForEmailRouteImport } from './routes/compress-gif-for-email'
+import { Route as CompressGifForSlackRouteImport } from './routes/compress-gif-for-slack'
+import { Route as CompressGifForTwitchRouteImport } from './routes/compress-gif-for-twitch'
+import { Route as CompressGifTo100kbRouteImport } from './routes/compress-gif-to-100kb'
+import { Route as CompressGifTo1mbRouteImport } from './routes/compress-gif-to-1mb'
+import { Route as CompressGifTo256kbRouteImport } from './routes/compress-gif-to-256kb'
+import { Route as CompressGifTo512kbRouteImport } from './routes/compress-gif-to-512kb'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as GifCompressorRouteImport } from './routes/gif-compressor'
 import { Route as GifCropperRouteImport } from './routes/gif-cropper'
@@ -23,6 +31,7 @@ import { Route as GifTrimmerRouteImport } from './routes/gif-trimmer'
 import { Route as PngToGifRouteImport } from './routes/png-to-gif'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as ToolsRouteImport } from './routes/tools'
 import { Route as LangIndexRouteImport } from './routes/$lang/index'
 import { Route as LangAboutRouteImport } from './routes/$lang/about'
 import { Route as LangCompressGifForDiscordRouteImport } from './routes/$lang/compress-gif-for-discord'
@@ -39,9 +48,11 @@ import { Route as LangPrivacyRouteImport } from './routes/$lang/privacy'
 import { Route as LangTermsRouteImport } from './routes/$lang/terms'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogBestFreeGifMakerRouteImport } from './routes/blog.best-free-gif-maker'
+import { Route as BlogDiscordEmojiSizeLimitRouteImport } from './routes/blog.discord-emoji-size-limit'
 import { Route as BlogHowLongCanAGifBeRouteImport } from './routes/blog.how-long-can-a-gif-be'
 import { Route as BlogHowManyFpsAreGifsRouteImport } from './routes/blog.how-many-fps-are-gifs'
 import { Route as BlogHowToAnimateAPngRouteImport } from './routes/blog.how-to-animate-a-png'
+import { Route as BlogHowToCompressAGifTo256kbRouteImport } from './routes/blog.how-to-compress-a-gif-to-256kb'
 import { Route as BlogHowToCropAGifRouteImport } from './routes/blog.how-to-crop-a-gif'
 import { Route as BlogHowToMakeAGifFromImagesRouteImport } from './routes/blog.how-to-make-a-gif-from-images'
 import { Route as BlogHowToMakeAGifFromVideoRouteImport } from './routes/blog.how-to-make-a-gif-from-video'
@@ -62,9 +73,49 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ChangelogRoute = ChangelogRouteImport.update({
+  id: '/changelog',
+  path: '/changelog',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CompressGifForDiscordRoute = CompressGifForDiscordRouteImport.update({
   id: '/compress-gif-for-discord',
   path: '/compress-gif-for-discord',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifForEmailRoute = CompressGifForEmailRouteImport.update({
+  id: '/compress-gif-for-email',
+  path: '/compress-gif-for-email',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifForSlackRoute = CompressGifForSlackRouteImport.update({
+  id: '/compress-gif-for-slack',
+  path: '/compress-gif-for-slack',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifForTwitchRoute = CompressGifForTwitchRouteImport.update({
+  id: '/compress-gif-for-twitch',
+  path: '/compress-gif-for-twitch',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifTo100kbRoute = CompressGifTo100kbRouteImport.update({
+  id: '/compress-gif-to-100kb',
+  path: '/compress-gif-to-100kb',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifTo1mbRoute = CompressGifTo1mbRouteImport.update({
+  id: '/compress-gif-to-1mb',
+  path: '/compress-gif-to-1mb',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifTo256kbRoute = CompressGifTo256kbRouteImport.update({
+  id: '/compress-gif-to-256kb',
+  path: '/compress-gif-to-256kb',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompressGifTo512kbRoute = CompressGifTo512kbRouteImport.update({
+  id: '/compress-gif-to-512kb',
+  path: '/compress-gif-to-512kb',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -120,6 +171,11 @@ const PrivacyRoute = PrivacyRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ToolsRoute = ToolsRouteImport.update({
+  id: '/tools',
+  path: '/tools',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LangIndexRoute = LangIndexRouteImport.update({
@@ -203,6 +259,12 @@ const BlogBestFreeGifMakerRoute = BlogBestFreeGifMakerRouteImport.update({
   path: '/blog/best-free-gif-maker',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogDiscordEmojiSizeLimitRoute =
+  BlogDiscordEmojiSizeLimitRouteImport.update({
+    id: '/blog/discord-emoji-size-limit',
+    path: '/blog/discord-emoji-size-limit',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogHowLongCanAGifBeRoute = BlogHowLongCanAGifBeRouteImport.update({
   id: '/blog/how-long-can-a-gif-be',
   path: '/blog/how-long-can-a-gif-be',
@@ -218,6 +280,12 @@ const BlogHowToAnimateAPngRoute = BlogHowToAnimateAPngRouteImport.update({
   path: '/blog/how-to-animate-a-png',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogHowToCompressAGifTo256kbRoute =
+  BlogHowToCompressAGifTo256kbRouteImport.update({
+    id: '/blog/how-to-compress-a-gif-to-256kb',
+    path: '/blog/how-to-compress-a-gif-to-256kb',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogHowToCropAGifRoute = BlogHowToCropAGifRouteImport.update({
   id: '/blog/how-to-crop-a-gif',
   path: '/blog/how-to-crop-a-gif',
@@ -272,7 +340,15 @@ const ResearchGifCompressionTestRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/changelog': typeof ChangelogRoute
   '/compress-gif-for-discord': typeof CompressGifForDiscordRoute
+  '/compress-gif-for-email': typeof CompressGifForEmailRoute
+  '/compress-gif-for-slack': typeof CompressGifForSlackRoute
+  '/compress-gif-for-twitch': typeof CompressGifForTwitchRoute
+  '/compress-gif-to-100kb': typeof CompressGifTo100kbRoute
+  '/compress-gif-to-1mb': typeof CompressGifTo1mbRoute
+  '/compress-gif-to-256kb': typeof CompressGifTo256kbRoute
+  '/compress-gif-to-512kb': typeof CompressGifTo512kbRoute
   '/contact': typeof ContactRoute
   '/gif-compressor': typeof GifCompressorRoute
   '/gif-cropper': typeof GifCropperRoute
@@ -284,6 +360,7 @@ export interface FileRoutesByFullPath {
   '/png-to-gif': typeof PngToGifRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/tools': typeof ToolsRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/compress-gif-for-discord': typeof LangCompressGifForDiscordRoute
   '/$lang/contact': typeof LangContactRoute
@@ -298,9 +375,11 @@ export interface FileRoutesByFullPath {
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/terms': typeof LangTermsRoute
   '/blog/best-free-gif-maker': typeof BlogBestFreeGifMakerRoute
+  '/blog/discord-emoji-size-limit': typeof BlogDiscordEmojiSizeLimitRoute
   '/blog/how-long-can-a-gif-be': typeof BlogHowLongCanAGifBeRoute
   '/blog/how-many-fps-are-gifs': typeof BlogHowManyFpsAreGifsRoute
   '/blog/how-to-animate-a-png': typeof BlogHowToAnimateAPngRoute
+  '/blog/how-to-compress-a-gif-to-256kb': typeof BlogHowToCompressAGifTo256kbRoute
   '/blog/how-to-crop-a-gif': typeof BlogHowToCropAGifRoute
   '/blog/how-to-make-a-gif-from-images': typeof BlogHowToMakeAGifFromImagesRoute
   '/blog/how-to-make-a-gif-from-video': typeof BlogHowToMakeAGifFromVideoRoute
@@ -316,7 +395,15 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/changelog': typeof ChangelogRoute
   '/compress-gif-for-discord': typeof CompressGifForDiscordRoute
+  '/compress-gif-for-email': typeof CompressGifForEmailRoute
+  '/compress-gif-for-slack': typeof CompressGifForSlackRoute
+  '/compress-gif-for-twitch': typeof CompressGifForTwitchRoute
+  '/compress-gif-to-100kb': typeof CompressGifTo100kbRoute
+  '/compress-gif-to-1mb': typeof CompressGifTo1mbRoute
+  '/compress-gif-to-256kb': typeof CompressGifTo256kbRoute
+  '/compress-gif-to-512kb': typeof CompressGifTo512kbRoute
   '/contact': typeof ContactRoute
   '/gif-compressor': typeof GifCompressorRoute
   '/gif-cropper': typeof GifCropperRoute
@@ -328,6 +415,7 @@ export interface FileRoutesByTo {
   '/png-to-gif': typeof PngToGifRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/tools': typeof ToolsRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/compress-gif-for-discord': typeof LangCompressGifForDiscordRoute
   '/$lang/contact': typeof LangContactRoute
@@ -342,9 +430,11 @@ export interface FileRoutesByTo {
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/terms': typeof LangTermsRoute
   '/blog/best-free-gif-maker': typeof BlogBestFreeGifMakerRoute
+  '/blog/discord-emoji-size-limit': typeof BlogDiscordEmojiSizeLimitRoute
   '/blog/how-long-can-a-gif-be': typeof BlogHowLongCanAGifBeRoute
   '/blog/how-many-fps-are-gifs': typeof BlogHowManyFpsAreGifsRoute
   '/blog/how-to-animate-a-png': typeof BlogHowToAnimateAPngRoute
+  '/blog/how-to-compress-a-gif-to-256kb': typeof BlogHowToCompressAGifTo256kbRoute
   '/blog/how-to-crop-a-gif': typeof BlogHowToCropAGifRoute
   '/blog/how-to-make-a-gif-from-images': typeof BlogHowToMakeAGifFromImagesRoute
   '/blog/how-to-make-a-gif-from-video': typeof BlogHowToMakeAGifFromVideoRoute
@@ -361,7 +451,15 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/changelog': typeof ChangelogRoute
   '/compress-gif-for-discord': typeof CompressGifForDiscordRoute
+  '/compress-gif-for-email': typeof CompressGifForEmailRoute
+  '/compress-gif-for-slack': typeof CompressGifForSlackRoute
+  '/compress-gif-for-twitch': typeof CompressGifForTwitchRoute
+  '/compress-gif-to-100kb': typeof CompressGifTo100kbRoute
+  '/compress-gif-to-1mb': typeof CompressGifTo1mbRoute
+  '/compress-gif-to-256kb': typeof CompressGifTo256kbRoute
+  '/compress-gif-to-512kb': typeof CompressGifTo512kbRoute
   '/contact': typeof ContactRoute
   '/gif-compressor': typeof GifCompressorRoute
   '/gif-cropper': typeof GifCropperRoute
@@ -373,6 +471,7 @@ export interface FileRoutesById {
   '/png-to-gif': typeof PngToGifRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
+  '/tools': typeof ToolsRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/compress-gif-for-discord': typeof LangCompressGifForDiscordRoute
   '/$lang/contact': typeof LangContactRoute
@@ -387,9 +486,11 @@ export interface FileRoutesById {
   '/$lang/privacy': typeof LangPrivacyRoute
   '/$lang/terms': typeof LangTermsRoute
   '/blog/best-free-gif-maker': typeof BlogBestFreeGifMakerRoute
+  '/blog/discord-emoji-size-limit': typeof BlogDiscordEmojiSizeLimitRoute
   '/blog/how-long-can-a-gif-be': typeof BlogHowLongCanAGifBeRoute
   '/blog/how-many-fps-are-gifs': typeof BlogHowManyFpsAreGifsRoute
   '/blog/how-to-animate-a-png': typeof BlogHowToAnimateAPngRoute
+  '/blog/how-to-compress-a-gif-to-256kb': typeof BlogHowToCompressAGifTo256kbRoute
   '/blog/how-to-crop-a-gif': typeof BlogHowToCropAGifRoute
   '/blog/how-to-make-a-gif-from-images': typeof BlogHowToMakeAGifFromImagesRoute
   '/blog/how-to-make-a-gif-from-video': typeof BlogHowToMakeAGifFromVideoRoute
@@ -407,7 +508,15 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/changelog'
     | '/compress-gif-for-discord'
+    | '/compress-gif-for-email'
+    | '/compress-gif-for-slack'
+    | '/compress-gif-for-twitch'
+    | '/compress-gif-to-100kb'
+    | '/compress-gif-to-1mb'
+    | '/compress-gif-to-256kb'
+    | '/compress-gif-to-512kb'
     | '/contact'
     | '/gif-compressor'
     | '/gif-cropper'
@@ -419,6 +528,7 @@ export interface FileRouteTypes {
     | '/png-to-gif'
     | '/privacy'
     | '/terms'
+    | '/tools'
     | '/$lang/about'
     | '/$lang/compress-gif-for-discord'
     | '/$lang/contact'
@@ -433,9 +543,11 @@ export interface FileRouteTypes {
     | '/$lang/privacy'
     | '/$lang/terms'
     | '/blog/best-free-gif-maker'
+    | '/blog/discord-emoji-size-limit'
     | '/blog/how-long-can-a-gif-be'
     | '/blog/how-many-fps-are-gifs'
     | '/blog/how-to-animate-a-png'
+    | '/blog/how-to-compress-a-gif-to-256kb'
     | '/blog/how-to-crop-a-gif'
     | '/blog/how-to-make-a-gif-from-images'
     | '/blog/how-to-make-a-gif-from-video'
@@ -451,7 +563,15 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/changelog'
     | '/compress-gif-for-discord'
+    | '/compress-gif-for-email'
+    | '/compress-gif-for-slack'
+    | '/compress-gif-for-twitch'
+    | '/compress-gif-to-100kb'
+    | '/compress-gif-to-1mb'
+    | '/compress-gif-to-256kb'
+    | '/compress-gif-to-512kb'
     | '/contact'
     | '/gif-compressor'
     | '/gif-cropper'
@@ -463,6 +583,7 @@ export interface FileRouteTypes {
     | '/png-to-gif'
     | '/privacy'
     | '/terms'
+    | '/tools'
     | '/$lang/about'
     | '/$lang/compress-gif-for-discord'
     | '/$lang/contact'
@@ -477,9 +598,11 @@ export interface FileRouteTypes {
     | '/$lang/privacy'
     | '/$lang/terms'
     | '/blog/best-free-gif-maker'
+    | '/blog/discord-emoji-size-limit'
     | '/blog/how-long-can-a-gif-be'
     | '/blog/how-many-fps-are-gifs'
     | '/blog/how-to-animate-a-png'
+    | '/blog/how-to-compress-a-gif-to-256kb'
     | '/blog/how-to-crop-a-gif'
     | '/blog/how-to-make-a-gif-from-images'
     | '/blog/how-to-make-a-gif-from-video'
@@ -495,7 +618,15 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/changelog'
     | '/compress-gif-for-discord'
+    | '/compress-gif-for-email'
+    | '/compress-gif-for-slack'
+    | '/compress-gif-for-twitch'
+    | '/compress-gif-to-100kb'
+    | '/compress-gif-to-1mb'
+    | '/compress-gif-to-256kb'
+    | '/compress-gif-to-512kb'
     | '/contact'
     | '/gif-compressor'
     | '/gif-cropper'
@@ -507,6 +638,7 @@ export interface FileRouteTypes {
     | '/png-to-gif'
     | '/privacy'
     | '/terms'
+    | '/tools'
     | '/$lang/about'
     | '/$lang/compress-gif-for-discord'
     | '/$lang/contact'
@@ -521,9 +653,11 @@ export interface FileRouteTypes {
     | '/$lang/privacy'
     | '/$lang/terms'
     | '/blog/best-free-gif-maker'
+    | '/blog/discord-emoji-size-limit'
     | '/blog/how-long-can-a-gif-be'
     | '/blog/how-many-fps-are-gifs'
     | '/blog/how-to-animate-a-png'
+    | '/blog/how-to-compress-a-gif-to-256kb'
     | '/blog/how-to-crop-a-gif'
     | '/blog/how-to-make-a-gif-from-images'
     | '/blog/how-to-make-a-gif-from-video'
@@ -540,7 +674,15 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  ChangelogRoute: typeof ChangelogRoute
   CompressGifForDiscordRoute: typeof CompressGifForDiscordRoute
+  CompressGifForEmailRoute: typeof CompressGifForEmailRoute
+  CompressGifForSlackRoute: typeof CompressGifForSlackRoute
+  CompressGifForTwitchRoute: typeof CompressGifForTwitchRoute
+  CompressGifTo100kbRoute: typeof CompressGifTo100kbRoute
+  CompressGifTo1mbRoute: typeof CompressGifTo1mbRoute
+  CompressGifTo256kbRoute: typeof CompressGifTo256kbRoute
+  CompressGifTo512kbRoute: typeof CompressGifTo512kbRoute
   ContactRoute: typeof ContactRoute
   GifCompressorRoute: typeof GifCompressorRoute
   GifCropperRoute: typeof GifCropperRoute
@@ -552,6 +694,7 @@ export interface RootRouteChildren {
   PngToGifRoute: typeof PngToGifRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
+  ToolsRoute: typeof ToolsRoute
   LangAboutRoute: typeof LangAboutRoute
   LangCompressGifForDiscordRoute: typeof LangCompressGifForDiscordRoute
   LangContactRoute: typeof LangContactRoute
@@ -566,9 +709,11 @@ export interface RootRouteChildren {
   LangPrivacyRoute: typeof LangPrivacyRoute
   LangTermsRoute: typeof LangTermsRoute
   BlogBestFreeGifMakerRoute: typeof BlogBestFreeGifMakerRoute
+  BlogDiscordEmojiSizeLimitRoute: typeof BlogDiscordEmojiSizeLimitRoute
   BlogHowLongCanAGifBeRoute: typeof BlogHowLongCanAGifBeRoute
   BlogHowManyFpsAreGifsRoute: typeof BlogHowManyFpsAreGifsRoute
   BlogHowToAnimateAPngRoute: typeof BlogHowToAnimateAPngRoute
+  BlogHowToCompressAGifTo256kbRoute: typeof BlogHowToCompressAGifTo256kbRoute
   BlogHowToCropAGifRoute: typeof BlogHowToCropAGifRoute
   BlogHowToMakeAGifFromImagesRoute: typeof BlogHowToMakeAGifFromImagesRoute
   BlogHowToMakeAGifFromVideoRoute: typeof BlogHowToMakeAGifFromVideoRoute
@@ -598,11 +743,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/changelog': {
+      id: '/changelog'
+      path: '/changelog'
+      fullPath: '/changelog'
+      preLoaderRoute: typeof ChangelogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/compress-gif-for-discord': {
       id: '/compress-gif-for-discord'
       path: '/compress-gif-for-discord'
       fullPath: '/compress-gif-for-discord'
       preLoaderRoute: typeof CompressGifForDiscordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-for-email': {
+      id: '/compress-gif-for-email'
+      path: '/compress-gif-for-email'
+      fullPath: '/compress-gif-for-email'
+      preLoaderRoute: typeof CompressGifForEmailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-for-slack': {
+      id: '/compress-gif-for-slack'
+      path: '/compress-gif-for-slack'
+      fullPath: '/compress-gif-for-slack'
+      preLoaderRoute: typeof CompressGifForSlackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-for-twitch': {
+      id: '/compress-gif-for-twitch'
+      path: '/compress-gif-for-twitch'
+      fullPath: '/compress-gif-for-twitch'
+      preLoaderRoute: typeof CompressGifForTwitchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-to-100kb': {
+      id: '/compress-gif-to-100kb'
+      path: '/compress-gif-to-100kb'
+      fullPath: '/compress-gif-to-100kb'
+      preLoaderRoute: typeof CompressGifTo100kbRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-to-1mb': {
+      id: '/compress-gif-to-1mb'
+      path: '/compress-gif-to-1mb'
+      fullPath: '/compress-gif-to-1mb'
+      preLoaderRoute: typeof CompressGifTo1mbRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-to-256kb': {
+      id: '/compress-gif-to-256kb'
+      path: '/compress-gif-to-256kb'
+      fullPath: '/compress-gif-to-256kb'
+      preLoaderRoute: typeof CompressGifTo256kbRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compress-gif-to-512kb': {
+      id: '/compress-gif-to-512kb'
+      path: '/compress-gif-to-512kb'
+      fullPath: '/compress-gif-to-512kb'
+      preLoaderRoute: typeof CompressGifTo512kbRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -680,6 +881,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tools': {
+      id: '/tools'
+      path: '/tools'
+      fullPath: '/tools'
+      preLoaderRoute: typeof ToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$lang/': {
@@ -794,6 +1002,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogBestFreeGifMakerRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/discord-emoji-size-limit': {
+      id: '/blog/discord-emoji-size-limit'
+      path: '/blog/discord-emoji-size-limit'
+      fullPath: '/blog/discord-emoji-size-limit'
+      preLoaderRoute: typeof BlogDiscordEmojiSizeLimitRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/how-long-can-a-gif-be': {
       id: '/blog/how-long-can-a-gif-be'
       path: '/blog/how-long-can-a-gif-be'
@@ -813,6 +1028,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/how-to-animate-a-png'
       fullPath: '/blog/how-to-animate-a-png'
       preLoaderRoute: typeof BlogHowToAnimateAPngRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/how-to-compress-a-gif-to-256kb': {
+      id: '/blog/how-to-compress-a-gif-to-256kb'
+      path: '/blog/how-to-compress-a-gif-to-256kb'
+      fullPath: '/blog/how-to-compress-a-gif-to-256kb'
+      preLoaderRoute: typeof BlogHowToCompressAGifTo256kbRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/how-to-crop-a-gif': {
@@ -884,7 +1106,15 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  ChangelogRoute: ChangelogRoute,
   CompressGifForDiscordRoute: CompressGifForDiscordRoute,
+  CompressGifForEmailRoute: CompressGifForEmailRoute,
+  CompressGifForSlackRoute: CompressGifForSlackRoute,
+  CompressGifForTwitchRoute: CompressGifForTwitchRoute,
+  CompressGifTo100kbRoute: CompressGifTo100kbRoute,
+  CompressGifTo1mbRoute: CompressGifTo1mbRoute,
+  CompressGifTo256kbRoute: CompressGifTo256kbRoute,
+  CompressGifTo512kbRoute: CompressGifTo512kbRoute,
   ContactRoute: ContactRoute,
   GifCompressorRoute: GifCompressorRoute,
   GifCropperRoute: GifCropperRoute,
@@ -896,6 +1126,7 @@ const rootRouteChildren: RootRouteChildren = {
   PngToGifRoute: PngToGifRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
+  ToolsRoute: ToolsRoute,
   LangAboutRoute: LangAboutRoute,
   LangCompressGifForDiscordRoute: LangCompressGifForDiscordRoute,
   LangContactRoute: LangContactRoute,
@@ -910,9 +1141,11 @@ const rootRouteChildren: RootRouteChildren = {
   LangPrivacyRoute: LangPrivacyRoute,
   LangTermsRoute: LangTermsRoute,
   BlogBestFreeGifMakerRoute: BlogBestFreeGifMakerRoute,
+  BlogDiscordEmojiSizeLimitRoute: BlogDiscordEmojiSizeLimitRoute,
   BlogHowLongCanAGifBeRoute: BlogHowLongCanAGifBeRoute,
   BlogHowManyFpsAreGifsRoute: BlogHowManyFpsAreGifsRoute,
   BlogHowToAnimateAPngRoute: BlogHowToAnimateAPngRoute,
+  BlogHowToCompressAGifTo256kbRoute: BlogHowToCompressAGifTo256kbRoute,
   BlogHowToCropAGifRoute: BlogHowToCropAGifRoute,
   BlogHowToMakeAGifFromImagesRoute: BlogHowToMakeAGifFromImagesRoute,
   BlogHowToMakeAGifFromVideoRoute: BlogHowToMakeAGifFromVideoRoute,

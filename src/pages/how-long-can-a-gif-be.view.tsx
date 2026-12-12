@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 
 const SRC = {
@@ -396,6 +397,7 @@ function HowLongCanAGifBe() {
           <p className="mt-6 text-sm text-muted-foreground">
             Platform rules change. Numbers above were taken from the linked pages on the publication date.
           </p>
+          <RelatedArticles current="/blog/how-long-can-a-gif-be" />
         </article>
       </main>
       <SiteFooter />

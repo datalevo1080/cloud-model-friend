@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 import { getPost } from "@/lib/blog-posts";
 
@@ -523,6 +524,7 @@ function BestFreeGifMaker() {
             were verified against the site's own tool code, not borrowed from marketing
             copy.
           </p>
+          <RelatedArticles current="/blog/best-free-gif-maker" />
         </article>
       </main>
       <SiteFooter />

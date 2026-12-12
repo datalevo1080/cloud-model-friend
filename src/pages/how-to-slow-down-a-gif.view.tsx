@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 
 const SRC = {
@@ -569,6 +570,7 @@ function HowToSlowDownAGif() {
             trimming first, work through the method that matches the actual problem — then{" "}
             <In to="/gif-speed-changer">slow it down with the GIF speed changer</In>.
           </p>
+          <RelatedArticles current="/blog/how-to-slow-down-a-gif" />
         </article>
       </main>
       <SiteFooter />

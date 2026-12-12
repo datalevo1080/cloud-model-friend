@@ -252,7 +252,7 @@ function DiscordGuide() {
             private, and done in seconds.
           </p>
         </article>
-        <RelatedTools current="/compress-gif-for-discord" picks={["/gif-compressor", "/gif-resizer", "/gif-cropper"]} />
+        <RelatedTools current="/compress-gif-for-discord" picks={["/compress-gif-to-256kb", "/compress-gif-to-512kb", "/compress-gif-for-slack", "/tools"]} />
 
       </main>
       <SiteFooter />

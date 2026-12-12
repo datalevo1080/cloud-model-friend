@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 
 const SRC = {
@@ -616,6 +617,7 @@ function HowToMakeAGifIntoASticker() {
             <In to="/gif-to-png">export that frame as a PNG</In> and check it against your
             platform&apos;s sticker requirements before uploading.
           </p>
+          <RelatedArticles current="/blog/how-to-make-a-gif-into-a-sticker" />
         </article>
       </main>
       <SiteFooter />

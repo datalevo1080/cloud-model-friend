@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { L } from "@/components/l";
 import { SiteFooter } from "@/components/site-footer";
+import { RelatedArticles } from "@/components/related-articles";
 import { SiteHeader } from "@/components/site-header";
 import { getPost } from "@/lib/blog-posts";
 
@@ -529,6 +530,7 @@ function HowToResizeAGif() {
             from a resize depends on the individual GIF — headers, palettes, and per-frame overhead
             do not shrink with the picture.
           </p>
+          <RelatedArticles current="/blog/how-to-resize-a-gif" />
         </article>
       </main>
       <SiteFooter />
