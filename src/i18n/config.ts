@@ -95,6 +95,8 @@ export const PAGE_PATHS = [
   "/compress-gif-for-slack",
   "/compress-gif-for-twitch",
   "/compress-gif-for-email",
+  "/video-to-gif",
+  "/mp4-to-gif",
 ] as const;
 
 /** English-only paths (Phase 2 exact-intent pages, tools hub, changelog). */
@@ -108,6 +110,8 @@ export const ENGLISH_ONLY_PATHS = [
   "/compress-gif-for-slack",
   "/compress-gif-for-twitch",
   "/compress-gif-for-email",
+  "/video-to-gif",
+  "/mp4-to-gif",
 ] as const;
 
 /** Prefix a root-relative English path with a locale. English is unchanged. */

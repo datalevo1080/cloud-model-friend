@@ -5,6 +5,7 @@ import {
   ArrowRight,
   ChevronDown,
   Crop,
+  Film,
   Gauge,
   Images,
   Maximize2,
@@ -33,6 +34,7 @@ const tools = [
   { icon: Scissors, key: "tool.trimmer", href: "/gif-trimmer" },
   { icon: Images, key: "tool.pngToGif", href: "/png-to-gif" },
   { icon: Sparkles, key: "tool.gifToPng", href: "/gif-to-png" },
+  { icon: Film, key: "tool.videoToGif", href: "/video-to-gif" },
 ];
 
 const pages = [

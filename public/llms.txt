@@ -11,6 +11,8 @@
 - [GIF Speed Changer](https://zipgif.com/gif-speed-changer): Speed up or slow down from 0.25x to 4x by scaling frame delays; set loop count.
 - [GIF Splitter](https://zipgif.com/gif-splitter): Extract every frame as PNG files, downloadable as one .zip.
 - [GIF Trimmer](https://zipgif.com/gif-trimmer): Cut a GIF to a start/end range on a visual timeline (GIF cutter).
+- [Video to GIF](https://zipgif.com/video-to-gif): Convert MP4/WebM/MOV to GIF in the browser with trim (up to 30s), fps, width and quality controls. Up to 200 MB, never uploaded.
+- [MP4 to GIF](https://zipgif.com/mp4-to-gif): MP4-specific converter page with destination settings (Discord/Slack/email/docs).
 - [PNG to GIF](https://zipgif.com/png-to-gif): Build an animated GIF from one or several PNG/JPG/WebP images with a chosen frame delay.
 - [GIF to PNG](https://zipgif.com/gif-to-png): Extract the first frame or every frame of a GIF as PNG files.
 - [All tools](https://zipgif.com/tools): Every tool, size target and platform preset in one place.

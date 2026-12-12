@@ -17,6 +17,8 @@ type ToolPath =
   | "/compress-gif-for-slack"
   | "/compress-gif-for-twitch"
   | "/compress-gif-for-email"
+  | "/video-to-gif"
+  | "/mp4-to-gif"
   | "/tools";
 
 const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
@@ -83,6 +85,14 @@ const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
   "/compress-gif-for-email": {
     name: "Compress GIF for email",
     blurb: "Under 1 MB so messages load fast everywhere.",
+  },
+  "/video-to-gif": {
+    name: "Video to GIF",
+    blurb: "MP4, WebM or MOV to GIF with trim, fps and width controls. No upload.",
+  },
+  "/mp4-to-gif": {
+    name: "MP4 to GIF",
+    blurb: "Turn an MP4 clip into a looping GIF in your browser.",
   },
   "/tools": {
     name: "All GIF tools",

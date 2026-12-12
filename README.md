@@ -10,6 +10,7 @@ ZipGIF compresses, crops, resizes, retimes, splits, trims and converts GIFs enti
 - [Compress GIF for Discord](https://zipgif.com/compress-gif-for-discord) — presets for the 20 MB attachment, 256 KB emoji and 512 KB sticker limits.
 - [GIF Cropper](https://zipgif.com/gif-cropper) · [GIF Resizer](https://zipgif.com/gif-resizer) · [GIF Speed Changer](https://zipgif.com/gif-speed-changer)
 - [GIF Splitter](https://zipgif.com/gif-splitter) · [GIF Trimmer](https://zipgif.com/gif-trimmer)
+- [Video to GIF](https://zipgif.com/video-to-gif) · [MP4 to GIF](https://zipgif.com/mp4-to-gif) — MP4/WebM/MOV, trim + fps + width, in-browser
 - [PNG to GIF](https://zipgif.com/png-to-gif) · [GIF to PNG](https://zipgif.com/gif-to-png)
 - Exact targets: [1MB](https://zipgif.com/compress-gif-to-1mb) · [512KB](https://zipgif.com/compress-gif-to-512kb) · [256KB](https://zipgif.com/compress-gif-to-256kb) · [100KB](https://zipgif.com/compress-gif-to-100kb)
 - Platforms: [Slack](https://zipgif.com/compress-gif-for-slack) · [Twitch](https://zipgif.com/compress-gif-for-twitch) · [Email](https://zipgif.com/compress-gif-for-email) · [All tools](https://zipgif.com/tools)

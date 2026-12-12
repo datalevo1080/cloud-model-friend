@@ -94,12 +94,22 @@ const groups = [
   },
   {
     heading: "Convert",
-    blurb: "Build a GIF from images, or pull frames back out as PNGs.",
+    blurb: "Build a GIF from video or images, or pull frames back out as PNGs.",
     tools: [
       {
         href: "/png-to-gif",
         name: "PNG to GIF",
         blurb: "One image or a sequence, with your own frame delay.",
+      },
+      {
+        href: "/video-to-gif",
+        name: "Video to GIF",
+        blurb: "MP4, WebM or MOV to GIF — trim, fps and width, no upload.",
+      },
+      {
+        href: "/mp4-to-gif",
+        name: "MP4 to GIF",
+        blurb: "Turn an MP4 clip into a looping GIF.",
       },
       {
         href: "/gif-to-png",

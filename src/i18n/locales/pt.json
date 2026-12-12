@@ -32,6 +32,8 @@
   "tool.pngToGif.blurb": "Crie uma animação a partir de imagens estáticas",
   "tool.gifToPng.label": "GIF para PNG",
   "tool.gifToPng.blurb": "Extraia quadros como PNGs",
+  "tool.videoToGif.label": "Vídeo para GIF",
+  "tool.videoToGif.blurb": "MP4, WebM ou MOV para GIF",
   "footer.tools": "Ferramentas",
   "footer.moreTools": "Mais ferramentas",
   "footer.company": "Empresa",

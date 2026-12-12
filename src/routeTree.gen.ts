@@ -28,10 +28,12 @@ import { Route as GifSpeedChangerRouteImport } from './routes/gif-speed-changer'
 import { Route as GifSplitterRouteImport } from './routes/gif-splitter'
 import { Route as GifToPngRouteImport } from './routes/gif-to-png'
 import { Route as GifTrimmerRouteImport } from './routes/gif-trimmer'
+import { Route as Mp4ToGifRouteImport } from './routes/mp4-to-gif'
 import { Route as PngToGifRouteImport } from './routes/png-to-gif'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ToolsRouteImport } from './routes/tools'
+import { Route as VideoToGifRouteImport } from './routes/video-to-gif'
 import { Route as LangIndexRouteImport } from './routes/$lang/index'
 import { Route as LangAboutRouteImport } from './routes/$lang/about'
 import { Route as LangCompressGifForDiscordRouteImport } from './routes/$lang/compress-gif-for-discord'
@@ -158,6 +160,11 @@ const GifTrimmerRoute = GifTrimmerRouteImport.update({
   path: '/gif-trimmer',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Mp4ToGifRoute = Mp4ToGifRouteImport.update({
+  id: '/mp4-to-gif',
+  path: '/mp4-to-gif',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PngToGifRoute = PngToGifRouteImport.update({
   id: '/png-to-gif',
   path: '/png-to-gif',
@@ -176,6 +183,11 @@ const TermsRoute = TermsRouteImport.update({
 const ToolsRoute = ToolsRouteImport.update({
   id: '/tools',
   path: '/tools',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VideoToGifRoute = VideoToGifRouteImport.update({
+  id: '/video-to-gif',
+  path: '/video-to-gif',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LangIndexRoute = LangIndexRouteImport.update({
@@ -357,10 +369,12 @@ export interface FileRoutesByFullPath {
   '/gif-splitter': typeof GifSplitterRoute
   '/gif-to-png': typeof GifToPngRoute
   '/gif-trimmer': typeof GifTrimmerRoute
+  '/mp4-to-gif': typeof Mp4ToGifRoute
   '/png-to-gif': typeof PngToGifRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
+  '/video-to-gif': typeof VideoToGifRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/compress-gif-for-discord': typeof LangCompressGifForDiscordRoute
   '/$lang/contact': typeof LangContactRoute
@@ -412,10 +426,12 @@ export interface FileRoutesByTo {
   '/gif-splitter': typeof GifSplitterRoute
   '/gif-to-png': typeof GifToPngRoute
   '/gif-trimmer': typeof GifTrimmerRoute
+  '/mp4-to-gif': typeof Mp4ToGifRoute
   '/png-to-gif': typeof PngToGifRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
+  '/video-to-gif': typeof VideoToGifRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/compress-gif-for-discord': typeof LangCompressGifForDiscordRoute
   '/$lang/contact': typeof LangContactRoute
@@ -468,10 +484,12 @@ export interface FileRoutesById {
   '/gif-splitter': typeof GifSplitterRoute
   '/gif-to-png': typeof GifToPngRoute
   '/gif-trimmer': typeof GifTrimmerRoute
+  '/mp4-to-gif': typeof Mp4ToGifRoute
   '/png-to-gif': typeof PngToGifRoute
   '/privacy': typeof PrivacyRoute
   '/terms': typeof TermsRoute
   '/tools': typeof ToolsRoute
+  '/video-to-gif': typeof VideoToGifRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/compress-gif-for-discord': typeof LangCompressGifForDiscordRoute
   '/$lang/contact': typeof LangContactRoute
@@ -525,10 +543,12 @@ export interface FileRouteTypes {
     | '/gif-splitter'
     | '/gif-to-png'
     | '/gif-trimmer'
+    | '/mp4-to-gif'
     | '/png-to-gif'
     | '/privacy'
     | '/terms'
     | '/tools'
+    | '/video-to-gif'
     | '/$lang/about'
     | '/$lang/compress-gif-for-discord'
     | '/$lang/contact'
@@ -580,10 +600,12 @@ export interface FileRouteTypes {
     | '/gif-splitter'
     | '/gif-to-png'
     | '/gif-trimmer'
+    | '/mp4-to-gif'
     | '/png-to-gif'
     | '/privacy'
     | '/terms'
     | '/tools'
+    | '/video-to-gif'
     | '/$lang/about'
     | '/$lang/compress-gif-for-discord'
     | '/$lang/contact'
@@ -635,10 +657,12 @@ export interface FileRouteTypes {
     | '/gif-splitter'
     | '/gif-to-png'
     | '/gif-trimmer'
+    | '/mp4-to-gif'
     | '/png-to-gif'
     | '/privacy'
     | '/terms'
     | '/tools'
+    | '/video-to-gif'
     | '/$lang/about'
     | '/$lang/compress-gif-for-discord'
     | '/$lang/contact'
@@ -691,10 +715,12 @@ export interface RootRouteChildren {
   GifSplitterRoute: typeof GifSplitterRoute
   GifToPngRoute: typeof GifToPngRoute
   GifTrimmerRoute: typeof GifTrimmerRoute
+  Mp4ToGifRoute: typeof Mp4ToGifRoute
   PngToGifRoute: typeof PngToGifRoute
   PrivacyRoute: typeof PrivacyRoute
   TermsRoute: typeof TermsRoute
   ToolsRoute: typeof ToolsRoute
+  VideoToGifRoute: typeof VideoToGifRoute
   LangAboutRoute: typeof LangAboutRoute
   LangCompressGifForDiscordRoute: typeof LangCompressGifForDiscordRoute
   LangContactRoute: typeof LangContactRoute
@@ -862,6 +888,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GifTrimmerRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mp4-to-gif': {
+      id: '/mp4-to-gif'
+      path: '/mp4-to-gif'
+      fullPath: '/mp4-to-gif'
+      preLoaderRoute: typeof Mp4ToGifRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/png-to-gif': {
       id: '/png-to-gif'
       path: '/png-to-gif'
@@ -888,6 +921,13 @@ declare module '@tanstack/react-router' {
       path: '/tools'
       fullPath: '/tools'
       preLoaderRoute: typeof ToolsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/video-to-gif': {
+      id: '/video-to-gif'
+      path: '/video-to-gif'
+      fullPath: '/video-to-gif'
+      preLoaderRoute: typeof VideoToGifRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$lang/': {
@@ -1123,10 +1163,12 @@ const rootRouteChildren: RootRouteChildren = {
   GifSplitterRoute: GifSplitterRoute,
   GifToPngRoute: GifToPngRoute,
   GifTrimmerRoute: GifTrimmerRoute,
+  Mp4ToGifRoute: Mp4ToGifRoute,
   PngToGifRoute: PngToGifRoute,
   PrivacyRoute: PrivacyRoute,
   TermsRoute: TermsRoute,
   ToolsRoute: ToolsRoute,
+  VideoToGifRoute: VideoToGifRoute,
   LangAboutRoute: LangAboutRoute,
   LangCompressGifForDiscordRoute: LangCompressGifForDiscordRoute,
   LangContactRoute: LangContactRoute,
