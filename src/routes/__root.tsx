@@ -9,6 +9,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { ThemeProvider, themeInitScript } from "../lib/theme";
 import { PwaInstall } from "../components/pwa-install";
 import { AdSenseLazy } from "@/components/adsense-lazy";
+import { registerZipgifWebMcpTools } from "../lib/webmcp";
 import { ServiceWorkerUpdater } from "../components/sw-update";
 import { Toaster } from "../components/ui/sonner";
 import { useT, useLocale, HTML_LANG } from "../i18n";
@@ -133,6 +134,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "shortcut icon", href: "/favicon.ico" },
       { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
       { rel: "manifest", href: "/site.webmanifest" },
+      // Agent-readable alternates (also advertised via Link headers).
+      { rel: "alternate", type: "text/markdown", href: "/index.md" },
+      { rel: "describedby", type: "text/plain", href: "/llms.txt" },
     ],
     scripts: [
       // AdSense loads lazily after interaction/idle (AdSenseLazy below),
@@ -182,6 +186,12 @@ function LocaleGate({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  // WebMCP: expose read-only tools to in-browser agents when supported.
+  // Guarded inside; no-op (and no errors) in normal browsers.
+  useEffect(() => {
+    registerZipgifWebMcpTools();
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
