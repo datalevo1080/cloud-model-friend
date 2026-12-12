@@ -10,6 +10,7 @@ const entries = [
       "WebMCP tools registered for in-browser AI agents (tool catalogue, platform limits, open-tool navigation); no effect in normal browsers.",
       "robots.txt now declares Content-Signal preferences: search and AI citation welcome, AI training not consented.",
       "Homepage available as Markdown for agents that request it; llms.txt advertised via Link headers.",
+      "Link, HSTS and security headers now set on HTML pages themselves, not only on static files.",
     ],
   },
   {

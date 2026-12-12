@@ -5,6 +5,7 @@ import {
   defaultStreamHandler,
 } from "@tanstack/react-start/server";
 
+import { withHtmlResponseHeaders } from "./lib/agent-headers";
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 
@@ -193,7 +194,11 @@ export async function fetch(incoming: Request, env: unknown, ctx: unknown) {
       const response = withCacheHeaders(request, await handleStartRequest(request));
 
       const injected = await maybeInjectGtm(response);
-      return await normalizeCatastrophicSsrResponse(injected);
+      const normalized = await normalizeCatastrophicSsrResponse(injected);
+      // HTML routes are answered here, not by static hosting, so the
+      // .htaccess Link/HSTS/security headers never reached them. Set
+      // them on the SSR response itself (see lib/agent-headers.ts).
+      return withHtmlResponseHeaders(normalized);
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {
