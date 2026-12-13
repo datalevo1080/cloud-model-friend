@@ -39,7 +39,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   "/research/gif-compression-test": "2026-12-12",
   "/about": "2026-12-12",
   "/tools": "2026-12-12",
-  "/changelog": "2026-12-12",
+  "/changelog": "2026-12-13",
   "/compress-gif-to-1mb": "2026-12-12",
   "/compress-gif-to-256kb": "2026-12-12",
   "/compress-gif-to-512kb": "2026-12-12",
@@ -178,18 +178,33 @@ const index = [
 ].join("\n");
 writeFileSync("public/sitemap.xml", index);
 
+// Keep in sync with the agent-ready robots policy (2026-12-12): search and
+// AI citation crawlers allowed, AI training crawlers disallowed.
 const robots = [
+  "# ZipGIF welcomes search indexing and AI answering/citation (ai-input),",
+  "# but does not consent to AI model training on its content (ai-train=no).",
+  "# Training crawlers are disallowed below; search/citation crawlers allowed.",
+  "",
   ...[
     "Googlebot",
     "Bingbot",
     "Twitterbot",
     "facebookexternalhit",
-    "GPTBot",
-    "ClaudeBot",
     "PerplexityBot",
-    "CCBot",
-    "*",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "Claude-SearchBot",
+    "Claude-User",
   ].map((ua) => `User-agent: ${ua}\nAllow: /`),
+  "",
+  "# AI training crawlers (see Content-Signal: ai-train=no)",
+  ...["GPTBot", "ClaudeBot", "CCBot", "Google-Extended", "Applebot-Extended", "Bytespider"].map(
+    (ua) => `User-agent: ${ua}\nDisallow: /`,
+  ),
+  "",
+  "User-agent: *",
+  "Content-Signal: search=yes, ai-input=yes, ai-train=no",
+  "Allow: /",
   "",
   `Sitemap: ${SITE}/sitemap.xml`,
   ...children.map((name) => `Sitemap: ${SITE}/${name}`),
