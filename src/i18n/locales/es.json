@@ -34,6 +34,8 @@
   "tool.gifToPng.blurb": "Extraiga fotogramas como PNG",
   "tool.videoToGif.label": "Video a GIF",
   "tool.videoToGif.blurb": "MP4, WebM o MOV a GIF",
+  "tool.gifToWebp.label": "GIF to WebP",
+  "tool.gifToWebp.blurb": "WebP animado, mucho más ligero",
   "footer.tools": "Herramientas",
   "footer.moreTools": "Más herramientas",
   "footer.company": "Compañía",

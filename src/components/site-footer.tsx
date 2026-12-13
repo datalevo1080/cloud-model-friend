@@ -16,6 +16,7 @@ const moreTools = [
   { key: "tool.pngToGif.label", href: "/png-to-gif" },
   { key: "tool.gifToPng.label", href: "/gif-to-png" },
   { key: "tool.videoToGif.label", href: "/video-to-gif" },
+  { key: "tool.gifToWebp.label", href: "/gif-to-webp" },
 ];
 
 const company = [

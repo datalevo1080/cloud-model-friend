@@ -34,6 +34,8 @@
   "tool.gifToPng.blurb": "Ambil bingkai sebagai PNG",
   "tool.videoToGif.label": "Video ke GIF",
   "tool.videoToGif.blurb": "MP4, WebM, atau MOV ke GIF",
+  "tool.gifToWebp.label": "GIF to WebP",
+  "tool.gifToWebp.blurb": "WebP animasi, jauh lebih kecil",
   "footer.tools": "Alat",
   "footer.moreTools": "Alat lainnya",
   "footer.company": "Perusahaan",

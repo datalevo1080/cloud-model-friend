@@ -43,6 +43,7 @@ export const ZIPGIF_TOOLS = [
   { name: "GIF Trimmer", path: "/gif-trimmer", limits: "Cut to start/end range" },
   { name: "PNG to GIF", path: "/png-to-gif", limits: "Images to animated GIF" },
   { name: "GIF to PNG", path: "/gif-to-png", limits: "Frames as PNG files" },
+  { name: "GIF to WebP", path: "/gif-to-webp", limits: "Animated WebP, up to 200 MB, 600 frames" },
 ] as const;
 
 export const PLATFORM_LIMITS = {

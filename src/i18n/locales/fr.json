@@ -34,6 +34,8 @@
   "tool.gifToPng.blurb": "Sortez les images en PNG",
   "tool.videoToGif.label": "Vidéo en GIF",
   "tool.videoToGif.blurb": "MP4, WebM ou MOV en GIF",
+  "tool.gifToWebp.label": "GIF to WebP",
+  "tool.gifToWebp.blurb": "WebP animé, bien plus léger",
   "footer.tools": "Outils",
   "footer.moreTools": "Autres outils",
   "footer.company": "Le site",

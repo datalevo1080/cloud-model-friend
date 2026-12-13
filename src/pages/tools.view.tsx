@@ -94,7 +94,7 @@ const groups = [
   },
   {
     heading: "Convert",
-    blurb: "Build a GIF from video or images, or pull frames back out as PNGs.",
+    blurb: "Build a GIF from video or images, convert to animated WebP, or pull frames out as PNGs.",
     tools: [
       {
         href: "/png-to-gif",
@@ -110,6 +110,11 @@ const groups = [
         href: "/mp4-to-gif",
         name: "MP4 to GIF",
         blurb: "Turn an MP4 clip into a looping GIF.",
+      },
+      {
+        href: "/gif-to-webp",
+        name: "GIF to WebP",
+        blurb: "Convert a GIF to animated WebP — frames, timing and transparency kept.",
       },
       {
         href: "/gif-to-png",

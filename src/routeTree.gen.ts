@@ -27,6 +27,7 @@ import { Route as GifResizerRouteImport } from './routes/gif-resizer'
 import { Route as GifSpeedChangerRouteImport } from './routes/gif-speed-changer'
 import { Route as GifSplitterRouteImport } from './routes/gif-splitter'
 import { Route as GifToPngRouteImport } from './routes/gif-to-png'
+import { Route as GifToWebpRouteImport } from './routes/gif-to-webp'
 import { Route as GifTrimmerRouteImport } from './routes/gif-trimmer'
 import { Route as Mp4ToGifRouteImport } from './routes/mp4-to-gif'
 import { Route as PngToGifRouteImport } from './routes/png-to-gif'
@@ -158,6 +159,11 @@ const GifSplitterRoute = GifSplitterRouteImport.update({
 const GifToPngRoute = GifToPngRouteImport.update({
   id: '/gif-to-png',
   path: '/gif-to-png',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GifToWebpRoute = GifToWebpRouteImport.update({
+  id: '/gif-to-webp',
+  path: '/gif-to-webp',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GifTrimmerRoute = GifTrimmerRouteImport.update({
@@ -403,6 +409,7 @@ export interface FileRoutesByFullPath {
   '/gif-speed-changer': typeof GifSpeedChangerRoute
   '/gif-splitter': typeof GifSplitterRoute
   '/gif-to-png': typeof GifToPngRoute
+  '/gif-to-webp': typeof GifToWebpRoute
   '/gif-trimmer': typeof GifTrimmerRoute
   '/mp4-to-gif': typeof Mp4ToGifRoute
   '/png-to-gif': typeof PngToGifRoute
@@ -465,6 +472,7 @@ export interface FileRoutesByTo {
   '/gif-speed-changer': typeof GifSpeedChangerRoute
   '/gif-splitter': typeof GifSplitterRoute
   '/gif-to-png': typeof GifToPngRoute
+  '/gif-to-webp': typeof GifToWebpRoute
   '/gif-trimmer': typeof GifTrimmerRoute
   '/mp4-to-gif': typeof Mp4ToGifRoute
   '/png-to-gif': typeof PngToGifRoute
@@ -528,6 +536,7 @@ export interface FileRoutesById {
   '/gif-speed-changer': typeof GifSpeedChangerRoute
   '/gif-splitter': typeof GifSplitterRoute
   '/gif-to-png': typeof GifToPngRoute
+  '/gif-to-webp': typeof GifToWebpRoute
   '/gif-trimmer': typeof GifTrimmerRoute
   '/mp4-to-gif': typeof Mp4ToGifRoute
   '/png-to-gif': typeof PngToGifRoute
@@ -592,6 +601,7 @@ export interface FileRouteTypes {
     | '/gif-speed-changer'
     | '/gif-splitter'
     | '/gif-to-png'
+    | '/gif-to-webp'
     | '/gif-trimmer'
     | '/mp4-to-gif'
     | '/png-to-gif'
@@ -654,6 +664,7 @@ export interface FileRouteTypes {
     | '/gif-speed-changer'
     | '/gif-splitter'
     | '/gif-to-png'
+    | '/gif-to-webp'
     | '/gif-trimmer'
     | '/mp4-to-gif'
     | '/png-to-gif'
@@ -716,6 +727,7 @@ export interface FileRouteTypes {
     | '/gif-speed-changer'
     | '/gif-splitter'
     | '/gif-to-png'
+    | '/gif-to-webp'
     | '/gif-trimmer'
     | '/mp4-to-gif'
     | '/png-to-gif'
@@ -779,6 +791,7 @@ export interface RootRouteChildren {
   GifSpeedChangerRoute: typeof GifSpeedChangerRoute
   GifSplitterRoute: typeof GifSplitterRoute
   GifToPngRoute: typeof GifToPngRoute
+  GifToWebpRoute: typeof GifToWebpRoute
   GifTrimmerRoute: typeof GifTrimmerRoute
   Mp4ToGifRoute: typeof Mp4ToGifRoute
   PngToGifRoute: typeof PngToGifRoute
@@ -949,6 +962,13 @@ declare module '@tanstack/react-router' {
       path: '/gif-to-png'
       fullPath: '/gif-to-png'
       preLoaderRoute: typeof GifToPngRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gif-to-webp': {
+      id: '/gif-to-webp'
+      path: '/gif-to-webp'
+      fullPath: '/gif-to-webp'
+      preLoaderRoute: typeof GifToWebpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/gif-trimmer': {
@@ -1267,6 +1287,7 @@ const rootRouteChildren: RootRouteChildren = {
   GifSpeedChangerRoute: GifSpeedChangerRoute,
   GifSplitterRoute: GifSplitterRoute,
   GifToPngRoute: GifToPngRoute,
+  GifToWebpRoute: GifToWebpRoute,
   GifTrimmerRoute: GifTrimmerRoute,
   Mp4ToGifRoute: Mp4ToGifRoute,
   PngToGifRoute: PngToGifRoute,

@@ -34,6 +34,8 @@
   "tool.gifToPng.blurb": "Pull frames out as PNGs",
   "tool.videoToGif.label": "Video to GIF",
   "tool.videoToGif.blurb": "MP4, WebM or MOV to GIF",
+  "tool.gifToWebp.label": "GIF to WebP",
+  "tool.gifToWebp.blurb": "Animated WebP, far smaller",
   "footer.tools": "Tools",
   "footer.moreTools": "More tools",
   "footer.company": "Company",

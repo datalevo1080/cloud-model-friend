@@ -35,6 +35,7 @@ const tools = [
   { icon: Images, key: "tool.pngToGif", href: "/png-to-gif" },
   { icon: Sparkles, key: "tool.gifToPng", href: "/gif-to-png" },
   { icon: Film, key: "tool.videoToGif", href: "/video-to-gif" },
+  { icon: Images, key: "tool.gifToWebp", href: "/gif-to-webp" },
 ];
 
 const pages = [
