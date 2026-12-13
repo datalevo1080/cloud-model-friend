@@ -9,6 +9,7 @@ const entries = [
     items: [
       "New tool: GIF to WebP — convert a GIF to animated WebP in your browser with quality, width and looping controls. Frames, timing and transparency are kept; nothing is uploaded.",
       "New guides: making a GIF for Instagram, the GIF format Instagram accepts, making a GIF on Discord (chat, emoji and sticker limits), sending GIFs on iPhone, and why Discord's GIF picker cannot be changed back to Tenor.",
+      "Refreshed the ZipGIF logo icons: the same blue bolt, now full-bleed with no white corners, crisp at every size from browser tab to home screen.",
       "Corrected two older guides that still said ZipGIF cannot convert video: the video-to-GIF guide and the best free GIF maker comparison now reflect the in-browser MP4, MOV and WebM converter launched on 12 December 2026.",
     ],
   },
