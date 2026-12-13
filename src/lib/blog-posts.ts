@@ -18,6 +18,76 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    path: "/blog/how-to-make-a-gif-for-instagram",
+    title: "How to Make a GIF for Instagram (Stories, Feed & DMs)",
+    description:
+      "Make a GIF for Instagram from a short video, then post it the right way: GIPHY stickers for Stories and DMs, or a looping MP4 for feed posts and Reels.",
+    excerpt:
+      "Instagram plays GIFs in Stories, DMs and comments, but feed posts and Reels need video. Here is how to make the GIF, pick settings that stay small, and choose the right posting route.",
+    published: "2026-12-13",
+    date: "December 13, 2026",
+    read: "9 min read",
+    tag: "Instagram GIF",
+    image: "/og-how-to-make-a-gif-for-instagram.jpg",
+    alt: "How to make a GIF for Instagram: a short phone video trimmed into a looping GIF for a Story, DM, feed post or Reel",
+  },
+  {
+    path: "/blog/gif-format-for-instagram",
+    title: "GIF Format for Instagram: What to Upload Instead (2026)",
+    description:
+      "There is no GIF format for Instagram feed posts. See what Instagram accepts in feed, Reels, Stories and DMs, plus the exact sizes to upload instead.",
+    excerpt:
+      "Instagram does not animate a .gif file in feed posts or Reels. Upload an MP4 video there, and use the built-in GIF library in Stories, DMs and comments.",
+    published: "2026-12-13",
+    date: "December 13, 2026",
+    read: "10 min read",
+    tag: "Instagram GIF",
+    image: "/og-gif-format-for-instagram.jpg",
+    alt: "Table showing which Instagram surfaces accept a GIF file and which need an MP4 video instead",
+  },
+  {
+    path: "/blog/how-to-make-a-gif-on-discord",
+    title: "How to Make a GIF on Discord: Chat, Emoji & Sticker (2026)",
+    description:
+      "Make a GIF for Discord chat, a custom animated emoji, or a sticker — with the current 20 MB, 256 KB and 512 KB limits and exact ZIPGIF settings.",
+    excerpt:
+      "Discord has no GIF maker, and chat, animated emoji and stickers each have different limits: 20 MB in chat, 128×128 under 256 KB for emoji, exactly 320×320 at most 512 KB for stickers.",
+    published: "2026-12-13",
+    date: "December 13, 2026",
+    read: "10 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-make-a-gif-on-discord.jpg",
+    alt: "How to make a GIF on Discord: chat GIF, 128 by 128 animated emoji under 256 KB, and 320 by 320 sticker under 512 KB, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-send-gifs-on-iphone",
+    title: "How to Send GIFs on iPhone: Messages, Photos & Fixes",
+    description:
+      "Send GIFs on iPhone with #images in Messages, attach your own GIF from Photos, save GIFs you receive, and fix GIFs that arrive as still photos.",
+    excerpt:
+      "The built-in GIF button is #images inside the + menu in Messages. Here is that method, how to send your own GIF file, and why a GIF sometimes arrives frozen.",
+    published: "2026-12-13",
+    date: "December 13, 2026",
+    read: "9 min read",
+    tag: "GIFs on iPhone",
+    image: "/og-how-to-send-gifs-on-iphone.jpg",
+    alt: "How to send GIFs on iPhone: the Messages plus menu opening #images GIF search, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-change-discord-gif-to-tenor",
+    title: "Change Discord GIF to Tenor? You Can't — Here's What Works",
+    description:
+      "You cannot change Discord's GIF picker back to Tenor — Google shut its API on June 30, 2026. Here's how to send Tenor GIFs, keep favourites, and upload your own.",
+    excerpt:
+      "Google shut down the Tenor API on June 30, 2026 and Discord's picker now uses Klipy, with no setting to switch back. Paste Tenor links, keep favourites, or upload your own GIF instead.",
+    published: "2026-12-13",
+    date: "December 13, 2026",
+    read: "8 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-change-discord-gif-to-tenor.jpg",
+    alt: "Change Discord GIF to Tenor: Discord's GIF picker now searches Klipy after the Tenor API shutdown, with link and upload workarounds explained by ZipGIF",
+  },
+  {
     path: "/blog/discord-emoji-size-limit",
     title: "Discord Emoji Size Limit 2026: 128×128 and Under 256 KB",
     description:
@@ -121,11 +191,11 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/blog/how-to-make-a-gif-from-video",
     title: "How to Make a GIF From a Video",
     description:
-      "Learn how to make a GIF from a video, whether with a direct converter or by extracting frames and building the GIF with ZipGIF's image-to-GIF tool.",
+      "Learn how to make a GIF from a video with ZipGIF's in-browser MP4, MOV and WebM converter — trim, fps and width controls, never uploaded — or by extracting frames for frame-by-frame control.",
     excerpt:
-      "ZipGIF has no video converter, so this guide is honest about that: use a direct converter for one-step conversion, or extract frames and build the GIF privately in your browser.",
+      "ZipGIF now converts MP4, MOV and WebM video to GIF in your browser, with trim, fps and width controls and no upload. The frames route remains for frame-perfect control.",
     published: "2026-10-26",
-    updated: "2026-10-26",
+    updated: "2026-12-13",
     date: "October 26, 2026",
     read: "11 min read",
     tag: "Video to GIF",
@@ -152,9 +222,9 @@ export const BLOG_POSTS: BlogPost[] = [
     description:
       "Compare free GIF makers on price, watermarks, signups, privacy, video import and editing — and find which one fits what you actually want to make.",
     excerpt:
-      "No single maker wins everything: GIPHY and EZGIF handle video, Canva and Imgflip handle text and design, ZipGIF keeps your files on your device. Pick by your starting point.",
+      "No single maker wins everything: ZipGIF converts video and edits GIFs privately in your browser, GIPHY handles social sharing, Canva and Imgflip handle text and design. Pick by your starting point.",
     published: "2026-10-26",
-    updated: "2026-10-26",
+    updated: "2026-12-13",
     date: "October 26, 2026",
     read: "10 min read",
     tag: "GIF makers",
