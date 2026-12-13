@@ -19,6 +19,7 @@ type ToolPath =
   | "/compress-gif-for-email"
   | "/video-to-gif"
   | "/mp4-to-gif"
+  | "/gif-to-webp"
   | "/tools";
 
 const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
@@ -93,6 +94,10 @@ const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
   "/mp4-to-gif": {
     name: "MP4 to GIF",
     blurb: "Turn an MP4 clip into a looping GIF in your browser.",
+  },
+  "/gif-to-webp": {
+    name: "GIF to WebP",
+    blurb: "Animated WebP out — every frame kept, usually far smaller. No upload.",
   },
   "/tools": {
     name: "All GIF tools",

@@ -5,8 +5,9 @@ import { SiteFooter } from "@/components/site-footer";
 const entries = [
   {
     date: "13 December 2026",
-    title: "Five new guides, video guides corrected",
+    title: "GIF to WebP converter, five new guides, video guides corrected",
     items: [
+      "New tool: GIF to WebP — convert a GIF to animated WebP in your browser with quality, width and looping controls. Frames, timing and transparency are kept; nothing is uploaded.",
       "New guides: making a GIF for Instagram, the GIF format Instagram accepts, making a GIF on Discord (chat, emoji and sticker limits), sending GIFs on iPhone, and why Discord's GIF picker cannot be changed back to Tenor.",
       "Corrected two older guides that still said ZipGIF cannot convert video: the video-to-GIF guide and the best free GIF maker comparison now reflect the in-browser MP4, MOV and WebM converter launched on 12 December 2026.",
     ],
