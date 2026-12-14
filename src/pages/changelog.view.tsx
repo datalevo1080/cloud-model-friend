@@ -12,6 +12,7 @@ const entries = [
       "New guides: uploading GIFs to Discord (chat, emoji and sticker routes), adding GIFs to Discord (Favorites, emoji and stickers), spoilering GIFs on Discord, how many GIFs you can have on Discord (including the reported 250 favourite cap), and the GIF format that works on WhatsApp.",
       "Each guide checks its limits against Discord's and WhatsApp's official help pages and includes step diagrams inside the article.",
       "Mobile menu rebuilt: tools are grouped under Compress, Edit and Convert in a compact two-column grid with a search box, so every tool is a tap or two away instead of one long scroll. The desktop tools dropdown uses the same categories.",
+      "Clear Home button added at the top of the mobile menu (the logo also links home, as before).",
     ],
   },
   {

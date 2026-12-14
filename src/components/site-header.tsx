@@ -8,6 +8,7 @@ import {
   Crop,
   Film,
   Gauge,
+  Home,
   Images,
   LayoutGrid,
   Mail,
@@ -201,6 +202,7 @@ export function SiteHeader() {
         <div className="flex min-w-0 items-center gap-6">
           <L
             to="/"
+            aria-label={`${t("nav.home")} — ZipGIF`}
             className="flex shrink-0 items-center gap-2 text-lg font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
           >
             <span className="flex size-8 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-lg shadow-primary/25">
@@ -338,6 +340,19 @@ export function SiteHeader() {
         className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-background lg:hidden"
       >
         <nav aria-label={t("nav.tools")} className="mx-auto max-w-6xl px-4 pt-3 sm:px-6">
+          <L
+            to="/"
+            onClick={closeMenu}
+            activeOptions={{ exact: true }}
+            activeProps={{ className: "bg-accent" }}
+            aria-label={t("nav.home")}
+            className="flex min-h-11 items-center gap-2.5 rounded-xl border border-border/60 px-3 py-2.5 text-sm font-semibold transition-colors hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+          >
+            <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+              <Home className="size-4" aria-hidden="true" />
+            </span>
+            {t("nav.home")}
+          </L>
           <div className="sticky top-0 z-10 bg-background py-2">
             {searchBox("mobile-tool-search")}
           </div>
