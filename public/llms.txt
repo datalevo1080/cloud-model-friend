@@ -37,6 +37,11 @@
 
 ## Guides
 
+- [How Many GIFs Can You Have on Discord? Limits Explained](https://zipgif.com/blog/how-many-gifs-can-you-have-on-discord)
+- [How to Add GIFs to Discord: Favourites, Emoji & Stickers](https://zipgif.com/blog/how-to-add-gifs-to-discord)
+- [How to Spoiler GIFs on Discord: Uploads, Links & Picker](https://zipgif.com/blog/how-to-spoiler-gifs-on-discord)
+- [GIF Format for WhatsApp: Sizes, Limits & What Works](https://zipgif.com/blog/gif-format-for-whatsapp)
+- [How to Upload GIFs to Discord: Chat, Emoji & Stickers](https://zipgif.com/blog/how-to-upload-gifs-to-discord)
 - [How to Make a GIF for Instagram (Stories, Feed & DMs)](https://zipgif.com/blog/how-to-make-a-gif-for-instagram)
 - [GIF Format for Instagram: What to Upload Instead (2026)](https://zipgif.com/blog/gif-format-for-instagram)
 - [How to Make a GIF on Discord: Chat, Emoji & Sticker (2026)](https://zipgif.com/blog/how-to-make-a-gif-on-discord)

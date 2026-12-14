@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="t d"><title id="t">Decision diagram: favourite, emoji or sticker on Discord</title><desc id="d">Star a GIF to save it to your own Favorites for quick reuse. Add it as a server emoji for a small inline reaction typed by name. Add it as a server sticker for a large standalone reaction.</desc>
+<rect width="960" height="620" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Adding a GIF to Discord: which home fits?</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="84" width="880" height="72" rx="12" fill="#1b1b2f"/>
+<text x="480" y="113" text-anchor="middle" fill="#ffffff" font-weight="700">Do you just want to send it again quickly yourself?</text>
+<text x="480" y="139" text-anchor="middle" fill="#c9c6e8" font-size="15">No server permission needed — it stays in your picker.</text>
+<rect x="40" y="186" width="273" height="150" rx="12" fill="#5b4cf0"/>
+<text x="176" y="220" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">★ Favorites</text>
+<text x="176" y="250" text-anchor="middle" fill="#ffffff">Star it in the GIF picker</text>
+<text x="176" y="276" text-anchor="middle" fill="#d9d7ef" font-size="15">For you, in any chat</text>
+<text x="176" y="300" text-anchor="middle" fill="#d9d7ef" font-size="15">No upload limit to meet</text>
+<rect x="343" y="186" width="273" height="150" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="480" y="220" text-anchor="middle" fill="#1b1b2f" font-weight="700" font-size="20">Server emoji</text>
+<text x="480" y="250" text-anchor="middle" fill="#4a4a63">Small, inline, typed by name</text>
+<text x="480" y="276" text-anchor="middle" fill="#4a4a63" font-size="15">Up to 128×128, under 256 KB</text>
+<text x="480" y="300" text-anchor="middle" fill="#4a4a63" font-size="15">Needs Create Expressions</text>
+<rect x="647" y="186" width="273" height="150" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="783" y="220" text-anchor="middle" fill="#1b1b2f" font-weight="700" font-size="20">Server sticker</text>
+<text x="783" y="250" text-anchor="middle" fill="#4a4a63">Large, standalone reaction</text>
+<text x="783" y="276" text-anchor="middle" fill="#4a4a63" font-size="15">Exactly 320×320, max 512 KB</text>
+<text x="783" y="300" text-anchor="middle" fill="#4a4a63" font-size="15">Desktop/web to manage</text>
+<rect x="40" y="366" width="880" height="84" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="60" y="396" fill="#1b1b2f" font-weight="700">For everyone in one server?</text>
+<text x="60" y="424" fill="#4a4a63">Emoji sits inside a sentence; a sticker stands alone like a big reaction.</text>
+<rect x="40" y="480" width="880" height="72" rx="12" fill="#5b4cf0"/>
+<text x="480" y="509" text-anchor="middle" fill="#ffffff" font-weight="700">Just sending it once in chat? That is an upload, not an “add”.</text>
+<text x="480" y="535" text-anchor="middle" fill="#d9d7ef" font-size="15">Star it afterwards if you want to reuse it from Favorites.</text>
+</g>
+<text x="40" y="592" font-family="sans-serif" font-size="15" fill="#4a4a63">Limits checked against Discord's official pages on December 14, 2026.</text></svg>

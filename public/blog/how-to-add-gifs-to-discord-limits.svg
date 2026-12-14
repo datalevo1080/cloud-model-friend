@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d"><title id="t">Discord GIF limits: Favorites, emoji and sticker</title><desc id="d">Favorites is a star in the GIF picker with no file to upload. A custom animated emoji is up to 128 by 128 pixels and under 256 KB. A custom sticker is exactly 320 by 320 pixels and at most 512 KB.</desc>
+<rect width="960" height="560" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">The three limits at a glance</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="84" width="273" height="320" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="176" y="150" text-anchor="middle" fill="#5b4cf0" font-size="52" font-weight="700">★</text>
+<text x="176" y="196" text-anchor="middle" fill="#1b1b2f" font-weight="700" font-size="20">Favorites</text>
+<text x="176" y="232" text-anchor="middle" fill="#4a4a63">Star in the GIF picker</text>
+<text x="176" y="262" text-anchor="middle" fill="#4a4a63" font-size="15">No file to resize</text>
+<text x="176" y="288" text-anchor="middle" fill="#4a4a63" font-size="15">Saved for your account</text>
+<text x="176" y="340" text-anchor="middle" fill="#5b4cf0" font-weight="700">Quickest reuse</text>
+<rect x="343" y="84" width="273" height="320" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="440" y="112" width="80" height="80" rx="10" fill="#5b4cf0"/>
+<text x="480" y="162" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">128×128</text>
+<text x="480" y="228" text-anchor="middle" fill="#1b1b2f" font-weight="700" font-size="20">Animated emoji</text>
+<text x="480" y="264" text-anchor="middle" fill="#4a4a63">Up to 128×128 px</text>
+<text x="480" y="294" text-anchor="middle" fill="#4a4a63" font-size="15">Under 256 KB</text>
+<text x="480" y="320" text-anchor="middle" fill="#4a4a63" font-size="15">Name: 2+ characters</text>
+<text x="480" y="372" text-anchor="middle" fill="#5b4cf0" font-weight="700">Inline in text</text>
+<rect x="647" y="84" width="273" height="320" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="718" y="102" width="130" height="100" rx="10" fill="#1b1b2f"/>
+<text x="783" y="160" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">320×320</text>
+<text x="783" y="228" text-anchor="middle" fill="#1b1b2f" font-weight="700" font-size="20">Sticker</text>
+<text x="783" y="264" text-anchor="middle" fill="#4a4a63">Exactly 320×320 px</text>
+<text x="783" y="294" text-anchor="middle" fill="#4a4a63" font-size="15">At most 512 KB</text>
+<text x="783" y="320" text-anchor="middle" fill="#4a4a63" font-size="15">Animated: within 5 seconds</text>
+<text x="783" y="372" text-anchor="middle" fill="#5b4cf0" font-weight="700">Large standalone</text>
+<rect x="40" y="434" width="880" height="64" rx="12" fill="#5b4cf0"/>
+<text x="480" y="462" text-anchor="middle" fill="#ffffff" font-weight="700">Emoji and sticker limits are far smaller than a normal chat GIF.</text>
+<text x="480" y="486" text-anchor="middle" fill="#d9d7ef" font-size="15">Shrink to the destination, then check the final file size.</text>
+</g>
+<text x="40" y="532" font-family="sans-serif" font-size="15" fill="#4a4a63">Checked against Discord's official pages on December 14, 2026.</text></svg>

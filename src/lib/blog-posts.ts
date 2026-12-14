@@ -18,6 +18,76 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    path: "/blog/how-many-gifs-can-you-have-on-discord",
+    title: "How Many GIFs Can You Have on Discord? Limits Explained",
+    description:
+      "Discord has no limit on GIFs you send, but favourite GIFs reportedly cap at 250 and servers get 50 emoji and 5 sticker slots before boosts. Every cap, checked.",
+    excerpt:
+      "Sending GIFs is unlimited apart from file size, favourite GIFs reportedly stop at 250, and a server starts with 50 emoji slots and 5 sticker slots. Here is every Discord GIF cap and what happens when you hit it.",
+    published: "2026-12-14",
+    date: "December 14, 2026",
+    read: "8 min read",
+    tag: "Discord GIF",
+    image: "/og-how-many-gifs-can-you-have-on-discord.jpg",
+    alt: "How many GIFs can you have on Discord: 250 reported favourite GIFs, unlimited sending up to 20 MB per file, and server emoji and sticker slots by boost level, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-add-gifs-to-discord",
+    title: "How to Add GIFs to Discord: Favourites, Emoji & Stickers",
+    description:
+      "Add a GIF to Discord three ways: star it into your Favorites, upload it as a server animated emoji under 256 KB, or add it as a 320×320 sticker under 512 KB.",
+    excerpt:
+      "Adding a GIF to Discord means making it permanently available: star it into Favorites for yourself, or upload it as a server emoji or sticker for everyone, each with its own limit.",
+    published: "2026-12-14",
+    date: "December 14, 2026",
+    read: "8 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-add-gifs-to-discord.jpg",
+    alt: "How to add GIFs to Discord: star a GIF into Favorites, add a 128 by 128 animated emoji under 256 KB, or a 320 by 320 sticker under 512 KB, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-spoiler-gifs-on-discord",
+    title: "How to Spoiler GIFs on Discord: Uploads, Links & Picker",
+    description:
+      "Spoiler a GIF on Discord by marking the attachment with the eye icon before sending, wrapping a GIF link in || bars, or uploading picker GIFs as attachments.",
+    excerpt:
+      "Uploaded GIFs need the Mark as Spoiler eye icon before you send, GIF links need || bars around the URL, and picker GIFs need a workaround because they post as links.",
+    published: "2026-12-14",
+    date: "December 14, 2026",
+    read: "7 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-spoiler-gifs-on-discord.jpg",
+    alt: "How to spoiler GIFs on Discord: mark an uploaded GIF attachment as spoiler, wrap a GIF link in spoiler bars, or re-upload a picker GIF, explained by ZipGIF",
+  },
+  {
+    path: "/blog/gif-format-for-whatsapp",
+    title: "GIF Format for WhatsApp: Sizes, Limits & What Works",
+    description:
+      "WhatsApp sends videos under six seconds as looping GIFs and accepts GIF files in chat, but publishes no maximum GIF size. The format, sizes and settings that work.",
+    excerpt:
+      "WhatsApp's one published GIF rule is length: videos under six seconds send as looping GIFs. It publishes no maximum GIF file size, so here are the practical sizes that stay sharp and small.",
+    published: "2026-12-14",
+    date: "December 14, 2026",
+    read: "8 min read",
+    tag: "WhatsApp GIF",
+    image: "/og-gif-format-for-whatsapp.jpg",
+    alt: "GIF format for WhatsApp: videos under six seconds sent as looping GIFs, the built-in GIF library, and recommended 480 pixel settings, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-upload-gifs-to-discord",
+    title: "How to Upload GIFs to Discord: Chat, Emoji & Stickers",
+    description:
+      "Upload GIFs to Discord chat (20 MB free), as a custom animated emoji (128×128, under 256 KB), or as a sticker (320×320, under 512 KB), with fixes for failed uploads.",
+    excerpt:
+      "Every Discord upload route has its own limit: 20 MB in chat on a free account, under 256 KB for an animated emoji, and exactly 320×320 at most 512 KB for a sticker.",
+    published: "2026-12-14",
+    date: "December 14, 2026",
+    read: "9 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-upload-gifs-to-discord.jpg",
+    alt: "How to upload GIFs to Discord: chat uploads up to 20 MB, animated emoji 128 by 128 under 256 KB, and stickers 320 by 320 under 512 KB, explained by ZipGIF",
+  },
+  {
     path: "/blog/how-to-make-a-gif-for-instagram",
     title: "How to Make a GIF for Instagram (Stories, Feed & DMs)",
     description:

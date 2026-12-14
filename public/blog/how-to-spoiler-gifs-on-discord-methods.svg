@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d"><title id="t">Three ways to spoiler a GIF on Discord</title><desc id="d">Uploaded GIF: attach the file and click the Mark as Spoiler eye icon before sending. GIF link: wrap the URL in double vertical bars. GIF picker: there is no spoiler button, so copy the link and wrap it in bars, or download and upload the GIF as a spoiler attachment.</desc>
+<rect width="960" height="560" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Spoiler a GIF: pick the method for its type</text>
+<g font-family="sans-serif">
+<rect x="40" y="84" width="280" height="360" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="40" y="84" width="280" height="64" rx="16" fill="#5b4cf0"/>
+<text x="180" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">1. Uploaded GIF</text>
+<text x="180" y="136" text-anchor="middle" font-size="14" fill="#d9d7ef">Attachment</text>
+<rect x="70" y="172" width="220" height="110" rx="12" fill="#e9e7fb"/>
+<text x="180" y="220" text-anchor="middle" font-size="34" fill="#5b4cf0">◉</text>
+<text x="180" y="254" text-anchor="middle" font-size="15" font-weight="700" fill="#1b1b2f">Mark as Spoiler</text>
+<text x="64" y="320" font-size="16" fill="#4a4a63">Attach the file, click the</text>
+<text x="64" y="344" font-size="16" fill="#4a4a63">eye icon on the preview,</text>
+<text x="64" y="368" font-size="16" fill="#4a4a63">then send.</text>
+<text x="64" y="408" font-size="14" fill="#4a4a63">Desktop · browser · mobile</text>
+<rect x="340" y="84" width="280" height="360" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="340" y="84" width="280" height="64" rx="16" fill="#5b4cf0"/>
+<text x="480" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">2. GIF link</text>
+<text x="480" y="136" text-anchor="middle" font-size="14" fill="#d9d7ef">Pasted URL</text>
+<rect x="370" y="172" width="220" height="110" rx="12" fill="#e9e7fb"/>
+<text x="480" y="222" text-anchor="middle" font-size="24" font-weight="700" fill="#1b1b2f">|| GIF link ||</text>
+<text x="480" y="254" text-anchor="middle" font-size="15" fill="#4a4a63">double vertical bars</text>
+<text x="364" y="320" font-size="16" fill="#4a4a63">Wrap the whole URL in</text>
+<text x="364" y="344" font-size="16" fill="#4a4a63">||bars|| with no spaces,</text>
+<text x="364" y="368" font-size="16" fill="#4a4a63">then send.</text>
+<text x="364" y="408" font-size="14" fill="#4a4a63">Desktop · browser · mobile</text>
+<rect x="640" y="84" width="280" height="360" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="640" y="84" width="280" height="64" rx="16" fill="#1b1b2f"/>
+<text x="780" y="112" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">3. GIF picker</text>
+<text x="780" y="136" text-anchor="middle" font-size="14" fill="#c9c6e8">No spoiler button</text>
+<rect x="670" y="172" width="220" height="110" rx="12" fill="#e9e7fb"/>
+<text x="780" y="216" text-anchor="middle" font-size="17" font-weight="700" fill="#1b1b2f">Workaround needed</text>
+<text x="780" y="244" text-anchor="middle" font-size="15" fill="#4a4a63">it posts as a link</text>
+<text x="664" y="320" font-size="16" fill="#4a4a63">Copy the link into ||bars||,</text>
+<text x="664" y="344" font-size="16" fill="#4a4a63">or download and upload it</text>
+<text x="664" y="368" font-size="16" fill="#4a4a63">with the eye icon.</text>
+<text x="664" y="408" font-size="14" fill="#4a4a63">Desktop · browser · mobile</text>
+</g>
+<text x="40" y="492" font-family="sans-serif" font-size="16" fill="#4a4a63">A spoiler blurs the GIF until clicked — anyone in the channel can reveal it.</text>
+<text x="40" y="522" font-family="sans-serif" font-size="15" fill="#4a4a63">Mark it before you send: an attachment cannot be spoilered afterwards.</text></svg>

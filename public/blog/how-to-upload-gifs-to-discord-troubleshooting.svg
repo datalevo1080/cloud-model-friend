@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d"><title id="t">Why did my Discord GIF upload fail?</title><desc id="d">Check four things in order: is the file too big for its destination, is the shape wrong, do you lack the Create Expressions permission or are you managing stickers on mobile, and are the server emoji or sticker slots full.</desc>
+<rect width="960" height="600" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Upload failed? Check these four, in order.</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="80" width="500" height="84" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="60" y="112" fill="#1b1b2f" font-weight="700">1. Too big for the destination?</text>
+<text x="60" y="140" fill="#4a4a63">Chat 20 MB · emoji 256 KB · sticker 512 KB</text>
+<rect x="600" y="80" width="320" height="84" rx="12" fill="#5b4cf0"/>
+<text x="760" y="112" text-anchor="middle" fill="#ffffff" font-weight="700">YES → Compress it</text>
+<text x="760" y="140" text-anchor="middle" fill="#d9d7ef">Shorten, resize, fewer frames</text>
+<text x="560" y="128" text-anchor="middle" fill="#4a4a63" font-size="15">No ↓</text>
+<rect x="40" y="196" width="500" height="84" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="60" y="228" fill="#1b1b2f" font-weight="700">2. Wrong shape or size in pixels?</text>
+<text x="60" y="256" fill="#4a4a63">Emoji square ≤128×128 · sticker exactly 320×320</text>
+<rect x="600" y="196" width="320" height="84" rx="12" fill="#5b4cf0"/>
+<text x="760" y="228" text-anchor="middle" fill="#ffffff" font-weight="700">YES → Resize it</text>
+<text x="760" y="256" text-anchor="middle" fill="#d9d7ef">Exact pixels, subject filling frame</text>
+<text x="560" y="244" text-anchor="middle" fill="#4a4a63" font-size="15">No ↓</text>
+<rect x="40" y="312" width="500" height="84" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="60" y="344" fill="#1b1b2f" font-weight="700">3. No permission, or sticker on mobile?</text>
+<text x="60" y="372" fill="#4a4a63">Emoji/stickers need Create Expressions</text>
+<rect x="600" y="312" width="320" height="84" rx="12" fill="#5b4cf0"/>
+<text x="760" y="344" text-anchor="middle" fill="#ffffff" font-weight="700">YES → Ask an admin</text>
+<text x="760" y="372" text-anchor="middle" fill="#d9d7ef">Stickers: desktop / web only</text>
+<text x="560" y="360" text-anchor="middle" fill="#4a4a63" font-size="15">No ↓</text>
+<rect x="40" y="428" width="500" height="84" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="60" y="460" fill="#1b1b2f" font-weight="700">4. Emoji or sticker slots full?</text>
+<text x="60" y="488" fill="#4a4a63">Right file, still blocked</text>
+<rect x="600" y="428" width="320" height="84" rx="12" fill="#5b4cf0"/>
+<text x="760" y="460" text-anchor="middle" fill="#ffffff" font-weight="700">YES → Free a slot</text>
+<text x="760" y="488" text-anchor="middle" fill="#d9d7ef">Remove unused, or boost server</text>
+</g>
+<text x="40" y="556" font-family="sans-serif" font-size="15" fill="#4a4a63">Discord checks file size before its own compression — the size on your device counts.</text></svg>

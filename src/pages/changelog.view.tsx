@@ -4,12 +4,19 @@ import { SiteFooter } from "@/components/site-footer";
 
 const entries = [
   {
+    date: "14 December 2026",
+    title: "Five new guides: Discord uploads, spoilers, limits and WhatsApp GIFs",
+    items: [
+      "New guides: uploading GIFs to Discord (chat, emoji and sticker routes), adding GIFs to Discord (Favorites, emoji and stickers), spoilering GIFs on Discord, how many GIFs you can have on Discord (including the reported 250 favourite cap), and the GIF format that works on WhatsApp.",
+      "Each guide checks its limits against Discord's and WhatsApp's official help pages and includes step diagrams inside the article.",
+    ],
+  },
+  {
     date: "13 December 2026",
     title: "GIF to WebP converter, five new guides, video guides corrected",
     items: [
       "New tool: GIF to WebP — convert a GIF to animated WebP in your browser with quality, width and looping controls. Frames, timing and transparency are kept; nothing is uploaded.",
       "New guides: making a GIF for Instagram, the GIF format Instagram accepts, making a GIF on Discord (chat, emoji and sticker limits), sending GIFs on iPhone, and why Discord's GIF picker cannot be changed back to Tenor.",
-      "Refreshed the ZipGIF logo icons: the same blue bolt, now full-bleed with no white corners, crisp at every size from browser tab to home screen.",
       "Corrected two older guides that still said ZipGIF cannot convert video: the video-to-GIF guide and the best free GIF maker comparison now reflect the in-browser MP4, MOV and WebM converter launched on 12 December 2026.",
     ],
   },
