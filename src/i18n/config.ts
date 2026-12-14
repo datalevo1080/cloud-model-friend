@@ -112,6 +112,8 @@ export const ENGLISH_ONLY_PATHS = [
   "/compress-gif-for-email",
   "/video-to-gif",
   "/mp4-to-gif",
+  "/gif-to-webp",
+  "/gif-to-sprite-sheet",
 ] as const;
 
 /** Prefix a root-relative English path with a locale. English is unchanged. */
