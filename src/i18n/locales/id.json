@@ -209,5 +209,20 @@
   "terms.changes.p": "Ketentuan ini dapat diperbarui seiring pertumbuhan produk. Versi saat ini selalu tersedia di halaman ini.",
   "langBar.viewing": "Anda membaca halaman ini dalam versi {language}.",
   "tool.discord.label": "Kompres untuk Discord",
-  "tool.discord.blurb": "Penuhi batas 20 MB, emoji 256 KB, dan stiker 512 KB"
+  "tool.discord.blurb": "Penuhi batas 20 MB, emoji 256 KB, dan stiker 512 KB",
+  "home.tools.eyebrow": "Kotak alat",
+  "home.tools.heading": "Semua alat GIF, per tugas",
+  "home.tools.intro": "Kompres, edit, atau konversi — setiap alat mengerjakan satu tugas dengan baik di browser Anda, tanpa server. Alat baru muncul di sini otomatis.",
+  "home.tools.viewAll": "Lihat semua alat",
+  "home.tools.new": "Baru",
+  "home.tools.open": "Buka alat",
+  "home.blog.eyebrow": "Dari blog",
+  "home.blog.heading": "Terbaru dari blog",
+  "home.blog.intro": "Panduan yang diperiksa terhadap batas resmi platform.",
+  "home.blog.all": "Semua artikel",
+  "home.why.heading": "Kenapa ZipGIF",
+  "home.why.noUpload": "Tanpa unggah — file tetap di perangkat Anda",
+  "home.why.noWatermark": "Tanpa watermark, tanpa daftar, tanpa batas harian",
+  "home.why.free": "Semua alat gratis",
+  "home.why.fast": "Cepat: semua di tab ini, tanpa antrean"
 }

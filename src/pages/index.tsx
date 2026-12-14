@@ -23,7 +23,7 @@ const TITLE = "ZipGIF — Free Online GIF Tools That Never Upload Your Files";
 const DESCRIPTION =
   "Compress, crop, resize, speed up, split, trim and convert GIFs online for free. Every ZipGIF tool runs in your browser, with no uploads, no watermark and no signup.";
 const OG_IMAGE = `${SITE}/og-image.jpg`;
-const LAST_UPDATED = "December 12, 2026";
+const LAST_UPDATED = "December 14, 2026";
 
 const tools = [
   {
@@ -99,7 +99,7 @@ const proof = [
   { value: "0", label: "Bytes uploaded" },
   { value: "70%", label: "Typical size cut" },
   { value: "20", label: "GIFs per batch" },
-  { value: "8", label: "Free tools" },
+  { value: "20", label: "Free tools" },
 ];
 
 const objections = [

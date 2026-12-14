@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { TOOL_CATALOGUE, filterTools, toolsInCategory } from "../tool-catalogue";
+import { TOOL_CATALOGUE, filterTools, isNewTool, toolsInCategory } from "../tool-catalogue";
 
 const label = (t: (typeof TOOL_CATALOGUE)[number]) => t.key;
 
@@ -13,6 +13,16 @@ describe("tool catalogue", () => {
     );
     expect(total).toBe(TOOL_CATALOGUE.length);
     expect(TOOL_CATALOGUE.length).toBe(20);
+  });
+
+  it("badges only recently launched tools as new", () => {
+    const webp = TOOL_CATALOGUE.find((t) => t.href === "/gif-to-webp")!;
+    const sprite = TOOL_CATALOGUE.find((t) => t.href === "/gif-to-sprite-sheet")!;
+    const compressor = TOOL_CATALOGUE.find((t) => t.href === "/gif-compressor")!;
+    expect(isNewTool(webp, new Date("2026-12-14T00:00:00Z"))).toBe(true);
+    expect(isNewTool(sprite, new Date("2026-12-14T00:00:00Z"))).toBe(true);
+    expect(isNewTool(webp, new Date("2027-06-01T00:00:00Z"))).toBe(false);
+    expect(isNewTool(compressor, new Date("2026-12-14T00:00:00Z"))).toBe(false);
   });
 
   it("filters by keyword, format and href", () => {

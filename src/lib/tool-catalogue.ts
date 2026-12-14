@@ -12,6 +12,17 @@ export interface CatalogueTool {
   category: ToolCategory;
   /** Extra English search terms (platforms, synonyms, formats). */
   keywords: string;
+  /** ISO launch date; drives the automatic "New" badge on the homepage. */
+  addedAt?: string;
+}
+
+/** Tools show a "New" badge for this many days after launch. */
+export const NEW_TOOL_DAYS = 45;
+
+export function isNewTool(tool: CatalogueTool, now: Date = new Date()): boolean {
+  if (!tool.addedAt) return false;
+  const ageMs = now.getTime() - new Date(`${tool.addedAt}T00:00:00Z`).getTime();
+  return ageMs >= 0 && ageMs <= NEW_TOOL_DAYS * 24 * 60 * 60 * 1000;
 }
 
 export const TOOL_CATEGORIES: { id: ToolCategory; labelKey: string }[] = [
@@ -127,12 +138,14 @@ export const TOOL_CATALOGUE: CatalogueTool[] = [
     key: "tool.gifToWebp",
     category: "convert",
     keywords: "webp animated convert",
+    addedAt: "2026-12-13",
   },
   {
     href: "/gif-to-sprite-sheet",
     key: "tool.gifToSpriteSheet",
     category: "convert",
     keywords: "sprite sheet grid png json css frames game",
+    addedAt: "2026-12-14",
   },
 ];
 
