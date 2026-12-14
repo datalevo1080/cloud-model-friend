@@ -1,19 +1,6 @@
 import { L } from "@/components/l";
 
-import {
-  ArrowRight,
-  Crop,
-  Gauge,
-  Images,
-  Maximize2,
-  Scissors,
-  ShieldCheck,
-  Sparkles,
-  Split,
-  Timer,
-  Wand2,
-  Zap,
-} from "lucide-react";
+import { ArrowRight, Gauge, ShieldCheck, Timer, Wand2 } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Reveal } from "@/components/home/reveal";
@@ -21,65 +8,14 @@ import { CompressionDemo } from "@/components/home/compression-demo";
 import { CompressorModes } from "@/components/tool/compressor-modes";
 import { ScrollFilm } from "@/components/home/scroll-film";
 import { DrawLine } from "@/components/home/draw-line";
+import { LatestBlog, ToolsByCategory, WhyZipGif } from "@/components/home/home-sections";
 
 const SITE = "https://zipgif.com";
 const TITLE = "ZipGIF — Free Online GIF Tools That Never Upload Your Files";
 const DESCRIPTION =
   "Compress, crop, resize, speed up, split, trim and convert GIFs online for free. Every ZipGIF tool runs in your browser, with no uploads, no watermark and no signup.";
 const OG_IMAGE = `${SITE}/og-image.jpg`;
-const LAST_UPDATED = "December 12, 2026";
-
-const tools = [
-  {
-    icon: Zap,
-    name: "GIF Compressor",
-    href: "/gif-compressor" as const,
-    blurb: "Cut file size by up to 70% with smart lossy settings or an exact target size.",
-    tag: "Most used",
-  },
-  {
-    icon: Crop,
-    name: "GIF Cropper",
-    href: "/gif-cropper" as const,
-    blurb: "Drag a crop box, snap to presets, and cut every frame at once.",
-  },
-  {
-    icon: Maximize2,
-    name: "GIF Resizer",
-    href: "/gif-resizer" as const,
-    blurb: "Scale to exact pixels, a percentage, or a platform preset like a Twitch emote.",
-  },
-  {
-    icon: Gauge,
-    name: "GIF Speed Changer",
-    href: "/gif-speed-changer" as const,
-    blurb: "Speed up or slow down a GIF from 0.25x to 4x and set how it loops.",
-  },
-  {
-    icon: Split,
-    name: "GIF Splitter",
-    href: "/gif-splitter" as const,
-    blurb: "Explode a GIF into every frame and download them as PNGs in one zip.",
-  },
-  {
-    icon: Scissors,
-    name: "GIF Trimmer",
-    href: "/gif-trimmer" as const,
-    blurb: "Pick a start and end point on a visual timeline and keep only that part.",
-  },
-  {
-    icon: Images,
-    name: "PNG to GIF",
-    href: "/png-to-gif" as const,
-    blurb: "Turn one image into a GIF, or several into an animation with your own delay.",
-  },
-  {
-    icon: Sparkles,
-    name: "GIF to PNG",
-    href: "/gif-to-png" as const,
-    blurb: "Pull the first frame, or every frame, out of a GIF as clean PNG files.",
-  },
-];
+const LAST_UPDATED = "December 14, 2026";
 
 const steps = [
   {
@@ -101,9 +37,13 @@ const steps = [
 
 const proof: { value: string; label: string; href?: string }[] = [
   { value: "0", label: "Bytes uploaded" },
-  { value: "37%", label: "Average cut in our 16-file test", href: "/research/gif-compression-test" },
+  {
+    value: "37%",
+    label: "Average cut in our 16-file test",
+    href: "/research/gif-compression-test",
+  },
   { value: "20", label: "GIFs per batch" },
-  { value: "8", label: "Free tools" },
+  { value: "20", label: "Free tools" },
 ];
 
 const objections = [
@@ -175,9 +115,12 @@ function Home() {
               Free online GIF compressor and GIF tools that never upload your files
             </h1>
             <p className="mx-auto mt-3 max-w-xl text-center text-hero-muted">
-              Drop a GIF below and compress it right here — up to 200 MB per file, 20 at a time,
-              no watermark and no signup. Prefer the full page?{" "}
-              <L to="/gif-compressor" className="font-semibold text-primary underline underline-offset-4">
+              Drop a GIF below and compress it right here — up to 200 MB per file, 20 at a time, no
+              watermark and no signup. Prefer the full page?{" "}
+              <L
+                to="/gif-compressor"
+                className="font-semibold text-primary underline underline-offset-4"
+              >
                 Open the GIF compressor
               </L>
               .
@@ -203,8 +146,8 @@ function Home() {
                 Example: what compression looks like
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-hero-muted">
-                An illustrative example, not a live result: the same GIF at two weights. Your
-                file above is processed for real, on your device.
+                An illustrative example, not a live result: the same GIF at two weights. Your file
+                above is processed for real, on your device.
               </p>
             </Reveal>
             <Reveal delay={140} className="mt-10 block">
@@ -299,78 +242,9 @@ function Home() {
           </div>
         </section>
 
-        {/* ---------------- Tools ---------------- */}
-        <section id="tools" aria-labelledby="tools-heading" className="relative scroll-mt-20">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute right-10 top-24 size-2 rounded-full bg-primary/60 zg-whisper"
-          />
-          <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
-            <Reveal className="max-w-2xl">
-              <p className="text-sm font-semibold tracking-widest text-primary uppercase">
-                The toolbox
-              </p>
-              <h2
-                id="tools-heading"
-                className="mt-3 text-3xl font-bold tracking-tight text-balance sm:text-4xl"
-              >
-                Eight GIF tools, one privacy rule
-              </h2>
-              <p className="mt-4 text-lg text-muted-foreground text-pretty">
-                Each tool does one job properly and shares the same engine, so a GIF can move from
-                trim to crop to compress without ever touching a server.
-              </p>
-            </Reveal>
+        <ToolsByCategory />
 
-            <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {tools.map((tool, i) => (
-                <Reveal key={tool.name} delay={(i % 4) * 70}>
-                  <L
-                    to={tool.href}
-                    className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lift"
-                  >
-                    <span
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-x-0 -top-24 h-40 bg-[radial-gradient(50%_60%_at_50%_100%,var(--color-primary)_0%,transparent_70%)] opacity-0 transition-opacity duration-500 group-hover:opacity-20"
-                    />
-                    <span className="flex size-11 items-center justify-center rounded-xl bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
-                      <tool.icon className="size-5" aria-hidden="true" />
-                    </span>
-                    <h3 className="mt-5 flex items-center gap-2 text-base font-semibold">
-                      {tool.name}
-                      {tool.tag && (
-                        <span className="rounded-full bg-success/12 px-2 py-0.5 text-[10px] font-semibold tracking-wide text-success uppercase">
-                          {tool.tag}
-                        </span>
-                      )}
-                    </h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                      {tool.blurb}
-                    </p>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-primary">
-                      Open tool
-                      <ArrowRight
-                        className="size-3.5 transition-transform duration-300 group-hover:translate-x-1"
-                        aria-hidden="true"
-                      />
-                    </span>
-                  </L>
-                </Reveal>
-              ))}
-            </div>
-
-            <p className="mt-8 text-sm text-muted-foreground">
-              Sending to a chat app? There is a dedicated guide for{" "}
-              <L
-                to="/compress-gif-for-discord"
-                className="text-primary underline underline-offset-4"
-              >
-                compressing a GIF for Discord
-              </L>{" "}
-              with the 20 MB, emoji and sticker limits built in.
-            </p>
-          </div>
-        </section>
+        <LatestBlog />
 
         {/* ---------------- How it works ---------------- */}
         <section aria-labelledby="how" className="border-y border-border bg-muted/30">
@@ -418,9 +292,9 @@ function Home() {
               </h2>
               <p className="mt-5 leading-relaxed text-muted-foreground">
                 Most online GIF tools take your file, process it on a machine you know nothing
-                about, and hold it for a while afterwards. ZipGIF has no upload endpoint at all.
-                The Gifsicle engine is compiled to WebAssembly and loaded into your browser, so
-                your GIF is decoded, rewritten and saved on the same device it started on.
+                about, and hold it for a while afterwards. ZipGIF has no upload endpoint at all. The
+                Gifsicle engine is compiled to WebAssembly and loaded into your browser, so your GIF
+                is decoded, rewritten and saved on the same device it started on.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
@@ -430,7 +304,10 @@ function Home() {
                   "Safe for internal screen recordings and client work",
                 ].map((line) => (
                   <li key={line} className="flex gap-3 text-sm">
-                    <ShieldCheck className="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" />
+                    <ShieldCheck
+                      className="mt-0.5 size-4 shrink-0 text-success"
+                      aria-hidden="true"
+                    />
                     <span>{line}</span>
                   </li>
                 ))}
@@ -461,7 +338,10 @@ function Home() {
                       key={row.k}
                       className="flex items-start gap-3 rounded-xl border border-border bg-background/60 p-4"
                     >
-                      <row.icon className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
+                      <row.icon
+                        className="mt-0.5 size-4 shrink-0 text-primary"
+                        aria-hidden="true"
+                      />
                       <div>
                         <p className="text-xs tracking-wide text-muted-foreground uppercase">
                           {row.k}
@@ -502,6 +382,8 @@ function Home() {
             </div>
           </div>
         </section>
+
+        <WhyZipGif />
 
         {/* ---------------- FAQ ---------------- */}
         <section aria-labelledby="faq-heading">

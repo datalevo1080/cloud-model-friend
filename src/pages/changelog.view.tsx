@@ -13,6 +13,7 @@ const entries = [
       "Each guide checks its limits against Discord's and WhatsApp's official help pages and includes step diagrams inside the article.",
       "Mobile menu rebuilt: tools are grouped under Compress, Edit and Convert in a compact two-column grid with a search box, so every tool is a tap or two away instead of one long scroll. The desktop tools dropdown uses the same categories.",
       "Clear Home button added at the top of the mobile menu (the logo also links home, as before).",
+      "Homepage rebuilt: tools are now presented by category (Compress, Edit, Convert) with New badges on the latest tools, the three newest blog guides appear as cards under the tools and update automatically as posts publish, and a Why ZipGIF trust strip sits before the FAQ.",
     ],
   },
   {

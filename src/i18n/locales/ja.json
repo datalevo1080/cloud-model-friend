@@ -209,5 +209,20 @@
   "terms.changes.p": "この規約は、製品の成長に応じて更新される場合があります。現行バージョンは常にこのページに掲載されます。",
   "langBar.viewing": "このページは{language}版です。",
   "tool.discord.label": "Discord用に圧縮",
-  "tool.discord.blurb": "20MB、絵文字256KB、スタンプ512KBの上限に対応"
+  "tool.discord.blurb": "20MB、絵文字256KB、スタンプ512KBの上限に対応",
+  "home.tools.eyebrow": "ツールボックス",
+  "home.tools.heading": "GIFツールを用途別に",
+  "home.tools.intro": "圧縮・編集・変換。各ツールが1つの仕事をブラウザ内で行い、サーバーには触れません。新ツールは自動でここに表示されます。",
+  "home.tools.viewAll": "すべてのツールを見る",
+  "home.tools.new": "新着",
+  "home.tools.open": "ツールを開く",
+  "home.blog.eyebrow": "ブログから",
+  "home.blog.heading": "ブログ最新記事",
+  "home.blog.intro": "公式プラットフォーム制限で確認したガイド。",
+  "home.blog.all": "すべての記事",
+  "home.why.heading": "ZipGIFの理由",
+  "home.why.noUpload": "アップロードなし — ファイルは端末内のみ",
+  "home.why.noWatermark": "透かしなし、登録なし、1日の上限なし",
+  "home.why.free": "全ツール無料",
+  "home.why.fast": "高速：このタブ内で完結、待ち時間なし"
 }

@@ -209,5 +209,20 @@
   "terms.changes.p": "These terms may be updated as the product grows. The current version always lives on this page.",
   "langBar.viewing": "You are reading the {language} version of this page.",
   "tool.discord.label": "Compress for Discord",
-  "tool.discord.blurb": "Hit the 20 MB, 256 KB emoji and 512 KB sticker limits"
+  "tool.discord.blurb": "Hit the 20 MB, 256 KB emoji and 512 KB sticker limits",
+  "home.tools.eyebrow": "The toolbox",
+  "home.tools.heading": "Every GIF tool, organised by job",
+  "home.tools.intro": "Compress, edit or convert — each tool does one job properly and runs in your browser, so your files never touch a server. New tools appear here automatically.",
+  "home.tools.viewAll": "View all tools",
+  "home.tools.new": "New",
+  "home.tools.open": "Open tool",
+  "home.blog.eyebrow": "From the blog",
+  "home.blog.heading": "Latest from the blog",
+  "home.blog.intro": "Guides checked against official platform limits, published as new tools and limits land.",
+  "home.blog.all": "All articles",
+  "home.why.heading": "Why ZipGIF",
+  "home.why.noUpload": "No uploads — files stay on your device",
+  "home.why.noWatermark": "No watermark, no signup, no daily cap",
+  "home.why.free": "Every tool free",
+  "home.why.fast": "Fast: work happens in this tab, no queue"
 }

@@ -209,5 +209,20 @@
   "terms.changes.p": "Estes termos podem ser atualizados à medida que o produto cresce. A versão atual sempre estará nesta página.",
   "langBar.viewing": "Você está lendo a versão em {language} desta página.",
   "tool.discord.label": "Comprimir para o Discord",
-  "tool.discord.blurb": "Atinge os limites de 20 MB, emoji de 256 KB e figurinha de 512 KB"
+  "tool.discord.blurb": "Atinge os limites de 20 MB, emoji de 256 KB e figurinha de 512 KB",
+  "home.tools.eyebrow": "A caixa de ferramentas",
+  "home.tools.heading": "Todas as ferramentas GIF, por tarefa",
+  "home.tools.intro": "Comprima, edite ou converta: cada ferramenta faz bem um trabalho, no seu navegador, sem servidor. Novas ferramentas aparecem aqui automaticamente.",
+  "home.tools.viewAll": "Ver todas as ferramentas",
+  "home.tools.new": "Novo",
+  "home.tools.open": "Abrir ferramenta",
+  "home.blog.eyebrow": "Do blog",
+  "home.blog.heading": "Últimos do blog",
+  "home.blog.intro": "Guias verificados com os limites oficiais das plataformas.",
+  "home.blog.all": "Todos os artigos",
+  "home.why.heading": "Por que ZipGIF",
+  "home.why.noUpload": "Sem uploads — arquivos ficam no seu dispositivo",
+  "home.why.noWatermark": "Sem marca d'água, sem cadastro, sem limite diário",
+  "home.why.free": "Todas as ferramentas grátis",
+  "home.why.fast": "Rápido: tudo nesta aba, sem fila"
 }
