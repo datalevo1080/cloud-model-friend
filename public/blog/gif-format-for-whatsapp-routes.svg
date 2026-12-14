@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d"><title id="t">Three ways to send a GIF on WhatsApp</title><desc id="d">Route one: the built-in GIF library in the emoji and sticker panel. Route two: a video trimmed to under six seconds and sent as a looping GIF. Route three: attach a .gif file from your gallery. WhatsApp publishes no maximum GIF width, height or file size for chat GIFs.</desc>
+<rect width="960" height="560" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Three routes to a GIF in WhatsApp chat</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="40" y="84" width="272" height="300" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="40" y="84" width="272" height="64" rx="12" fill="#5b4cf0"/>
+<text x="176" y="112" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">1. GIF library</text>
+<text x="176" y="136" text-anchor="middle" fill="#d9d7ef" font-size="14">Built into WhatsApp</text>
+<text x="60" y="184" fill="#1b1b2f" font-weight="700">Emoji / sticker panel</text>
+<text x="60" y="210" fill="#4a4a63">Open the GIF tab,</text>
+<text x="60" y="234" fill="#4a4a63">search, then tap to send.</text>
+<text x="60" y="274" fill="#1b1b2f" font-weight="700">Star to favourite</text>
+<text x="60" y="300" fill="#4a4a63">Saved for quick reuse.</text>
+<text x="60" y="340" fill="#4a4a63">No file to prepare.</text>
+
+<rect x="344" y="84" width="272" height="300" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="344" y="84" width="272" height="64" rx="12" fill="#5b4cf0"/>
+<text x="480" y="112" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">2. Video as GIF</text>
+<text x="480" y="136" text-anchor="middle" fill="#d9d7ef" font-size="14">Under 6 seconds</text>
+<text x="364" y="184" fill="#1b1b2f" font-weight="700">Attach → Gallery</text>
+<text x="364" y="210" fill="#4a4a63">Trim with the slider to</text>
+<text x="364" y="234" fill="#4a4a63">under 6 seconds.</text>
+<text x="364" y="274" fill="#1b1b2f" font-weight="700">Tap GIF, then send</text>
+<text x="364" y="300" fill="#4a4a63">It loops in the chat.</text>
+<text x="364" y="340" fill="#4a4a63">Live Photos work too.</text>
+
+<rect x="648" y="84" width="272" height="300" rx="12" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="648" y="84" width="272" height="64" rx="12" fill="#5b4cf0"/>
+<text x="784" y="112" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">3. Attach a .gif</text>
+<text x="784" y="136" text-anchor="middle" fill="#d9d7ef" font-size="14">Your own file</text>
+<text x="668" y="184" fill="#1b1b2f" font-weight="700">Attach from gallery</text>
+<text x="668" y="210" fill="#4a4a63">Generally sends as an</text>
+<text x="668" y="234" fill="#4a4a63">animated GIF in chat.</text>
+<text x="668" y="274" fill="#1b1b2f" font-weight="700">Document = original</text>
+<text x="668" y="300" fill="#4a4a63">Uncompressed, but no</text>
+<text x="668" y="324" fill="#4a4a63">inline autoplay.</text>
+<text x="668" y="356" fill="#4a4a63">Keep the file small.</text>
+
+<rect x="40" y="412" width="880" height="76" rx="12" fill="#1b1b2f"/>
+<text x="480" y="443" text-anchor="middle" fill="#ffffff" font-weight="700">No published maximum GIF size for chat</text>
+<text x="480" y="469" text-anchor="middle" fill="#c9c6e8" font-size="15">WhatsApp's help centre states no max width, height or file size — do not trust invented specs.</text>
+</g>
+<text x="40" y="530" font-family="sans-serif" font-size="15" fill="#4a4a63">Checked against the WhatsApp Help Centre, December 14, 2026.</text></svg>

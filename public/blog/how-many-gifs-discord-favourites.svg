@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="t d"><title id="t">Discord favourite GIF cap versus sending GIFs in chat</title><desc id="d">Favourite GIFs in the Favorites tab reportedly cap at 250, a user-reported limit Discord does not publish. Sending GIFs in chat has no published count limit; each file must fit 20 MB on a free account, 50 MB with Nitro Basic, or up to 1 GB with Nitro.</desc>
+<rect width="960" height="480" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Saving is capped. Sending is not.</text>
+<g font-family="sans-serif">
+<rect x="40" y="84" width="420" height="300" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="70" y="128" font-size="18" font-weight="700" fill="#1b1b2f">Favourite GIFs (“Favorites” tab)</text>
+<text x="70" y="210" font-size="64" font-weight="700" fill="#5b4cf0">250</text>
+<text x="70" y="244" font-size="16" fill="#4a4a63">reported cap — users hit a</text>
+<text x="70" y="268" font-size="16" fill="#4a4a63">“maximum favorites is 250” message.</text>
+<text x="70" y="308" font-size="16" fill="#4a4a63">Not published in Discord's help centre.</text>
+<text x="70" y="344" font-size="16" font-weight="700" fill="#1b1b2f">Full? Remove old ones to add new.</text>
+
+<rect x="500" y="84" width="420" height="300" rx="16" fill="#5b4cf0"/>
+<text x="530" y="128" font-size="18" font-weight="700" fill="#ffffff">GIFs sent in chat</text>
+<text x="530" y="210" font-size="64" font-weight="700" fill="#ffffff">No cap</text>
+<text x="530" y="244" font-size="16" fill="#d9d7ef">No published limit on how many</text>
+<text x="530" y="268" font-size="16" fill="#d9d7ef">GIFs you can send or upload.</text>
+<text x="530" y="308" font-size="16" fill="#d9d7ef">Each file must fit: 20 MB free ·</text>
+<text x="530" y="332" font-size="16" fill="#d9d7ef">50 MB Nitro Basic · up to 1 GB Nitro.</text>
+<text x="530" y="368" font-size="16" font-weight="700" fill="#ffffff">Too big? Compress the file.</text>
+</g>
+<text x="40" y="432" font-family="sans-serif" font-size="15" fill="#4a4a63">Checked Dec 14, 2026. Favourites cap is user-reported since 2021; file limits are from Discord's File Attachments FAQ.</text></svg>

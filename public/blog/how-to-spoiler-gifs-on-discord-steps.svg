@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="t d"><title id="t">Steps to spoiler an uploaded GIF on Discord desktop</title><desc id="d">Attach the GIF, hover over the preview, click the Mark as Spoiler eye icon, send the message, then click the blurred GIF to reveal it. The eye icon must be clicked before sending.</desc>
+<rect width="960" height="380" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Uploaded GIF on desktop: five steps</text>
+<g font-family="sans-serif" text-anchor="middle">
+<rect x="40" y="92" width="152" height="170" rx="14" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<circle cx="116" cy="132" r="22" fill="#5b4cf0"/><text x="116" y="140" font-size="19" font-weight="700" fill="#ffffff">1</text>
+<text x="116" y="188" font-size="17" font-weight="700" fill="#1b1b2f">Attach</text>
+<text x="116" y="214" font-size="14" fill="#4a4a63">plus sign →</text>
+<text x="116" y="234" font-size="14" fill="#4a4a63">Upload a File</text>
+<text x="206" y="186" font-size="22" fill="#5b4cf0">→</text>
+<rect x="220" y="92" width="152" height="170" rx="14" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<circle cx="296" cy="132" r="22" fill="#5b4cf0"/><text x="296" y="140" font-size="19" font-weight="700" fill="#ffffff">2</text>
+<text x="296" y="188" font-size="17" font-weight="700" fill="#1b1b2f">Hover</text>
+<text x="296" y="214" font-size="14" fill="#4a4a63">over the GIF</text>
+<text x="296" y="234" font-size="14" fill="#4a4a63">preview</text>
+<text x="386" y="186" font-size="22" fill="#5b4cf0">→</text>
+<rect x="400" y="92" width="152" height="170" rx="14" fill="#5b4cf0"/>
+<circle cx="476" cy="132" r="22" fill="#ffffff"/><text x="476" y="140" font-size="19" font-weight="700" fill="#5b4cf0">3</text>
+<text x="476" y="188" font-size="17" font-weight="700" fill="#ffffff">Eye icon</text>
+<text x="476" y="214" font-size="14" fill="#d9d7ef">click Mark as</text>
+<text x="476" y="234" font-size="14" fill="#d9d7ef">Spoiler ◉</text>
+<text x="566" y="186" font-size="22" fill="#5b4cf0">→</text>
+<rect x="580" y="92" width="152" height="170" rx="14" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<circle cx="656" cy="132" r="22" fill="#5b4cf0"/><text x="656" y="140" font-size="19" font-weight="700" fill="#ffffff">4</text>
+<text x="656" y="188" font-size="17" font-weight="700" fill="#1b1b2f">Send</text>
+<text x="656" y="214" font-size="14" fill="#4a4a63">press Enter</text>
+<text x="656" y="234" font-size="14" fill="#4a4a63">GIF is blurred</text>
+<text x="746" y="186" font-size="22" fill="#5b4cf0">→</text>
+<rect x="760" y="92" width="160" height="170" rx="14" fill="#1b1b2f"/>
+<circle cx="840" cy="132" r="22" fill="#ffffff"/><text x="840" y="140" font-size="19" font-weight="700" fill="#1b1b2f">5</text>
+<text x="840" y="188" font-size="17" font-weight="700" fill="#ffffff">Reveal</text>
+<text x="840" y="214" font-size="14" fill="#c9c6e8">click the GIF</text>
+<text x="840" y="234" font-size="14" fill="#c9c6e8">to show it</text>
+</g>
+<text x="40" y="314" font-family="sans-serif" font-size="16" fill="#4a4a63">Order matters: click the eye icon on the preview, before sending — not afterwards.</text>
+<text x="40" y="344" font-family="sans-serif" font-size="15" fill="#4a4a63">Already sent it unhidden? Delete the message and resend with the eye icon clicked.</text></svg>
