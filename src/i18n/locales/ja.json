@@ -36,6 +36,8 @@
   "tool.videoToGif.blurb": "MP4・WebM・MOVからGIF",
   "tool.gifToWebp.label": "GIF to WebP",
   "tool.gifToWebp.blurb": "アニメーションWebP、ずっと軽く",
+  "tool.gifToSpriteSheet.label": "GIF to Sprite Sheet",
+  "tool.gifToSpriteSheet.blurb": "フレームをPNGグリッドへ",
   "footer.tools": "ツール",
   "footer.moreTools": "その他のツール",
   "footer.company": "会社情報",

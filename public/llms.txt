@@ -16,6 +16,7 @@
 - [PNG to GIF](https://zipgif.com/png-to-gif): Build an animated GIF from one or several PNG/JPG/WebP images with a chosen frame delay.
 - [GIF to PNG](https://zipgif.com/gif-to-png): Extract the first frame or every frame of a GIF as PNG files.
 - [GIF to WebP](https://zipgif.com/gif-to-webp): Convert GIF to animated WebP in the browser — frames, timing, transparency and loop kept, quality/width/loop controls. Up to 200 MB, 600 frames, never uploaded.
+- [GIF to Sprite Sheet](https://zipgif.com/gif-to-sprite-sheet): Lay every GIF frame out in a PNG sprite-sheet grid in the browser, with JSON and CSS coordinates. Columns/spacing/background controls. Up to 200 MB, 600 frames, never uploaded.
 - [All tools](https://zipgif.com/tools): Every tool, size target and platform preset in one place.
 
 ## Exact size targets

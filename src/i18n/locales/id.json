@@ -36,6 +36,8 @@
   "tool.videoToGif.blurb": "MP4, WebM, atau MOV ke GIF",
   "tool.gifToWebp.label": "GIF to WebP",
   "tool.gifToWebp.blurb": "WebP animasi, jauh lebih kecil",
+  "tool.gifToSpriteSheet.label": "GIF ke Sprite Sheet",
+  "tool.gifToSpriteSheet.blurb": "Frame ke grid PNG",
   "footer.tools": "Alat",
   "footer.moreTools": "Alat lainnya",
   "footer.company": "Perusahaan",

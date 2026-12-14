@@ -36,6 +36,8 @@
   "tool.videoToGif.blurb": "MP4, WebM or MOV to GIF",
   "tool.gifToWebp.label": "GIF to WebP",
   "tool.gifToWebp.blurb": "Animated WebP, far smaller",
+  "tool.gifToSpriteSheet.label": "GIF to Sprite Sheet",
+  "tool.gifToSpriteSheet.blurb": "Frames to PNG grid",
   "footer.tools": "Tools",
   "footer.moreTools": "More tools",
   "footer.company": "Company",

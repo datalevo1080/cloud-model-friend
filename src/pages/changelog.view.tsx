@@ -5,8 +5,10 @@ import { SiteFooter } from "@/components/site-footer";
 const entries = [
   {
     date: "14 December 2026",
-    title: "Five new guides: Discord uploads, spoilers, limits and WhatsApp GIFs",
+    title: "GIF to sprite sheet tool, five new guides",
     items: [
+      "New tool: GIF to Sprite Sheet — lay every frame out in a PNG grid in your browser, with columns, spacing and background controls plus JSON and CSS coordinate downloads for games and CSS animation.",
+
       "New guides: uploading GIFs to Discord (chat, emoji and sticker routes), adding GIFs to Discord (Favorites, emoji and stickers), spoilering GIFs on Discord, how many GIFs you can have on Discord (including the reported 250 favourite cap), and the GIF format that works on WhatsApp.",
       "Each guide checks its limits against Discord's and WhatsApp's official help pages and includes step diagrams inside the article.",
     ],

@@ -20,6 +20,7 @@ type ToolPath =
   | "/video-to-gif"
   | "/mp4-to-gif"
   | "/gif-to-webp"
+  | "/gif-to-sprite-sheet"
   | "/tools";
 
 const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
@@ -98,6 +99,10 @@ const TOOLS: Record<ToolPath, { name: string; blurb: string }> = {
   "/gif-to-webp": {
     name: "GIF to WebP",
     blurb: "Animated WebP out — every frame kept, usually far smaller. No upload.",
+  },
+  "/gif-to-sprite-sheet": {
+    name: "GIF to sprite sheet",
+    blurb: "Every frame in one PNG grid, with JSON and CSS coordinates.",
   },
   "/tools": {
     name: "All GIF tools",
