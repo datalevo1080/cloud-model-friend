@@ -27,6 +27,8 @@ const ITEMS = [
   "/mp4-to-gif",
   "/png-to-gif",
   "/gif-to-png",
+  "/gif-to-webp",
+  "/gif-to-sprite-sheet",
   "/research/gif-compression-test",
 ];
 
