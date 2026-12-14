@@ -44,6 +44,7 @@ export const ZIPGIF_TOOLS = [
   { name: "PNG to GIF", path: "/png-to-gif", limits: "Images to animated GIF" },
   { name: "GIF to PNG", path: "/gif-to-png", limits: "Frames as PNG files" },
   { name: "GIF to WebP", path: "/gif-to-webp", limits: "Animated WebP, up to 200 MB, 600 frames" },
+  { name: "GIF to Sprite Sheet", path: "/gif-to-sprite-sheet", limits: "PNG grid + JSON/CSS, up to 200 MB, 600 frames" },
 ] as const;
 
 export const PLATFORM_LIMITS = {

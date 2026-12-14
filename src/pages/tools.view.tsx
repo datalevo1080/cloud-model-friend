@@ -117,6 +117,11 @@ const groups = [
         blurb: "Convert a GIF to animated WebP — frames, timing and transparency kept.",
       },
       {
+        href: "/gif-to-sprite-sheet",
+        name: "GIF to sprite sheet",
+        blurb: "Every frame in one PNG grid, with JSON and CSS coordinates.",
+      },
+      {
         href: "/gif-to-png",
         name: "GIF to PNG",
         blurb: "First frame or every frame as clean PNG files.",

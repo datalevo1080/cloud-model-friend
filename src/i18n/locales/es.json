@@ -36,6 +36,8 @@
   "tool.videoToGif.blurb": "MP4, WebM o MOV a GIF",
   "tool.gifToWebp.label": "GIF to WebP",
   "tool.gifToWebp.blurb": "WebP animado, mucho más ligero",
+  "tool.gifToSpriteSheet.label": "GIF a Sprite Sheet",
+  "tool.gifToSpriteSheet.blurb": "Fotogramas en cuadrícula PNG",
   "footer.tools": "Herramientas",
   "footer.moreTools": "Más herramientas",
   "footer.company": "Compañía",

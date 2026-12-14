@@ -50,6 +50,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   "/video-to-gif": "2026-12-12",
   "/mp4-to-gif": "2026-12-12",
   "/gif-to-webp": "2026-12-13",
+  "/gif-to-sprite-sheet": "2026-12-14",
 };
 
 /** English-only Phase 2 pages: in sitemap-en only, no hreflang alternates. */
@@ -66,6 +67,7 @@ const EN_ONLY_PATHS = [
   "/video-to-gif",
   "/mp4-to-gif",
   "/gif-to-webp",
+  "/gif-to-sprite-sheet",
 ] as const;
 
 /** Localised (en + pt) page paths, in sitemap order. */
