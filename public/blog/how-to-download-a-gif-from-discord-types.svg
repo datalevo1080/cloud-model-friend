@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t d"><title id="t">Four Discord GIF types and how to save each</title><desc id="d">An uploaded attachment is a file: open it full-size and save the original. A picker GIF is a link: favourite it inside Discord or open its source. A pasted link belongs to its source site. Emoji and stickers are server expressions with no ordinary save route; ask the server or creator.</desc>
+<rect width="960" height="540" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">What type of GIF is it?</text>
+<g font-family="sans-serif" font-size="16">
+<rect x="40" y="84" width="205" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="40" y="84" width="205" height="64" rx="16" fill="#5b4cf0"/>
+<text x="142" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">Uploaded file</text>
+<text x="142" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">A real attachment</text>
+<text x="142" y="232" text-anchor="middle" fill="#4a4a63">Open full-size</text>
+<text x="142" y="260" text-anchor="middle" fill="#4a4a63">Save the original</text>
+<text x="142" y="312" text-anchor="middle" fill="#1b1b2f" font-weight="700">Check: .gif</text>
+<text x="142" y="340" text-anchor="middle" fill="#4a4a63">and it animates</text>
+<rect x="265" y="84" width="205" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="265" y="84" width="205" height="64" rx="16" fill="#5b4cf0"/>
+<text x="367" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">Picker GIF</text>
+<text x="367" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">It is a link</text>
+<text x="367" y="232" text-anchor="middle" fill="#4a4a63">Favourite it in</text>
+<text x="367" y="260" text-anchor="middle" fill="#4a4a63">Discord, or open</text>
+<text x="367" y="288" text-anchor="middle" fill="#4a4a63">its source link</text>
+<text x="367" y="340" text-anchor="middle" fill="#4a4a63">No file in chat</text>
+<rect x="490" y="84" width="205" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="490" y="84" width="205" height="64" rx="16" fill="#5b4cf0"/>
+<text x="592" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">Pasted link</text>
+<text x="592" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">A web address</text>
+<text x="592" y="232" text-anchor="middle" fill="#4a4a63">Open the link</text>
+<text x="592" y="260" text-anchor="middle" fill="#4a4a63">Save from source</text>
+<text x="592" y="288" text-anchor="middle" fill="#4a4a63">if allowed</text>
+<text x="592" y="340" text-anchor="middle" fill="#4a4a63">Preview ≠ file</text>
+<rect x="715" y="84" width="205" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="715" y="84" width="205" height="64" rx="16" fill="#5b4cf0"/>
+<text x="817" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="18">Emoji / sticker</text>
+<text x="817" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">Server expression</text>
+<text x="817" y="232" text-anchor="middle" fill="#4a4a63">No ordinary</text>
+<text x="817" y="260" text-anchor="middle" fill="#4a4a63">save route</text>
+<text x="817" y="312" text-anchor="middle" fill="#1b1b2f" font-weight="700">Ask the server</text>
+<text x="817" y="340" text-anchor="middle" fill="#4a4a63">or the creator</text>
+</g>
+<text x="40" y="466" font-family="sans-serif" font-size="16" fill="#4a4a63">Discord has no single download button for every GIF — the type decides the route.</text>
+<text x="40" y="496" font-family="sans-serif" font-size="15" fill="#4a4a63">Only download content you own or have permission to reuse. Checked December 15, 2026.</text></svg>

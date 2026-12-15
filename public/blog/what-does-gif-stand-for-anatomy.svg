@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t d"><title id="t">Anatomy of an animated GIF file</title><desc id="d">An animated GIF contains a sequence of frames, each with a palette of at most 256 colours and a display delay, plus an optional loop instruction that repeats the sequence.</desc>
+<rect width="960" height="540" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Inside an animated GIF</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="100" width="170" height="170" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/><circle cx="125" cy="165" r="38" fill="#5b4cf0"/><text x="125" y="240" text-anchor="middle" font-weight="700" fill="#1b1b2f">Frame 1</text>
+<text x="228" y="195" font-size="28" fill="#5b4cf0">→</text>
+<rect x="265" y="100" width="170" height="170" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/><circle cx="350" cy="165" r="38" fill="#8b7ff5"/><text x="350" y="240" text-anchor="middle" font-weight="700" fill="#1b1b2f">Frame 2</text>
+<text x="453" y="195" font-size="28" fill="#5b4cf0">→</text>
+<rect x="490" y="100" width="170" height="170" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/><circle cx="575" cy="165" r="38" fill="#c4bdfa"/><text x="575" y="240" text-anchor="middle" font-weight="700" fill="#1b1b2f">Frame 3</text>
+<text x="678" y="195" font-size="28" fill="#5b4cf0">↺</text>
+<rect x="715" y="100" width="205" height="170" rx="16" fill="#5b4cf0"/><text x="817" y="165" text-anchor="middle" font-weight="700" font-size="21" fill="#ffffff">Loop</text><text x="817" y="198" text-anchor="middle" fill="#ffffff">repeat, or play once</text>
+<rect x="40" y="310" width="280" height="130" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/><text x="180" y="355" text-anchor="middle" font-weight="700" fill="#1b1b2f">Palette</text><text x="180" y="388" text-anchor="middle" fill="#4a4a63">max 256 colours</text><text x="180" y="414" text-anchor="middle" fill="#4a4a63">per frame</text>
+<rect x="340" y="310" width="280" height="130" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/><text x="480" y="355" text-anchor="middle" font-weight="700" fill="#1b1b2f">Delay</text><text x="480" y="388" text-anchor="middle" fill="#4a4a63">how long each</text><text x="480" y="414" text-anchor="middle" fill="#4a4a63">frame is shown</text>
+<rect x="640" y="310" width="280" height="130" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/><text x="780" y="355" text-anchor="middle" font-weight="700" fill="#1b1b2f">Transparency</text><text x="780" y="388" text-anchor="middle" fill="#4a4a63">one palette colour</text><text x="780" y="414" text-anchor="middle" fill="#4a4a63">on or off</text>
+</g>
+<text x="40" y="496" font-family="sans-serif" font-size="15" fill="#4a4a63">No sound track, no player controls — just frames, timing and a loop.</text></svg>

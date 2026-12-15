@@ -4,6 +4,14 @@ import { SiteFooter } from "@/components/site-footer";
 
 const entries = [
   {
+    date: "15 December 2026",
+    title: "Five new guides: posting, sending, downloading and GIF history",
+    items: [
+      "New guides: how to post a GIF on Instagram (Stories, feed, DMs and comments), what GIF stands for (Graphics Interchange Format, 1987), how to send GIFs on Discord (picker, upload and favourites), how long a GIF can be on Discord (only stickers have a 5-second cap), and how to download a GIF from Discord on desktop and mobile.",
+      "Each guide checks its limits against Instagram's, Discord's and the GIF specification's official pages and includes step diagrams inside the article.",
+    ],
+  },
+  {
     date: "14 December 2026",
     title: "GIF to sprite sheet tool, five new guides",
     items: [

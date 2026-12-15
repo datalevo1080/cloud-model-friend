@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t d"><title id="t">Discord GIF duration limits by destination</title><desc id="d">Chat has no published GIF duration limit and allows 20 MB free. Animated emoji has no published duration cap, must be under 256 KB and up to 128 by 128 pixels. Animated stickers are capped at five seconds, exactly 320 by 320 pixels and at most 512 KB.</desc>
+<rect width="960" height="540" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">How long can it be? It depends where it goes</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="84" width="280" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="40" y="84" width="280" height="64" rx="16" fill="#5b4cf0"/>
+<text x="180" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">1. Chat</text>
+<text x="180" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">No published</text>
+<text x="180" y="220" text-anchor="middle" fill="#1b1b2f" font-weight="700">duration limit</text>
+<text x="180" y="262" text-anchor="middle" fill="#1b1b2f" font-weight="700">20 MB free</text>
+<text x="180" y="290" text-anchor="middle" fill="#4a4a63">per file</text>
+<text x="180" y="318" text-anchor="middle" fill="#4a4a63">no fixed pixel size</text>
+<text x="180" y="368" text-anchor="middle" fill="#4a4a63">Size is the limit</text>
+<rect x="340" y="84" width="280" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="340" y="84" width="280" height="64" rx="16" fill="#5b4cf0"/>
+<text x="480" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">2. Animated emoji</text>
+<text x="480" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">No published</text>
+<text x="480" y="220" text-anchor="middle" fill="#1b1b2f" font-weight="700">duration cap</text>
+<text x="480" y="262" text-anchor="middle" fill="#1b1b2f" font-weight="700">Under 256 KB</text>
+<text x="480" y="290" text-anchor="middle" fill="#4a4a63">up to 128×128 px</text>
+<text x="480" y="318" text-anchor="middle" fill="#4a4a63">square</text>
+<text x="480" y="368" text-anchor="middle" fill="#4a4a63">Size is the limit</text>
+<rect x="640" y="84" width="280" height="330" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="640" y="84" width="280" height="64" rx="16" fill="#5b4cf0"/>
+<text x="780" y="124" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">3. Animated sticker</text>
+<text x="780" y="192" text-anchor="middle" fill="#1b1b2f" font-weight="700">Maximum</text>
+<text x="780" y="220" text-anchor="middle" fill="#1b1b2f" font-weight="700">5 seconds</text>
+<text x="780" y="262" text-anchor="middle" fill="#1b1b2f" font-weight="700">Max 512 KB</text>
+<text x="780" y="290" text-anchor="middle" fill="#4a4a63">exactly 320×320 px</text>
+<text x="780" y="318" text-anchor="middle" fill="#4a4a63">all three checks apply</text>
+<text x="780" y="368" text-anchor="middle" fill="#4a4a63">Seconds + size + pixels</text>
+</g>
+<text x="40" y="466" font-family="sans-serif" font-size="16" fill="#4a4a63">Only stickers carry a published seconds cap.</text>
+<text x="40" y="496" font-family="sans-serif" font-size="15" fill="#4a4a63">Limits checked against Discord documentation, December 15, 2026.</text></svg>

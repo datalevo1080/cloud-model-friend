@@ -18,6 +18,76 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    path: "/blog/how-to-post-a-gif-on-instagram",
+    title: "How to Post a GIF on Instagram: Stories, Feed, DMs & Comments",
+    description:
+      "Post a GIF on Instagram the way each surface allows: GIF stickers in Stories, the GIF button in DMs and comments, and a short MP4 video for feed posts and Reels.",
+    excerpt:
+      "Instagram plays GIFs from its built-in library in Stories, DMs and comments, but your own GIF reaches the feed only as a video. Here is the working route for every surface.",
+    published: "2026-12-15",
+    date: "December 15, 2026",
+    read: "8 min read",
+    tag: "Instagram GIF",
+    image: "/og-how-to-post-a-gif-on-instagram.jpg",
+    alt: "How to post a GIF on Instagram: GIF stickers in Stories, the GIF button in DMs and comments, and an MP4 video for feed posts, explained by ZipGIF",
+  },
+  {
+    path: "/blog/what-does-gif-stand-for",
+    title: "What Does GIF Stand For? Meaning, History & Pronunciation",
+    description:
+      "GIF stands for Graphics Interchange Format, released by CompuServe on 15 June 1987. What the name means, who invented it, and how its creator pronounced it.",
+    excerpt:
+      "Graphics Interchange Format: a 1987 CompuServe image format whose 1989 revision added frame delays and transparency, which is why GIFs still loop in every chat app today.",
+    published: "2026-12-15",
+    date: "December 15, 2026",
+    read: "7 min read",
+    tag: "GIF basics",
+    image: "/og-what-does-gif-stand-for.jpg",
+    alt: "What does GIF stand for: Graphics Interchange Format, released by CompuServe in 1987, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-send-gifs-on-discord",
+    title: "How to Send GIFs on Discord: Picker, Upload & Favourites",
+    description:
+      "Send GIFs on Discord three ways: search the built-in GIF picker, upload your own file up to 20 MB free, or paste a GIF link — plus favourites for fast resending.",
+    excerpt:
+      "The picker sends a link with no file limit, an upload sends your own file under the 20 MB free cap, and a pasted link embeds as a preview. Pick the route that fits.",
+    published: "2026-12-15",
+    date: "December 15, 2026",
+    read: "8 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-send-gifs-on-discord.jpg",
+    alt: "How to send GIFs on Discord: the built-in GIF picker, uploading your own file up to 20 MB free, or pasting a GIF link, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-long-can-a-gif-be-on-discord",
+    title: "How Long Can a GIF Be on Discord? Chat, Emoji & Sticker",
+    description:
+      "Discord sets no GIF duration limit in chat or for emoji — file size is the limit. Only animated stickers are capped, at 5 seconds, 320×320 and 512 KB maximum.",
+    excerpt:
+      "In chat the limit is megabytes, not seconds: 20 MB free. Emoji are bound by 256 KB, and stickers alone have a clock, at 5 seconds. How much length each budget buys.",
+    published: "2026-12-15",
+    date: "December 15, 2026",
+    read: "8 min read",
+    tag: "Discord GIF",
+    image: "/og-how-long-can-a-gif-be-on-discord.jpg",
+    alt: "How long can a GIF be on Discord: no duration limit in chat under 20 MB, emoji under 256 KB, and stickers capped at 5 seconds, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-download-a-gif-from-discord",
+    title: "How to Download a GIF From Discord (Desktop & Mobile)",
+    description:
+      "Download a GIF from Discord by opening the original uploaded file and saving it. Picker GIFs are links, so they save differently — here is every route.",
+    excerpt:
+      "An uploaded GIF is a file you can save; a picker GIF is a link that lives inside Discord. How to tell them apart and save the animated original on desktop and mobile.",
+    published: "2026-12-15",
+    date: "December 15, 2026",
+    read: "8 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-download-a-gif-from-discord.jpg",
+    alt: "How to download a GIF from Discord: save the original uploaded file on desktop or mobile, while picker GIFs are links, explained by ZipGIF",
+  },
+  {
     path: "/blog/how-many-gifs-can-you-have-on-discord",
     title: "How Many GIFs Can You Have on Discord? Limits Explained",
     description:
