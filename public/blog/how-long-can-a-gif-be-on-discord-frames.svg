@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t d"><title id="t">GIF frame count equals seconds multiplied by frames per second</title><desc id="d">Two seconds at fifteen frames per second equals thirty frames. A 256 KiB animated emoji budget divided by thirty frames allows about 8.5 KiB per frame. This is arithmetic, not a measured result.</desc>
+<rect width="960" height="540" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Frames = seconds × frames per second</text>
+<g font-family="sans-serif">
+<rect x="40" y="96" width="240" height="150" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="160" y="150" text-anchor="middle" font-size="34" font-weight="700" fill="#1b1b2f">2 sec</text>
+<text x="160" y="190" text-anchor="middle" font-size="17" fill="#4a4a63">emoji duration</text>
+<text x="310" y="182" text-anchor="middle" font-size="34" font-weight="700" fill="#5b4cf0">×</text>
+<rect x="340" y="96" width="240" height="150" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="460" y="150" text-anchor="middle" font-size="34" font-weight="700" fill="#1b1b2f">15 fps</text>
+<text x="460" y="190" text-anchor="middle" font-size="17" fill="#4a4a63">frames per second</text>
+<text x="610" y="182" text-anchor="middle" font-size="34" font-weight="700" fill="#5b4cf0">=</text>
+<rect x="640" y="96" width="280" height="150" rx="16" fill="#5b4cf0"/>
+<text x="780" y="150" text-anchor="middle" font-size="34" font-weight="700" fill="#ffffff">30 frames</text>
+<text x="780" y="190" text-anchor="middle" font-size="17" fill="#ffffff">to fit in the budget</text>
+<rect x="40" y="286" width="880" height="128" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="480" y="336" text-anchor="middle" font-size="24" font-weight="700" fill="#1b1b2f">256 KiB ÷ 30 frames ≈ 8.5 KiB per frame</text>
+<text x="480" y="374" text-anchor="middle" font-size="17" fill="#4a4a63">Longer or smoother means more frames sharing the same 256 KB.</text>
+</g>
+<text x="40" y="466" font-family="sans-serif" font-size="16" fill="#4a4a63">Arithmetic only — real GIF frames vary in size.</text>
+<text x="40" y="496" font-family="sans-serif" font-size="15" fill="#4a4a63">Emoji limit checked against Discord documentation, December 15, 2026.</text></svg>

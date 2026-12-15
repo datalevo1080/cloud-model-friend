@@ -39,7 +39,7 @@ const PAGE_LASTMOD: Record<string, string> = {
   "/research/gif-compression-test": "2026-12-12",
   "/about": "2026-12-12",
   "/tools": "2026-12-12",
-  "/changelog": "2026-12-14",
+  "/changelog": "2026-12-15",
   "/compress-gif-to-1mb": "2026-12-12",
   "/compress-gif-to-256kb": "2026-12-12",
   "/compress-gif-to-512kb": "2026-12-12",

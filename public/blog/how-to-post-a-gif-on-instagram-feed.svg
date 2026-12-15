@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t d"><title id="t">Posting your own GIF to the Instagram feed</title><desc id="d">Start with your .gif file, convert it to an MP4 or MOV video with another converter or the GIPHY app share option, repeat very short loops to a few seconds, then post the video to the feed or as a Reel.</desc>
+<rect width="960" height="540" rx="24" fill="#f6f6fb"/>
+<text x="40" y="54" font-family="sans-serif" font-size="26" font-weight="700" fill="#1b1b2f">Your GIF to the feed: convert, then post</text>
+<g font-family="sans-serif" font-size="17">
+<rect x="40" y="96" width="260" height="270" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="40" y="96" width="260" height="64" rx="16" fill="#5b4cf0"/>
+<text x="170" y="136" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">1. Your .gif file</text>
+<text x="170" y="204" text-anchor="middle" fill="#1b1b2f" font-weight="700">Make, resize,</text>
+<text x="170" y="232" text-anchor="middle" fill="#4a4a63">compress on ZIPGIF</text>
+<text x="170" y="284" text-anchor="middle" fill="#4a4a63">Right size first</text>
+<text x="170" y="312" text-anchor="middle" fill="#4a4a63">makes a cleaner video</text>
+<text x="330" y="240" text-anchor="middle" fill="#5b4cf0" font-weight="700" font-size="28">→</text>
+<rect x="350" y="96" width="260" height="270" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="350" y="96" width="260" height="64" rx="16" fill="#5b4cf0"/>
+<text x="480" y="136" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">2. Convert to video</text>
+<text x="480" y="204" text-anchor="middle" fill="#1b1b2f" font-weight="700">MP4 or MOV</text>
+<text x="480" y="232" text-anchor="middle" fill="#4a4a63">another converter, or</text>
+<text x="480" y="260" text-anchor="middle" fill="#4a4a63">GIPHY app share icon</text>
+<text x="480" y="312" text-anchor="middle" fill="#4a4a63">→ Instagram</text>
+<text x="640" y="240" text-anchor="middle" fill="#5b4cf0" font-weight="700" font-size="28">→</text>
+<rect x="660" y="96" width="260" height="270" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<rect x="660" y="96" width="260" height="64" rx="16" fill="#5b4cf0"/>
+<text x="790" y="136" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="20">3. Post as video</text>
+<text x="790" y="204" text-anchor="middle" fill="#1b1b2f" font-weight="700">Feed post or Reel</text>
+<text x="790" y="232" text-anchor="middle" fill="#4a4a63">check the preview</text>
+<text x="790" y="260" text-anchor="middle" fill="#4a4a63">loops as expected</text>
+<text x="790" y="312" text-anchor="middle" fill="#4a4a63">then share</text>
+</g>
+<rect x="40" y="396" width="880" height="64" rx="16" fill="#ffffff" stroke="#d9d7ef" stroke-width="2"/>
+<text x="480" y="424" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="700" fill="#1b1b2f">Very short loop? Repeat it to a few seconds before posting.</text>
+<text x="480" y="448" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a4a63">Uploaded .gif files do not animate in the feed — video is the route.</text>
+<text x="40" y="502" font-family="sans-serif" font-size="15" fill="#4a4a63">Checked against Meta and GIPHY documentation, December 15, 2026.</text></svg>
