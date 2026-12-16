@@ -65,15 +65,19 @@ import { Route as BlogHowToChangeDiscordGifToTenorRouteImport } from './routes/b
 import { Route as BlogHowToCompressAGifTo256kbRouteImport } from './routes/blog.how-to-compress-a-gif-to-256kb'
 import { Route as BlogHowToCropAGifRouteImport } from './routes/blog.how-to-crop-a-gif'
 import { Route as BlogHowToDownloadAGifFromDiscordRouteImport } from './routes/blog.how-to-download-a-gif-from-discord'
+import { Route as BlogHowToMakeAGifALivePhotoRouteImport } from './routes/blog.how-to-make-a-gif-a-live-photo'
 import { Route as BlogHowToMakeAGifForInstagramRouteImport } from './routes/blog.how-to-make-a-gif-for-instagram'
+import { Route as BlogHowToMakeAGifForWhatsappRouteImport } from './routes/blog.how-to-make-a-gif-for-whatsapp'
 import { Route as BlogHowToMakeAGifFromImagesRouteImport } from './routes/blog.how-to-make-a-gif-from-images'
 import { Route as BlogHowToMakeAGifFromVideoRouteImport } from './routes/blog.how-to-make-a-gif-from-video'
 import { Route as BlogHowToMakeAGifIntoAStickerRouteImport } from './routes/blog.how-to-make-a-gif-into-a-sticker'
 import { Route as BlogHowToMakeAGifOnDiscordRouteImport } from './routes/blog.how-to-make-a-gif-on-discord'
 import { Route as BlogHowToMakeAGifSizeSmallerRouteImport } from './routes/blog.how-to-make-a-gif-size-smaller'
+import { Route as BlogHowToMakeGifsOnDiscordMobileRouteImport } from './routes/blog.how-to-make-gifs-on-discord-mobile'
 import { Route as BlogHowToPostAGifOnInstagramRouteImport } from './routes/blog.how-to-post-a-gif-on-instagram'
 import { Route as BlogHowToResizeAGifRouteImport } from './routes/blog.how-to-resize-a-gif'
 import { Route as BlogHowToSendGifsOnDiscordRouteImport } from './routes/blog.how-to-send-gifs-on-discord'
+import { Route as BlogHowToSendGifsOnDiscordMobileRouteImport } from './routes/blog.how-to-send-gifs-on-discord-mobile'
 import { Route as BlogHowToSendGifsOnIphoneRouteImport } from './routes/blog.how-to-send-gifs-on-iphone'
 import { Route as BlogHowToSlowDownAGifRouteImport } from './routes/blog.how-to-slow-down-a-gif'
 import { Route as BlogHowToSpoilerGifsOnDiscordRouteImport } from './routes/blog.how-to-spoiler-gifs-on-discord'
@@ -372,10 +376,22 @@ const BlogHowToDownloadAGifFromDiscordRoute =
     path: '/blog/how-to-download-a-gif-from-discord',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BlogHowToMakeAGifALivePhotoRoute =
+  BlogHowToMakeAGifALivePhotoRouteImport.update({
+    id: '/blog/how-to-make-a-gif-a-live-photo',
+    path: '/blog/how-to-make-a-gif-a-live-photo',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogHowToMakeAGifForInstagramRoute =
   BlogHowToMakeAGifForInstagramRouteImport.update({
     id: '/blog/how-to-make-a-gif-for-instagram',
     path: '/blog/how-to-make-a-gif-for-instagram',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogHowToMakeAGifForWhatsappRoute =
+  BlogHowToMakeAGifForWhatsappRouteImport.update({
+    id: '/blog/how-to-make-a-gif-for-whatsapp',
+    path: '/blog/how-to-make-a-gif-for-whatsapp',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogHowToMakeAGifFromImagesRoute =
@@ -408,6 +424,12 @@ const BlogHowToMakeAGifSizeSmallerRoute =
     path: '/blog/how-to-make-a-gif-size-smaller',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BlogHowToMakeGifsOnDiscordMobileRoute =
+  BlogHowToMakeGifsOnDiscordMobileRouteImport.update({
+    id: '/blog/how-to-make-gifs-on-discord-mobile',
+    path: '/blog/how-to-make-gifs-on-discord-mobile',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const BlogHowToPostAGifOnInstagramRoute =
   BlogHowToPostAGifOnInstagramRouteImport.update({
     id: '/blog/how-to-post-a-gif-on-instagram',
@@ -423,6 +445,12 @@ const BlogHowToSendGifsOnDiscordRoute =
   BlogHowToSendGifsOnDiscordRouteImport.update({
     id: '/blog/how-to-send-gifs-on-discord',
     path: '/blog/how-to-send-gifs-on-discord',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogHowToSendGifsOnDiscordMobileRoute =
+  BlogHowToSendGifsOnDiscordMobileRouteImport.update({
+    id: '/blog/how-to-send-gifs-on-discord-mobile',
+    path: '/blog/how-to-send-gifs-on-discord-mobile',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BlogHowToSendGifsOnIphoneRoute =
@@ -520,15 +548,19 @@ export interface FileRoutesByFullPath {
   '/blog/how-to-compress-a-gif-to-256kb': typeof BlogHowToCompressAGifTo256kbRoute
   '/blog/how-to-crop-a-gif': typeof BlogHowToCropAGifRoute
   '/blog/how-to-download-a-gif-from-discord': typeof BlogHowToDownloadAGifFromDiscordRoute
+  '/blog/how-to-make-a-gif-a-live-photo': typeof BlogHowToMakeAGifALivePhotoRoute
   '/blog/how-to-make-a-gif-for-instagram': typeof BlogHowToMakeAGifForInstagramRoute
+  '/blog/how-to-make-a-gif-for-whatsapp': typeof BlogHowToMakeAGifForWhatsappRoute
   '/blog/how-to-make-a-gif-from-images': typeof BlogHowToMakeAGifFromImagesRoute
   '/blog/how-to-make-a-gif-from-video': typeof BlogHowToMakeAGifFromVideoRoute
   '/blog/how-to-make-a-gif-into-a-sticker': typeof BlogHowToMakeAGifIntoAStickerRoute
   '/blog/how-to-make-a-gif-on-discord': typeof BlogHowToMakeAGifOnDiscordRoute
   '/blog/how-to-make-a-gif-size-smaller': typeof BlogHowToMakeAGifSizeSmallerRoute
+  '/blog/how-to-make-gifs-on-discord-mobile': typeof BlogHowToMakeGifsOnDiscordMobileRoute
   '/blog/how-to-post-a-gif-on-instagram': typeof BlogHowToPostAGifOnInstagramRoute
   '/blog/how-to-resize-a-gif': typeof BlogHowToResizeAGifRoute
   '/blog/how-to-send-gifs-on-discord': typeof BlogHowToSendGifsOnDiscordRoute
+  '/blog/how-to-send-gifs-on-discord-mobile': typeof BlogHowToSendGifsOnDiscordMobileRoute
   '/blog/how-to-send-gifs-on-iphone': typeof BlogHowToSendGifsOnIphoneRoute
   '/blog/how-to-slow-down-a-gif': typeof BlogHowToSlowDownAGifRoute
   '/blog/how-to-spoiler-gifs-on-discord': typeof BlogHowToSpoilerGifsOnDiscordRoute
@@ -594,15 +626,19 @@ export interface FileRoutesByTo {
   '/blog/how-to-compress-a-gif-to-256kb': typeof BlogHowToCompressAGifTo256kbRoute
   '/blog/how-to-crop-a-gif': typeof BlogHowToCropAGifRoute
   '/blog/how-to-download-a-gif-from-discord': typeof BlogHowToDownloadAGifFromDiscordRoute
+  '/blog/how-to-make-a-gif-a-live-photo': typeof BlogHowToMakeAGifALivePhotoRoute
   '/blog/how-to-make-a-gif-for-instagram': typeof BlogHowToMakeAGifForInstagramRoute
+  '/blog/how-to-make-a-gif-for-whatsapp': typeof BlogHowToMakeAGifForWhatsappRoute
   '/blog/how-to-make-a-gif-from-images': typeof BlogHowToMakeAGifFromImagesRoute
   '/blog/how-to-make-a-gif-from-video': typeof BlogHowToMakeAGifFromVideoRoute
   '/blog/how-to-make-a-gif-into-a-sticker': typeof BlogHowToMakeAGifIntoAStickerRoute
   '/blog/how-to-make-a-gif-on-discord': typeof BlogHowToMakeAGifOnDiscordRoute
   '/blog/how-to-make-a-gif-size-smaller': typeof BlogHowToMakeAGifSizeSmallerRoute
+  '/blog/how-to-make-gifs-on-discord-mobile': typeof BlogHowToMakeGifsOnDiscordMobileRoute
   '/blog/how-to-post-a-gif-on-instagram': typeof BlogHowToPostAGifOnInstagramRoute
   '/blog/how-to-resize-a-gif': typeof BlogHowToResizeAGifRoute
   '/blog/how-to-send-gifs-on-discord': typeof BlogHowToSendGifsOnDiscordRoute
+  '/blog/how-to-send-gifs-on-discord-mobile': typeof BlogHowToSendGifsOnDiscordMobileRoute
   '/blog/how-to-send-gifs-on-iphone': typeof BlogHowToSendGifsOnIphoneRoute
   '/blog/how-to-slow-down-a-gif': typeof BlogHowToSlowDownAGifRoute
   '/blog/how-to-spoiler-gifs-on-discord': typeof BlogHowToSpoilerGifsOnDiscordRoute
@@ -669,15 +705,19 @@ export interface FileRoutesById {
   '/blog/how-to-compress-a-gif-to-256kb': typeof BlogHowToCompressAGifTo256kbRoute
   '/blog/how-to-crop-a-gif': typeof BlogHowToCropAGifRoute
   '/blog/how-to-download-a-gif-from-discord': typeof BlogHowToDownloadAGifFromDiscordRoute
+  '/blog/how-to-make-a-gif-a-live-photo': typeof BlogHowToMakeAGifALivePhotoRoute
   '/blog/how-to-make-a-gif-for-instagram': typeof BlogHowToMakeAGifForInstagramRoute
+  '/blog/how-to-make-a-gif-for-whatsapp': typeof BlogHowToMakeAGifForWhatsappRoute
   '/blog/how-to-make-a-gif-from-images': typeof BlogHowToMakeAGifFromImagesRoute
   '/blog/how-to-make-a-gif-from-video': typeof BlogHowToMakeAGifFromVideoRoute
   '/blog/how-to-make-a-gif-into-a-sticker': typeof BlogHowToMakeAGifIntoAStickerRoute
   '/blog/how-to-make-a-gif-on-discord': typeof BlogHowToMakeAGifOnDiscordRoute
   '/blog/how-to-make-a-gif-size-smaller': typeof BlogHowToMakeAGifSizeSmallerRoute
+  '/blog/how-to-make-gifs-on-discord-mobile': typeof BlogHowToMakeGifsOnDiscordMobileRoute
   '/blog/how-to-post-a-gif-on-instagram': typeof BlogHowToPostAGifOnInstagramRoute
   '/blog/how-to-resize-a-gif': typeof BlogHowToResizeAGifRoute
   '/blog/how-to-send-gifs-on-discord': typeof BlogHowToSendGifsOnDiscordRoute
+  '/blog/how-to-send-gifs-on-discord-mobile': typeof BlogHowToSendGifsOnDiscordMobileRoute
   '/blog/how-to-send-gifs-on-iphone': typeof BlogHowToSendGifsOnIphoneRoute
   '/blog/how-to-slow-down-a-gif': typeof BlogHowToSlowDownAGifRoute
   '/blog/how-to-spoiler-gifs-on-discord': typeof BlogHowToSpoilerGifsOnDiscordRoute
@@ -745,15 +785,19 @@ export interface FileRouteTypes {
     | '/blog/how-to-compress-a-gif-to-256kb'
     | '/blog/how-to-crop-a-gif'
     | '/blog/how-to-download-a-gif-from-discord'
+    | '/blog/how-to-make-a-gif-a-live-photo'
     | '/blog/how-to-make-a-gif-for-instagram'
+    | '/blog/how-to-make-a-gif-for-whatsapp'
     | '/blog/how-to-make-a-gif-from-images'
     | '/blog/how-to-make-a-gif-from-video'
     | '/blog/how-to-make-a-gif-into-a-sticker'
     | '/blog/how-to-make-a-gif-on-discord'
     | '/blog/how-to-make-a-gif-size-smaller'
+    | '/blog/how-to-make-gifs-on-discord-mobile'
     | '/blog/how-to-post-a-gif-on-instagram'
     | '/blog/how-to-resize-a-gif'
     | '/blog/how-to-send-gifs-on-discord'
+    | '/blog/how-to-send-gifs-on-discord-mobile'
     | '/blog/how-to-send-gifs-on-iphone'
     | '/blog/how-to-slow-down-a-gif'
     | '/blog/how-to-spoiler-gifs-on-discord'
@@ -819,15 +863,19 @@ export interface FileRouteTypes {
     | '/blog/how-to-compress-a-gif-to-256kb'
     | '/blog/how-to-crop-a-gif'
     | '/blog/how-to-download-a-gif-from-discord'
+    | '/blog/how-to-make-a-gif-a-live-photo'
     | '/blog/how-to-make-a-gif-for-instagram'
+    | '/blog/how-to-make-a-gif-for-whatsapp'
     | '/blog/how-to-make-a-gif-from-images'
     | '/blog/how-to-make-a-gif-from-video'
     | '/blog/how-to-make-a-gif-into-a-sticker'
     | '/blog/how-to-make-a-gif-on-discord'
     | '/blog/how-to-make-a-gif-size-smaller'
+    | '/blog/how-to-make-gifs-on-discord-mobile'
     | '/blog/how-to-post-a-gif-on-instagram'
     | '/blog/how-to-resize-a-gif'
     | '/blog/how-to-send-gifs-on-discord'
+    | '/blog/how-to-send-gifs-on-discord-mobile'
     | '/blog/how-to-send-gifs-on-iphone'
     | '/blog/how-to-slow-down-a-gif'
     | '/blog/how-to-spoiler-gifs-on-discord'
@@ -893,15 +941,19 @@ export interface FileRouteTypes {
     | '/blog/how-to-compress-a-gif-to-256kb'
     | '/blog/how-to-crop-a-gif'
     | '/blog/how-to-download-a-gif-from-discord'
+    | '/blog/how-to-make-a-gif-a-live-photo'
     | '/blog/how-to-make-a-gif-for-instagram'
+    | '/blog/how-to-make-a-gif-for-whatsapp'
     | '/blog/how-to-make-a-gif-from-images'
     | '/blog/how-to-make-a-gif-from-video'
     | '/blog/how-to-make-a-gif-into-a-sticker'
     | '/blog/how-to-make-a-gif-on-discord'
     | '/blog/how-to-make-a-gif-size-smaller'
+    | '/blog/how-to-make-gifs-on-discord-mobile'
     | '/blog/how-to-post-a-gif-on-instagram'
     | '/blog/how-to-resize-a-gif'
     | '/blog/how-to-send-gifs-on-discord'
+    | '/blog/how-to-send-gifs-on-discord-mobile'
     | '/blog/how-to-send-gifs-on-iphone'
     | '/blog/how-to-slow-down-a-gif'
     | '/blog/how-to-spoiler-gifs-on-discord'
@@ -968,15 +1020,19 @@ export interface RootRouteChildren {
   BlogHowToCompressAGifTo256kbRoute: typeof BlogHowToCompressAGifTo256kbRoute
   BlogHowToCropAGifRoute: typeof BlogHowToCropAGifRoute
   BlogHowToDownloadAGifFromDiscordRoute: typeof BlogHowToDownloadAGifFromDiscordRoute
+  BlogHowToMakeAGifALivePhotoRoute: typeof BlogHowToMakeAGifALivePhotoRoute
   BlogHowToMakeAGifForInstagramRoute: typeof BlogHowToMakeAGifForInstagramRoute
+  BlogHowToMakeAGifForWhatsappRoute: typeof BlogHowToMakeAGifForWhatsappRoute
   BlogHowToMakeAGifFromImagesRoute: typeof BlogHowToMakeAGifFromImagesRoute
   BlogHowToMakeAGifFromVideoRoute: typeof BlogHowToMakeAGifFromVideoRoute
   BlogHowToMakeAGifIntoAStickerRoute: typeof BlogHowToMakeAGifIntoAStickerRoute
   BlogHowToMakeAGifOnDiscordRoute: typeof BlogHowToMakeAGifOnDiscordRoute
   BlogHowToMakeAGifSizeSmallerRoute: typeof BlogHowToMakeAGifSizeSmallerRoute
+  BlogHowToMakeGifsOnDiscordMobileRoute: typeof BlogHowToMakeGifsOnDiscordMobileRoute
   BlogHowToPostAGifOnInstagramRoute: typeof BlogHowToPostAGifOnInstagramRoute
   BlogHowToResizeAGifRoute: typeof BlogHowToResizeAGifRoute
   BlogHowToSendGifsOnDiscordRoute: typeof BlogHowToSendGifsOnDiscordRoute
+  BlogHowToSendGifsOnDiscordMobileRoute: typeof BlogHowToSendGifsOnDiscordMobileRoute
   BlogHowToSendGifsOnIphoneRoute: typeof BlogHowToSendGifsOnIphoneRoute
   BlogHowToSlowDownAGifRoute: typeof BlogHowToSlowDownAGifRoute
   BlogHowToSpoilerGifsOnDiscordRoute: typeof BlogHowToSpoilerGifsOnDiscordRoute
@@ -1382,11 +1438,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogHowToDownloadAGifFromDiscordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/how-to-make-a-gif-a-live-photo': {
+      id: '/blog/how-to-make-a-gif-a-live-photo'
+      path: '/blog/how-to-make-a-gif-a-live-photo'
+      fullPath: '/blog/how-to-make-a-gif-a-live-photo'
+      preLoaderRoute: typeof BlogHowToMakeAGifALivePhotoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/how-to-make-a-gif-for-instagram': {
       id: '/blog/how-to-make-a-gif-for-instagram'
       path: '/blog/how-to-make-a-gif-for-instagram'
       fullPath: '/blog/how-to-make-a-gif-for-instagram'
       preLoaderRoute: typeof BlogHowToMakeAGifForInstagramRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/how-to-make-a-gif-for-whatsapp': {
+      id: '/blog/how-to-make-a-gif-for-whatsapp'
+      path: '/blog/how-to-make-a-gif-for-whatsapp'
+      fullPath: '/blog/how-to-make-a-gif-for-whatsapp'
+      preLoaderRoute: typeof BlogHowToMakeAGifForWhatsappRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/how-to-make-a-gif-from-images': {
@@ -1424,6 +1494,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogHowToMakeAGifSizeSmallerRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog/how-to-make-gifs-on-discord-mobile': {
+      id: '/blog/how-to-make-gifs-on-discord-mobile'
+      path: '/blog/how-to-make-gifs-on-discord-mobile'
+      fullPath: '/blog/how-to-make-gifs-on-discord-mobile'
+      preLoaderRoute: typeof BlogHowToMakeGifsOnDiscordMobileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/how-to-post-a-gif-on-instagram': {
       id: '/blog/how-to-post-a-gif-on-instagram'
       path: '/blog/how-to-post-a-gif-on-instagram'
@@ -1443,6 +1520,13 @@ declare module '@tanstack/react-router' {
       path: '/blog/how-to-send-gifs-on-discord'
       fullPath: '/blog/how-to-send-gifs-on-discord'
       preLoaderRoute: typeof BlogHowToSendGifsOnDiscordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/how-to-send-gifs-on-discord-mobile': {
+      id: '/blog/how-to-send-gifs-on-discord-mobile'
+      path: '/blog/how-to-send-gifs-on-discord-mobile'
+      fullPath: '/blog/how-to-send-gifs-on-discord-mobile'
+      preLoaderRoute: typeof BlogHowToSendGifsOnDiscordMobileRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog/how-to-send-gifs-on-iphone': {
@@ -1553,15 +1637,19 @@ const rootRouteChildren: RootRouteChildren = {
   BlogHowToCompressAGifTo256kbRoute: BlogHowToCompressAGifTo256kbRoute,
   BlogHowToCropAGifRoute: BlogHowToCropAGifRoute,
   BlogHowToDownloadAGifFromDiscordRoute: BlogHowToDownloadAGifFromDiscordRoute,
+  BlogHowToMakeAGifALivePhotoRoute: BlogHowToMakeAGifALivePhotoRoute,
   BlogHowToMakeAGifForInstagramRoute: BlogHowToMakeAGifForInstagramRoute,
+  BlogHowToMakeAGifForWhatsappRoute: BlogHowToMakeAGifForWhatsappRoute,
   BlogHowToMakeAGifFromImagesRoute: BlogHowToMakeAGifFromImagesRoute,
   BlogHowToMakeAGifFromVideoRoute: BlogHowToMakeAGifFromVideoRoute,
   BlogHowToMakeAGifIntoAStickerRoute: BlogHowToMakeAGifIntoAStickerRoute,
   BlogHowToMakeAGifOnDiscordRoute: BlogHowToMakeAGifOnDiscordRoute,
   BlogHowToMakeAGifSizeSmallerRoute: BlogHowToMakeAGifSizeSmallerRoute,
+  BlogHowToMakeGifsOnDiscordMobileRoute: BlogHowToMakeGifsOnDiscordMobileRoute,
   BlogHowToPostAGifOnInstagramRoute: BlogHowToPostAGifOnInstagramRoute,
   BlogHowToResizeAGifRoute: BlogHowToResizeAGifRoute,
   BlogHowToSendGifsOnDiscordRoute: BlogHowToSendGifsOnDiscordRoute,
+  BlogHowToSendGifsOnDiscordMobileRoute: BlogHowToSendGifsOnDiscordMobileRoute,
   BlogHowToSendGifsOnIphoneRoute: BlogHowToSendGifsOnIphoneRoute,
   BlogHowToSlowDownAGifRoute: BlogHowToSlowDownAGifRoute,
   BlogHowToSpoilerGifsOnDiscordRoute: BlogHowToSpoilerGifsOnDiscordRoute,

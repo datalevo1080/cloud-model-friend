@@ -4,6 +4,14 @@ import { SiteFooter } from "@/components/site-footer";
 
 const entries = [
   {
+    date: "16 December 2026",
+    title: "Four new guides: Live Photos, Discord mobile and WhatsApp",
+    items: [
+      "New guides: how to make a GIF a Live Photo on iPhone (honestly noting ZIPGIF has no Live Photo tool yet), how to make GIFs on Discord mobile, how to send GIFs on Discord mobile, and how to make a GIF for WhatsApp under its six-second rule.",
+      "Each guide checks its limits against Discord's, WhatsApp's and Apple's official pages and includes step diagrams inside the article.",
+    ],
+  },
+  {
     date: "15 December 2026",
     title: "Five new guides: posting, sending, downloading and GIF history",
     items: [
