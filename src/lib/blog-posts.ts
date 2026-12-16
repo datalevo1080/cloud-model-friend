@@ -18,6 +18,62 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    path: "/blog/how-to-make-a-gif-a-live-photo",
+    title: "How to Make a GIF a Live Photo on iPhone",
+    description:
+      "Turn a GIF into a Live Photo on iPhone with a free converter app such as GIPHY, then set it as an animated Lock Screen wallpaper. ZIPGIF has no Live Photo tool yet.",
+    excerpt:
+      "iOS cannot use a plain GIF as an animated wallpaper, but it can animate a Live Photo. Convert the GIF first, check for the LIVE badge, then set it in Wallpaper settings.",
+    published: "2026-12-16",
+    date: "December 16, 2026",
+    read: "7 min read",
+    tag: "iPhone GIF",
+    image: "/og-how-to-make-a-gif-a-live-photo.jpg",
+    alt: "How to make a GIF a Live Photo on iPhone: convert the GIF in an app, check the LIVE badge in Photos, then set it as Lock Screen wallpaper, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-make-gifs-on-discord-mobile",
+    title: "How to Make GIFs on Discord Mobile (iPhone & Android)",
+    description:
+      "Discord mobile has no built-in GIF maker: make the GIF in your phone browser or from a screen recording, keep it under 20 MB free, then upload it in the app.",
+    excerpt:
+      "The Discord app sends and uploads GIFs but does not create them. Make one from a clip in your mobile browser, sized for Discord, then attach it in two taps.",
+    published: "2026-12-16",
+    date: "December 16, 2026",
+    read: "7 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-make-gifs-on-discord-mobile.jpg",
+    alt: "How to make GIFs on Discord mobile: turn a phone clip into a GIF in the browser, keep it under 20 MB, then upload it in the Discord app, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-send-gifs-on-discord-mobile",
+    title: "How to Send GIFs on Discord Mobile: Picker & Uploads",
+    description:
+      "Send GIFs on Discord mobile three ways: tap the GIF button for the picker, upload your own file up to 20 MB free with the plus button, or paste a GIF link.",
+    excerpt:
+      "On the Discord app the picker sends in one tap, your own GIF uploads under the 20 MB free cap, and a pasted link embeds as a preview. Every mobile route, plus fixes.",
+    published: "2026-12-16",
+    date: "December 16, 2026",
+    read: "7 min read",
+    tag: "Discord GIF",
+    image: "/og-how-to-send-gifs-on-discord-mobile.jpg",
+    alt: "How to send GIFs on Discord mobile: the GIF picker button, uploading your own file up to 20 MB free, and pasting a GIF link in the app, explained by ZipGIF",
+  },
+  {
+    path: "/blog/how-to-make-a-gif-for-whatsapp",
+    title: "How to Make a GIF for WhatsApp: The Under-6-Second Rule",
+    description:
+      "Make a GIF for WhatsApp inside the app from a video under six seconds or an iPhone Live Photo, or convert a longer clip first and send the GIF file.",
+    excerpt:
+      "WhatsApp turns videos under six seconds into looping GIFs in the chat itself. Longer clips and real GIF files need one conversion step first — here is both routes.",
+    published: "2026-12-16",
+    date: "December 16, 2026",
+    read: "7 min read",
+    tag: "WhatsApp GIF",
+    image: "/og-how-to-make-a-gif-for-whatsapp.jpg",
+    alt: "How to make a GIF for WhatsApp: trim a video to under six seconds in the chat, tap GIF, or convert a longer clip to a GIF file first, explained by ZipGIF",
+  },
+  {
     path: "/blog/how-to-post-a-gif-on-instagram",
     title: "How to Post a GIF on Instagram: Stories, Feed, DMs & Comments",
     description:
