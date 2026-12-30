@@ -102,6 +102,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Shrink GIF file size by up to 70% in seconds. ZipGIF compresses GIFs in your browser — no uploads, no watermark, no signup.",
       },
       { name: "author", content: "ZipGIF" },
+      { name: "sideprojectors", content: "d44d029a75f45252dd52404e578ac404" },
       { name: "theme-color", content: "#2563EB" },
       { property: "og:title", content: "ZipGIF — Compress GIFs Online Free" },
       {
